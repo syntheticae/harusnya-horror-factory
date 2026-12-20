@@ -9387,5 +9387,251 @@ export function getQueueTag57Texture(): THREE.CanvasTexture {
   return tex;
 }
 
+export function getSepiaAlley58Texture(repeatX = 4, repeatY = 6): THREE.CanvasTexture {
+  const key = `sepia_alley_ep58_${repeatX}_${repeatY}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 512);
+  const rand = mulberry32(5801);
+  ctx.fillStyle = "#1b130c";
+  ctx.fillRect(0, 0, 512, 512);
+
+  // Sepia cobblestone alley grid
+  const rows = 8;
+  const cols = 8;
+  const cw = 512 / cols;
+  const ch = 512 / rows;
+  for (let r = 0; r < rows; r++) {
+    const offsetX = r % 2 === 0 ? 0 : cw * 0.5;
+    for (let c = -1; c <= cols; c++) {
+      const shade = 34 + Math.floor(rand() * 20);
+      ctx.fillStyle = `rgb(${shade + 12}, ${shade + 2}, ${shade - 10})`;
+      ctx.fillRect(c * cw + offsetX + 3, r * ch + 3, cw - 6, ch - 6);
+      ctx.strokeStyle = "rgba(12, 8, 5, 0.72)";
+      ctx.lineWidth = 3;
+      ctx.strokeRect(c * cw + offsetX + 3, r * ch + 3, cw - 6, ch - 6);
+    }
+  }
+  for (let i = 0; i < 420; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(217, 160, 102, 0.06)" : "rgba(0, 0, 0, 0.14)";
+    ctx.fillRect(rand() * 512, rand() * 512, 4, 4);
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(repeatX, repeatY);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getRadioSign58Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `radio_sign_ep58_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(768, 224);
+  ctx.fillStyle = isTwist ? "#2a080a" : "#1c120a";
+  ctx.fillRect(0, 0, 768, 224);
+
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#d97706";
+  ctx.lineWidth = 10;
+  ctx.strokeRect(14, 14, 740, 196);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fecaca" : "#fef3c7";
+  ctx.font = "bold 40px sans-serif";
+  ctx.fillText(
+    isTwist ? "PENDENGAR TERAKHIR: LARAS" : "PASAR LOAK • KOTA LAMA",
+    384,
+    102
+  );
+
+  ctx.fillStyle = isTwist ? "#f87171" : "#fbbf24";
+  ctx.font = "bold 28px monospace";
+  ctx.fillText(
+    isTwist ? "SIARAN LANGSUNG • 2017" : "00:55 WIB • KIOS TUTUP 2017",
+    384,
+    160
+  );
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getRadioDial58Texture(mode: boolean | "punch" = false): THREE.CanvasTexture {
+  const isPunch = mode === "punch";
+  const isTwist = mode === true || isPunch;
+  const key = `radio_dial_ep58_${isPunch ? "punch" : isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 256);
+  ctx.fillStyle = isTwist ? "#260608" : "#1c1006";
+  ctx.fillRect(0, 0, 512, 256);
+
+  ctx.strokeStyle = isTwist ? "#ef4444" : "#f59e0b";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(12, 12, 488, 232);
+
+  // Vintage AM frequency scale ticks
+  ctx.strokeStyle = isTwist ? "rgba(252, 165, 165, 0.55)" : "rgba(253, 230, 138, 0.55)";
+  ctx.lineWidth = 3;
+  for (let x = 44; x <= 468; x += 26) {
+    const tall = (x - 44) % 52 === 0;
+    ctx.beginPath();
+    ctx.moveTo(x, 38);
+    ctx.lineTo(x, tall ? 66 : 54);
+    ctx.stroke();
+  }
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#f87171" : "#fbbf24";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText(
+    isPunch ? "SIARAN 2017 • TERKUNCI" : isTwist ? "ON AIR • 103.7 AM" : "AM 550   850   1200   1600",
+    256,
+    98
+  );
+
+  ctx.fillStyle = isTwist ? "#450a0a" : "#2c190a";
+  ctx.fillRect(36, 118, 440, 80);
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#d97706";
+  ctx.lineWidth = 4;
+  ctx.strokeRect(36, 118, 440, 80);
+
+  ctx.fillStyle = isTwist ? "#fecaca" : "#fef3c7";
+  ctx.font = "bold 30px monospace";
+  ctx.fillText(
+    isPunch ? "PENDENGAR: LARAS" : isTwist ? "DI BELAKANGMU" : "DAYA: 0 BATERAI",
+    256,
+    169
+  );
+
+  ctx.fillStyle = isTwist ? "#fca5a5" : "#fde68a";
+  ctx.font = "bold 18px monospace";
+  ctx.fillText(
+    isPunch ? "FREKUENSI AKTIF TANPA LISTRIK" : isTwist ? "SIARAN LANGSUNG • LARAS" : "RADIO TABUNG • NONAKTIF",
+    256,
+    228
+  );
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getRadioNote58Texture(): THREE.CanvasTexture {
+  const key = "radio_note_ep58";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 640);
+  const rand = mulberry32(5806);
+  ctx.fillStyle = "#f4ebd7";
+  ctx.fillRect(0, 0, 512, 640);
+
+  for (let i = 0; i < 640; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(120, 53, 15, 0.06)" : "rgba(28, 20, 14, 0.06)";
+    ctx.fillRect(rand() * 512, rand() * 640, 4, 4);
+  }
+
+  ctx.strokeStyle = "#78350f";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(20, 20, 472, 600);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#291c14";
+  ctx.font = "bold 24px monospace";
+  ctx.fillText("CATATAN JADWAL SIARAN", 256, 76);
+
+  ctx.fillStyle = "#92400e";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText("RADIO TABUNG • KOTA LAMA", 256, 114);
+
+  ctx.strokeStyle = "#92400e";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(44, 138);
+  ctx.lineTo(468, 138);
+  ctx.stroke();
+
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#1c140e";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText("SUMBER DAYA : 0 BATERAI", 44, 198);
+  ctx.fillText("FREKUENSI   : 103.7 AM", 44, 240);
+  ctx.fillText("PENYIAR     : SLAMET (WAFAT)", 44, 282);
+
+  ctx.fillStyle = "rgba(153, 27, 27, 0.14)";
+  ctx.fillRect(38, 336, 436, 160);
+  ctx.strokeStyle = "#991b1b";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(38, 336, 436, 160);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#991b1b";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText("PENDENGAR TERAKHIR:", 256, 382);
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 32px sans-serif";
+  ctx.fillText("LARAS", 256, 430);
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "bold 18px monospace";
+  ctx.fillText("STATUS: SIARAN LANGSUNG 00:55", 256, 470);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "italic 18px sans-serif";
+  ctx.fillText("Terselip di ruang baterai kosong...", 256, 560);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getRadioTag58Texture(): THREE.CanvasTexture {
+  const key = "radio_tag_ep58";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 240);
+  ctx.fillStyle = "#2b070c";
+  ctx.fillRect(0, 0, 512, 240);
+
+  ctx.strokeStyle = "#ef4444";
+  ctx.lineWidth = 10;
+  ctx.strokeRect(10, 10, 492, 220);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#fecaca";
+  ctx.font = "bold 28px sans-serif";
+  ctx.fillText("PENDENGAR TERAKHIR", 256, 94);
+
+  ctx.fillStyle = "#f87171";
+  ctx.font = "bold 36px sans-serif";
+  ctx.fillText("103.7 AM • LARAS", 256, 154);
+
+  ctx.fillStyle = "#fca5a5";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText("KIOS TUTUP SEJAK 2017", 256, 200);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
 
 

@@ -57,6 +57,7 @@ import { DarkFinanceEp54 } from "./DarkFinanceEp54";
 import { DarkFinanceEp55 } from "./DarkFinanceEp55";
 import { DarkFinanceEp56 } from "./DarkFinanceEp56";
 import { DarkFinanceEp57 } from "./DarkFinanceEp57";
+import { DarkFinanceEp58 } from "./DarkFinanceEp58";
 import ep03Timeline from "./data/ep03_timeline.json";
 import ep04Timeline from "./data/ep04_timeline.json";
 import ep05Timeline from "./data/ep05_timeline.json";
@@ -112,6 +113,7 @@ import ep54Timeline from "./data/ep54_timeline.json";
 import ep55Timeline from "./data/ep55_timeline.json";
 import ep56Timeline from "./data/ep56_timeline.json";
 import ep57Timeline from "./data/ep57_timeline.json";
+import ep58Timeline from "./data/ep58_timeline.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -798,6 +800,18 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           episodeCode: "EP57",
           title: "Beranda Klinik Lama Jam 01:30 — Mesin Antrean Memanggil Nomor 13",
+        }}
+      />
+      <Composition
+        id="DarkFinanceEp58"
+        component={DarkFinanceEp58}
+        durationInFrames={ep58Timeline.totalFrames}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          episodeCode: "EP58",
+          title: "Lorong Pasar Loak Jam 00:55 — Radio Tabung Tanpa Baterai Menyiarkan Langkah Kaki",
         }}
       />
     </Folder>
