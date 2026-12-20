@@ -8203,3 +8203,244 @@ export function getAccessLog52Texture(): THREE.CanvasTexture {
   outdoorTextureCache.set(key, tex);
   return tex;
 }
+
+export function getSepiaPorchTile53Texture(repeatX = 3, repeatY = 6): THREE.CanvasTexture {
+  const key = `sepia_porch_tile_ep53_${repeatX}_${repeatY}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 512);
+  const rand = mulberry32(5301);
+  ctx.fillStyle = "#1f160f";
+  ctx.fillRect(0, 0, 512, 512);
+
+  // Vintage worn terracotta/concrete porch tile grid
+  ctx.strokeStyle = "rgba(10, 6, 4, 0.80)";
+  ctx.lineWidth = 4;
+  for (let i = 0; i <= 512; i += 128) {
+    ctx.beginPath();
+    ctx.moveTo(i, 0);
+    ctx.lineTo(i, 512);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(0, i);
+    ctx.lineTo(512, i);
+    ctx.stroke();
+  }
+
+  for (let i = 0; i < 32; i++) {
+    const x = rand() * 512;
+    const y = rand() * 512;
+    const rx = 24 + rand() * 72;
+    const g = ctx.createRadialGradient(x, y, 2, x, y, rx);
+    g.addColorStop(0, "rgba(217, 119, 6, 0.16)");
+    g.addColorStop(1, "rgba(31, 22, 15, 0)");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(x, y, rx, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  for (let i = 0; i < 4000; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(253, 230, 138, 0.05)" : "rgba(0, 0, 0, 0.18)";
+    ctx.fillRect(rand() * 512, rand() * 512, 2, 2);
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(repeatX, repeatY);
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getPorchSign53Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `porch_sign_ep53_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 160);
+  ctx.fillStyle = isTwist ? "#2b080d" : "#1c120a";
+  ctx.fillRect(0, 0, 512, 160);
+
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#d97706";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(10, 10, 492, 140);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fecaca" : "#fef3c7";
+  ctx.font = "bold 26px sans-serif";
+  ctx.fillText(isTwist ? "SUHU -18°C: MILIK REZA" : "TERAS BELAKANG • KULKAS", 256, 68);
+
+  ctx.fillStyle = isTwist ? "#f87171" : "#fbbf24";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText(isTwist ? "PINTU TERKUNCI DARI LUAR" : "BEKAS RP 400 RB • 0 WATT", 256, 116);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getFridgeThermometer53Texture(mode: boolean | "punch" = false): THREE.CanvasTexture {
+  const isPunch = mode === "punch";
+  const isTwist = mode === true || isPunch;
+  const key = `fridge_temp_ep53_${isPunch ? "punch" : isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 224);
+  ctx.fillStyle = isTwist ? "#26070a" : "#17110b";
+  ctx.fillRect(0, 0, 512, 224);
+
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#f59e0b";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(10, 10, 492, 204);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fca5a5" : "#fde68a";
+  ctx.font = "bold 22px monospace";
+  ctx.fillText(isPunch ? "FREEZER TERKUNCI" : isTwist ? "ANOMALI PENDINGIN" : "KABEL: BELUM DICOLOK", 256, 64);
+
+  ctx.fillStyle = isTwist ? "#f87171" : "#fbbf24";
+  ctx.font = "bold 56px monospace";
+  ctx.fillText(isTwist ? "-18°C" : "0°C •", 256, 140);
+
+  ctx.fillStyle = isTwist ? "#fecaca" : "#e7e5e4";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText(isPunch ? "MILIK REZA • 1 DETAK" : isTwist ? "DAYA LISTRIK: 0 WATT" : "SUHU MESIN: MATI", 256, 188);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getFridgeGlassFrost53Texture(isPunch = false): THREE.CanvasTexture {
+  const key = `fridge_frost_ep53_${isPunch ? "punch" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 384);
+  const rand = mulberry32(isPunch ? 5399 : 5322);
+
+  ctx.fillStyle = isPunch ? "#330b10" : "#cfc7ba";
+  ctx.fillRect(0, 0, 512, 384);
+
+  for (let i = 0; i < 48; i++) {
+    const x = rand() * 512;
+    const y = rand() * 384;
+    const r = 18 + rand() * 64;
+    const g = ctx.createRadialGradient(x, y, 2, x, y, r);
+    g.addColorStop(0, isPunch ? "rgba(239, 68, 68, 0.24)" : "rgba(248, 250, 252, 0.42)");
+    g.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  ctx.strokeStyle = isPunch ? "#ef4444" : "#78716c";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(14, 14, 484, 356);
+
+  ctx.textAlign = "center";
+  if (isPunch) {
+    ctx.fillStyle = "#fecaca";
+    ctx.font = "bold 34px monospace";
+    ctx.fillText("SUHU -18°C", 256, 152);
+    ctx.fillStyle = "#fca5a5";
+    ctx.font = "bold 40px sans-serif";
+    ctx.fillText("MILIK REZA", 256, 224);
+    ctx.fillStyle = "#f87171";
+    ctx.font = "bold 20px monospace";
+    ctx.fillText("0 WATT • 1 DETAK", 256, 286);
+  } else {
+    ctx.fillStyle = "#57534e";
+    ctx.font = "bold 26px sans-serif";
+    ctx.fillText("FREEZER 2-PINTU", 256, 180);
+    ctx.font = "bold 20px monospace";
+    ctx.fillText("BEREMBUN • 0 WATT", 256, 228);
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getFridgeTag53Texture(): THREE.CanvasTexture {
+  const key = "fridge_tag_ep53";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 640);
+  const rand = mulberry32(5318);
+  ctx.fillStyle = "#fef3c7";
+  ctx.fillRect(0, 0, 512, 640);
+
+  for (let i = 0; i < 650; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(180, 83, 9, 0.06)" : "rgba(127, 29, 29, 0.06)";
+    ctx.fillRect(rand() * 512, rand() * 640, 4, 4);
+  }
+
+  ctx.strokeStyle = "#92400e";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(20, 20, 472, 600);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#1c1917";
+  ctx.font = "bold 26px monospace";
+  ctx.fillText("LABEL KULKAS BEKAS", 256, 76);
+
+  ctx.fillStyle = "#92400e";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText("HARGA JUAL: RP 400.000", 256, 114);
+
+  ctx.strokeStyle = "#92400e";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(44, 138);
+  ctx.lineTo(468, 138);
+  ctx.stroke();
+
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#1c1917";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText("LISTRIK : 0 WATT (LEPAS)", 46, 198);
+  ctx.fillText("MESIN   : RUSAK THN 2018", 46, 240);
+  ctx.fillText("SUHU    : -18°C AKTIF", 46, 282);
+
+  ctx.fillStyle = "rgba(153, 27, 27, 0.14)";
+  ctx.fillRect(38, 332, 436, 160);
+  ctx.strokeStyle = "#991b1b";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(38, 332, 436, 160);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#991b1b";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText("CATATAN PEMERIKSAAN:", 256, 378);
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 25px sans-serif";
+  ctx.fillText("1 DETAK DI DALAM FREEZER", 256, 424);
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "bold 17px monospace";
+  ctx.fillText("PEMILIK LAMA: SURYA (2018)", 256, 466);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "italic 18px sans-serif";
+  ctx.fillText("Gantian rasakan dinginnya...", 256, 560);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}

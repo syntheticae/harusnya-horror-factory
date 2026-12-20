@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 55819.7,
+  "totalDurationSec": 55.82,
+  "totalFrames": 1675,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "reza",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 9850.1,
+      "startSec": 0.0,
+      "endSec": 9.85,
+      "startFrame": 0,
+      "endFrame": 296,
+      "durationFrames": 296
+    },
+    {
+      "id": "warn",
+      "speaker": "intan",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 9850.1,
+      "endMs": 18439.4,
+      "startSec": 9.85,
+      "endSec": 18.439,
+      "startFrame": 296,
+      "endFrame": 553,
+      "durationFrames": 257
+    },
+    {
+      "id": "fridge_inspect",
+      "speaker": "reza",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 18439.4,
+      "endMs": 28196.6,
+      "startSec": 18.439,
+      "endSec": 28.197,
+      "startFrame": 553,
+      "endFrame": 846,
+      "durationFrames": 293
+    },
+    {
+      "id": "label_reveal",
+      "speaker": "reza",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 28196.6,
+      "endMs": 38645.9,
+      "startSec": 28.197,
+      "endSec": 38.646,
+      "startFrame": 846,
+      "endFrame": 1159,
+      "durationFrames": 313
+    },
+    {
+      "id": "owner_voice",
+      "speaker": "surya",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 38645.9,
+      "endMs": 44965.0,
+      "startSec": 38.646,
+      "endSec": 44.965,
+      "startFrame": 1159,
+      "endFrame": 1349,
+      "durationFrames": 190
+    },
+    {
+      "id": "punchline",
+      "speaker": "reza",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 44965.0,
+      "endMs": 55819.7,
+      "startSec": 44.965,
+      "endSec": 55.82,
+      "startFrame": 1349,
+      "endFrame": 1675,
+      "durationFrames": 326
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+import React from "react";
+import { loadFont as loadSans } from "@remotion/google-fonts/PlusJakartaSans";
+import { loadFont as loadMono } from "@remotion/google-fonts/JetBrainsMono";
+import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
+import { REELS_SAFE_ZONE } from "../lib/safeZone";
+import timeline from "../data/ep53_timeline.json";
+
+const { fontFamily: sansFont } = loadSans("normal", { weights: ["700", "800"], subsets: ["latin"] });
+const { fontFamily: monoFont } = loadMono("normal", { weights: ["700"], subsets: ["latin"] });
+
+const SCENE_MAP = Object.fromEntries(
+  timeline.scenes.map((s) => [s.id, s])
+) as Record<string, (typeof timeline.scenes)[number]>;
+
+export const Ep53Overlays: React.FC = () => {
+  const frame = useCurrentFrame();
+  const sRev = SCENE_MAP.label_reveal;
+  const revMid = sRev.startFrame + Math.round(sRev.durationFrames * 0.52);
+
+  const blackoutStart = timeline.totalFrames - 28;
+  const showHookPill = frame >= 6 && frame < 110;
+  const hookOpacity = showHookPill
+    ? interpolate(frame, [6, 18, 94, 110], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+    : 0;
+
+  const showDataCard = frame >= sRev.startFrame + 10 && frame < revMid - 8;
+  const cardPop = showDataCard
+    ? interpolate(frame, [sRev.startFrame + 10, sRev.startFrame + 24], [0.92, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+        easing: Easing.bezier(0.16, 1, 0.3, 1),
+      })
+    : 1;
+
+  const blackout =
+    frame >= blackoutStart
+      ? interpolate(frame, [blackoutStart, blackoutStart + 10], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        })
+      : 0;
+
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <AbsoluteFill
+        style={{
+          background: "radial-gradient(ellipse at 50% 48%, rgba(0,0,0,0) 46%, rgba(15,10,6,0.78) 100%)",
+        }}
+      />
+
+      {showHookPill && (
+        <div
+          style={{
+            position: "absolute",
+            top: REELS_SAFE_ZONE.top,
+            left: REELS_SAFE_ZONE.left,
+            width: REELS_SAFE_ZONE.cardWidth,
+            boxSizing: "border-box",
+            display: "flex",
+            justifyContent: "center",
+            opacity: hookOpacity,
+          }}
+        >
+          <div
+            style={{
+              backgroundColor: "rgba(22, 14, 9, 0.90)",
+              border: "2px solid #d97706",
+              borderRadius: 16,
+              padding: "13px 22px",
+              fontFamily: monoFont,
+              fontSize: 22,
+              fontWeight: 700,
+              color: "#fef3c7",
+              letterSpacing: 1.0,
+              boxShadow: "0 0 24px rgba(217, 119, 6, 0.32)",
+            }}
+          >
+            01:20 WIB • KULKAS BEKAS RP 400 RB
+          </div>
+        </div>
+      )}
+
+      {showDataCard && (
+        <div
+          style={{
+            position: "absolute",
+            top: REELS_SAFE_ZONE.top,
+            left: REELS_SAFE_ZONE.left,
+            width: REELS_SAFE_ZONE.cardWidth,
+            boxSizing: "border-box",
+            scale: String(cardPop),
+            backgroundColor: "rgba(22, 14, 9, 0.92)",
+            border: "2px solid #d97706",
+            borderRadius: 18,
+            padding: "16px 24px",
+            boxShadow: "0 16px 40px rgba(0,0,0,0.72)",
+          }}
+        >
+          <div style={{ fontFamily: monoFont, fontSize: 20, color: "#fbbf24", letterSpacing: 1.4, marginBottom: 10 }}>
+            CEK KULKAS BEKAS
+          </div>
+          <div style={{ display: "flex", justifyContent: "space-between", gap: 16 }}>
+            <div style={{ flex: 1 }}>
+              <div style={{ fontFamily: monoFont, fontSize: 18, color: "#e5e7eb" }}>DAYA LISTRIK</div>
+              <div style={{ fontFamily: sansFont, fontSize: 27, fontWeight: 800, color: "#fef3c7" }}>
+                0 WATT (LEPAS)
+              </div>
+            </div>
+            <div style={{ flex: 1, textAlign: "right" }}>
+              <div style={{ fontFamily: monoFont, fontSize: 18, color: "#fca5a5" }}>SUHU KABIN</div>
+              <div style={{ fontFamily: sansFont, fontSize: 29, fontWeight: 800, color: "#ef4444" }}>
+                -18°C
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {blackout > 0 && <AbsoluteFill style={{ backgroundColor: `rgba(0,0,0,${blackout})` }} />}
+    </AbsoluteFill>
+  );
+};

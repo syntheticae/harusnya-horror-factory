@@ -52,6 +52,7 @@ import { DarkFinanceEp49 } from "./DarkFinanceEp49";
 import { DarkFinanceEp50 } from "./DarkFinanceEp50";
 import { DarkFinanceEp51 } from "./DarkFinanceEp51";
 import { DarkFinanceEp52 } from "./DarkFinanceEp52";
+import { DarkFinanceEp53 } from "./DarkFinanceEp53";
 import ep03Timeline from "./data/ep03_timeline.json";
 import ep04Timeline from "./data/ep04_timeline.json";
 import ep05Timeline from "./data/ep05_timeline.json";
@@ -102,6 +103,7 @@ import ep49Timeline from "./data/ep49_timeline.json";
 import ep50Timeline from "./data/ep50_timeline.json";
 import ep51Timeline from "./data/ep51_timeline.json";
 import ep52Timeline from "./data/ep52_timeline.json";
+import ep53Timeline from "./data/ep53_timeline.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -728,6 +730,18 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           episodeCode: "EP52",
           title: "Lift Lembur Berhenti di Lantai 13 — Di CCTV Ada Dua Orang",
+        }}
+      />
+      <Composition
+        id="DarkFinanceEp53"
+        component={DarkFinanceEp53}
+        durationInFrames={ep53Timeline.totalFrames}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          episodeCode: "EP53",
+          title: "Beli Kulkas Bekas Rp 400 Ribu — Kabel Belum Dicolok Tapi Sudah Berembun",
         }}
       />
     </Folder>
