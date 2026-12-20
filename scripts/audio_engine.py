@@ -6,7 +6,6 @@ import tempfile
 import wave
 from pathlib import Path
 
-import edge_tts
 import numpy as np
 
 VOICE = "id-ID-ArdiNeural"
@@ -42,6 +41,8 @@ async def synthesize_beat(
     rate: str = RATE,
     pitch: str = PITCH,
 ) -> list[dict]:
+    import edge_tts
+
     last_err: Exception | None = None
     for attempt in range(1, 6):
         try:
