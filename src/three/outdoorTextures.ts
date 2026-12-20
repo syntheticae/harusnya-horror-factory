@@ -8676,3 +8676,231 @@ export function getRouteNotice54Texture(): THREE.CanvasTexture {
   outdoorTextureCache.set(key, tex);
   return tex;
 }
+
+// ============================================================
+// EP55: TIANG TOA DESA TERANG BULAN (P1_MOONLIGHT)
+// ============================================================
+
+export function getMoonRoad55Texture(repeatX = 3, repeatY = 6): THREE.CanvasTexture {
+  const key = `moon_road_ep55_${repeatX}_${repeatY}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 512);
+  const rand = mulberry32(5501);
+  ctx.fillStyle = "#0b1422";
+  ctx.fillRect(0, 0, 512, 512);
+
+  for (let i = 0; i < 820; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(184, 212, 255, 0.08)" : "rgba(4, 9, 18, 0.34)";
+    ctx.fillRect(rand() * 512, rand() * 512, 3, 3);
+  }
+  ctx.strokeStyle = "rgba(125, 211, 252, 0.14)";
+  ctx.lineWidth = 4;
+  for (let y = 0; y < 512; y += 128) {
+    ctx.beginPath();
+    ctx.moveTo(0, y);
+    ctx.lineTo(512, y);
+    ctx.stroke();
+  }
+  // Faint pale village road center stones
+  ctx.fillStyle = "rgba(148, 163, 184, 0.16)";
+  for (let y = 24; y < 512; y += 96) {
+    ctx.fillRect(244, y, 24, 52);
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(repeatX, repeatY);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getToaSign55Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `toa_sign_ep55_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 160);
+  ctx.fillStyle = isTwist ? "#2a070d" : "#0b1a30";
+  ctx.fillRect(0, 0, 512, 160);
+
+  ctx.strokeStyle = isTwist ? "#ef4444" : "#7dd3fc";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(8, 8, 496, 144);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fecaca" : "#e0f2fe";
+  ctx.font = "bold 28px sans-serif";
+  ctx.fillText(isTwist ? "PENYIAR MALAM: IRFAN" : "SIMPANG TIMUR • TOA DESA", 256, 74);
+
+  ctx.fillStyle = isTwist ? "#fca5a5" : "#93c5fd";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText(isTwist ? "TOA NONAKTIF 2021" : "01:45 WIB • NONAKTIF", 256, 122);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getAmpMeter55Texture(mode: boolean | "punch" = false): THREE.CanvasTexture {
+  const isPunch = mode === "punch";
+  const isTwist = mode === true || isPunch;
+  const key = `amp_meter_ep55_${isPunch ? "punch" : isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 300);
+  ctx.fillStyle = isTwist ? "#23070b" : "#071424";
+  ctx.fillRect(0, 0, 512, 300);
+
+  ctx.strokeStyle = isTwist ? "#ef4444" : "#7dd3fc";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(10, 10, 492, 280);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fca5a5" : "#bae6fd";
+  ctx.font = "bold 22px monospace";
+  ctx.fillText(
+    isPunch ? "PENYIAR MALAM: IRFAN" : isTwist ? "SIARAN AKTIF • 01:45 WIB" : "DAYA: 0 VOLT • MATI",
+    256,
+    56
+  );
+
+  // VU meter arc / bar visualization
+  ctx.fillStyle = isTwist ? "#450a0a" : "#0f2238";
+  ctx.fillRect(46, 86, 420, 118);
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#38bdf8";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(46, 86, 420, 118);
+
+  const barCount = 12;
+  for (let i = 0; i < barCount; i++) {
+    const active = isTwist ? true : i < 1;
+    const h = 24 + i * 5.2;
+    ctx.fillStyle = !active ? "#1e293b" : isTwist ? (i > 6 ? "#ef4444" : "#f97316") : "#38bdf8";
+    ctx.fillRect(68 + i * 32, 190 - h, 22, h);
+  }
+
+  ctx.fillStyle = isTwist ? "rgba(69, 10, 10, 0.92)" : "rgba(15, 23, 42, 0.88)";
+  ctx.fillRect(28, 224, 456, 50);
+  ctx.fillStyle = isTwist ? "#fecaca" : "#e2e8f0";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText(
+    isPunch ? "MIKROFON MENYALA MERAH" : isTwist ? "PANGGILAN: IRFAN" : "SAKLAR UTAMA: OFF",
+    256,
+    257
+  );
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getBroadcastLog55Texture(): THREE.CanvasTexture {
+  const key = "broadcast_log_ep55";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 640);
+  const rand = mulberry32(5506);
+  ctx.fillStyle = "#eff6ff";
+  ctx.fillRect(0, 0, 512, 640);
+
+  for (let i = 0; i < 620; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(30, 58, 138, 0.05)" : "rgba(15, 23, 42, 0.05)";
+    ctx.fillRect(rand() * 512, rand() * 640, 4, 4);
+  }
+
+  ctx.strokeStyle = "#1e3a8a";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(20, 20, 472, 600);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#0f172a";
+  ctx.font = "bold 24px monospace";
+  ctx.fillText("BUKU SIARAN DESA • POS TIMUR", 256, 76);
+
+  ctx.fillStyle = "#1d4ed8";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText("PERANGKAT TOA • SIMPANG BULAN", 256, 114);
+
+  ctx.strokeStyle = "#1e3a8a";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(44, 138);
+  ctx.lineTo(468, 138);
+  ctx.stroke();
+
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText("STATUS   : NONAKTIF 12 OKT 2021", 44, 198);
+  ctx.fillText("DAYA PLN : 0 VOLT (KABEL PUTUS)", 44, 240);
+  ctx.fillText("PENGUMUM : PAK MANTO (WAFAT 2021)", 44, 282);
+
+  ctx.fillStyle = "rgba(153, 27, 27, 0.14)";
+  ctx.fillRect(38, 336, 436, 158);
+  ctx.strokeStyle = "#991b1b";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(38, 336, 436, 158);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#991b1b";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText("BERITA DUKA MALAM INI:", 256, 382);
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 26px sans-serif";
+  ctx.fillText("IRFAN • 01:45 WIB", 256, 428);
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "bold 18px monospace";
+  ctx.fillText("JADWAL: PEGANG MIKROFON S/D SUBUH", 256, 468);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "italic 18px sans-serif";
+  ctx.fillText("Tinta masih basah meski kotak terkunci...", 256, 560);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getMicTag55Texture(): THREE.CanvasTexture {
+  const key = "mic_tag_ep55";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 220);
+  ctx.fillStyle = "#2b070c";
+  ctx.fillRect(0, 0, 512, 220);
+
+  ctx.strokeStyle = "#ef4444";
+  ctx.lineWidth = 10;
+  ctx.strokeRect(10, 10, 492, 200);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#fecaca";
+  ctx.font = "bold 34px sans-serif";
+  ctx.fillText("PENYIAR MALAM: IRFAN", 256, 98);
+
+  ctx.fillStyle = "#fca5a5";
+  ctx.font = "bold 23px monospace";
+  ctx.fillText("TOA NONAKTIF 2021", 256, 158);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+

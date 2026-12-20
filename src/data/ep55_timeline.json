@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 55745.0,
+  "totalDurationSec": 55.745,
+  "totalFrames": 1672,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "irfan",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 10627.5,
+      "startSec": 0.0,
+      "endSec": 10.627,
+      "startFrame": 0,
+      "endFrame": 319,
+      "durationFrames": 319
+    },
+    {
+      "id": "warn",
+      "speaker": "ningrum",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 10627.5,
+      "endMs": 18798.3,
+      "startSec": 10.627,
+      "endSec": 18.798,
+      "startFrame": 319,
+      "endFrame": 564,
+      "durationFrames": 245
+    },
+    {
+      "id": "amp_inspect",
+      "speaker": "irfan",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 18798.3,
+      "endMs": 29082.1,
+      "startSec": 18.798,
+      "endSec": 29.082,
+      "startFrame": 564,
+      "endFrame": 872,
+      "durationFrames": 308
+    },
+    {
+      "id": "log_reveal",
+      "speaker": "irfan",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 29082.1,
+      "endMs": 38532.5,
+      "startSec": 29.082,
+      "endSec": 38.532,
+      "startFrame": 872,
+      "endFrame": 1156,
+      "durationFrames": 284
+    },
+    {
+      "id": "announcer_voice",
+      "speaker": "manto",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 38532.5,
+      "endMs": 44630.0,
+      "startSec": 38.532,
+      "endSec": 44.63,
+      "startFrame": 1156,
+      "endFrame": 1339,
+      "durationFrames": 183
+    },
+    {
+      "id": "punchline",
+      "speaker": "irfan",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 44630.0,
+      "endMs": 55745.0,
+      "startSec": 44.63,
+      "endSec": 55.745,
+      "startFrame": 1339,
+      "endFrame": 1672,
+      "durationFrames": 333
+    }
+  ]
+}
