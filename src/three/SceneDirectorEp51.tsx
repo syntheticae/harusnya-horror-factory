@@ -49,7 +49,7 @@ function computeEp51Camera(frame: number): CameraTarget {
   if (frame < sWarn.startFrame) {
     const p = clampInterp(frame, [hookMid, sWarn.startFrame], [0, 1]);
     return {
-      pos: [interpolate(p, [0, 1], [0.46, 0.30]) + swayX, 1.46 + swayY, interpolate(p, [0, 1], [2.14, 1.80])],
+      pos: [interpolate(p, [0, 1], [0.54, 0.36]) + swayX, 1.46 + swayY, interpolate(p, [0, 1], [2.34, 1.98])],
       look: [-0.04, 1.24, -0.88],
       fov: 55,
     };
@@ -152,9 +152,9 @@ const Ep51World: React.FC = () => {
 
   const stageMode: Ep51StageMode = isMacroReceipt ? "macro_receipt" : "veranda";
   const coverOpenProgress =
-    frame < inspectMid
+    frame < inspectMid - 12
       ? 0
-      : clampInterp(frame, [inspectMid, inspectMid + 36], [0, 1], Easing.out(Easing.cubic));
+      : clampInterp(frame, [inspectMid - 12, inspectMid + 14], [0, 1], Easing.out(Easing.cubic));
   const isTwistMeter = frame >= inspectMid + 34;
   const doorOpenProgress = isDoorVoice
     ? clampInterp(frame, [sDoor.startFrame, sDoor.startFrame + 38], [0, 1], Easing.out(Easing.cubic))

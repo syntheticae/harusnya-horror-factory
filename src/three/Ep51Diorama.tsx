@@ -61,9 +61,9 @@ const HeroTokenMeter51Prop: React.FC<{
       <mesh geometry={geos.pillarGeo} position={[0, 0.78, -0.06]} castShadow receiveShadow>
         <meshStandardMaterial color="#27211b" roughness={0.90} />
       </mesh>
-      {/* Vertical steel conduit pipe */}
-      <mesh position={[0.10, 1.85, -0.06]} castShadow>
-        <cylinderGeometry args={[0.022, 0.022, 1.15, 12]} />
+      {/* Vertical steel conduit pipe cleanly along left pillar edge, below overhead sign */}
+      <mesh position={[-0.175, 1.56, -0.06]} castShadow>
+        <cylinderGeometry args={[0.020, 0.020, 0.72, 12]} />
         <meshStandardMaterial color="#64748b" roughness={0.42} metalness={0.78} />
       </mesh>
       <mesh position={[-0.10, 0.42, 0.02]} castShadow>
@@ -216,8 +216,8 @@ const HeroKosDoor51Prop: React.FC<{
         <planeGeometry args={[0.42, 0.18]} />
         <meshStandardMaterial map={plaqueTex} roughness={0.78} />
       </mesh>
-      {/* Hinged Wooden Door Leaf pivoting inward/left (-Z) */}
-      <group position={[-0.38, 0, 0.04]} rotation={[0, -clampedOpen * 1.68, 0]}>
+      {/* Hinged Wooden Door Leaf pivoting inward (-Z) clear of overhead signboard */}
+      <group position={[-0.38, 0, 0.04]} rotation={[0, clampedOpen * 1.72, 0]}>
         <mesh position={[0.38, 1.06, 0]} castShadow receiveShadow>
           <boxGeometry args={[0.76, 2.10, 0.055]} />
           <meshStandardMaterial color="#3b2618" roughness={0.86} />
