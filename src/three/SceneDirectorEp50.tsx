@@ -49,33 +49,33 @@ function computeEp50Camera(frame: number): CameraTarget {
   if (frame < sWarn.startFrame) {
     const p = clampInterp(frame, [hookMid, sWarn.startFrame], [0, 1]);
     return {
-      pos: [interpolate(p, [0, 1], [0.28, 0.18]) + swayX, 1.42 + swayY, interpolate(p, [0, 1], [1.46, 1.18])],
-      look: [0.06, 1.24, -0.35],
-      fov: 52,
+      pos: [interpolate(p, [0, 1], [0.46, 0.30]) + swayX, 1.46 + swayY, interpolate(p, [0, 1], [2.14, 1.80])],
+      look: [-0.04, 1.24, -0.88],
+      fov: 55,
     };
   }
   if (frame < sInsp.startFrame) {
     const p = clampInterp(frame, [sWarn.startFrame, sInsp.startFrame], [0, 1]);
     return {
-      pos: [swayX * 0.7, 1.44 + swayY * 0.7, interpolate(p, [0, 1], [2.14, 1.90])],
-      look: [0.0, 1.28, -0.05],
+      pos: [swayX * 0.7, 1.44 + swayY * 0.7, interpolate(p, [0, 1], [2.48, 2.22])],
+      look: [0.0, 1.26, -0.15],
       fov: 54,
     };
   }
   if (frame < inspectMid) {
     const p = clampInterp(frame, [sInsp.startFrame, inspectMid], [0, 1]);
     return {
-      pos: [interpolate(p, [0, 1], [0.34, 0.22]) + swayX, 1.42 + swayY, interpolate(p, [0, 1], [1.14, 0.62])],
-      look: [-0.14, 1.06, -1.04],
+      pos: [interpolate(p, [0, 1], [0.34, 0.22]) + swayX, 1.44 + swayY, interpolate(p, [0, 1], [1.26, 0.74])],
+      look: [-0.20, 1.08, -1.04],
       fov: 52,
     };
   }
   if (frame < sRev.startFrame) {
     const p = clampInterp(frame, [inspectMid, sRev.startFrame], [0, 1]);
     return {
-      pos: [0.06 + swayX * 0.3, 1.44 + swayY * 0.3, interpolate(p, [0, 1], [0.46, 0.24])],
-      look: [-0.08, 0.94, -1.04],
-      fov: 54,
+      pos: [-0.12 + swayX * 0.3, 1.66 + swayY * 0.3, interpolate(p, [0, 1], [0.76, 0.54])],
+      look: [-0.22, 1.00, -1.04],
+      fov: 56,
     };
   }
   if (frame < revMid) {
@@ -90,25 +90,25 @@ function computeEp50Camera(frame: number): CameraTarget {
     const p = clampInterp(frame, [revMid, sRec.startFrame], [0, 1]);
     const shake = Math.sin(frame * 0.72) * 0.008;
     return {
-      pos: [interpolate(p, [0, 1], [0.04, -0.02]) + shake, 1.42 + swayY * 0.5, interpolate(p, [0, 1], [0.84, 0.60])],
-      look: [0.02, 1.34, -0.45],
-      fov: 48,
+      pos: [interpolate(p, [0, 1], [0.06, 0.0]) + shake, 1.42 + swayY * 0.5, interpolate(p, [0, 1], [1.22, 0.94])],
+      look: [0.0, 1.32, -0.45],
+      fov: 52,
     };
   }
   if (frame < sPunch.startFrame) {
     const p = clampInterp(frame, [sRec.startFrame, sPunch.startFrame], [0, 1]);
     return {
-      pos: [interpolate(p, [0, 1], [0.32, 0.36]) + swayX * 0.4, 1.48 + swayY * 0.4, interpolate(p, [0, 1], [2.08, 1.88])],
-      look: [0.34, 1.38, -1.78],
-      fov: 52,
+      pos: [interpolate(p, [0, 1], [0.34, 0.38]) + swayX * 0.4, 1.48 + swayY * 0.4, interpolate(p, [0, 1], [2.12, 1.92])],
+      look: [0.22, 1.36, -1.68],
+      fov: 53,
     };
   }
 
   const blackoutStart = timeline.totalFrames - 28;
   const p = clampInterp(frame, [sPunch.startFrame, blackoutStart], [0, 1]);
   return {
-    pos: [interpolate(p, [0, 1], [0.08, -0.04]) + swayX * 0.3, interpolate(p, [0, 1], [1.46, 1.54]) + swayY * 0.3, interpolate(p, [0, 1], [1.72, 1.28])],
-    look: [-0.06, interpolate(p, [0, 1], [1.36, 1.66]), -1.74],
+    pos: [interpolate(p, [0, 1], [0.12, -0.02]) + swayX * 0.3, interpolate(p, [0, 1], [1.46, 1.54]) + swayY * 0.3, interpolate(p, [0, 1], [1.82, 1.36])],
+    look: [-0.06, interpolate(p, [0, 1], [1.34, 1.64]), -1.74],
     fov: 55,
   };
 }
@@ -161,7 +161,7 @@ const Ep50World: React.FC = () => {
     : 0;
   const isTwistSign = frame >= sPunch.startFrame + 60;
 
-  const fajarHookZ = clampInterp(frame, [hookMid, sWarn.startFrame], [0.24, -0.20]);
+  const fajarHookZ = clampInterp(frame, [hookMid, sWarn.startFrame], [0.20, -0.35]);
   const fajarWalkZ = clampInterp(frame, [sInsp.startFrame, inspectMid], [-0.02, -0.60]);
 
   return (
@@ -183,8 +183,8 @@ const Ep50World: React.FC = () => {
         <SeamlessCharacter
           role="fajar"
           frame={frame}
-          position={[0.16, 0, fajarHookZ]}
-          rotationY={Math.PI - 0.18}
+          position={[0.26, 0, fajarHookZ]}
+          rotationY={Math.PI - 0.34}
           expression="tense"
           walkPhase={frame * 0.16}
           holdingProp="phone"
@@ -245,9 +245,9 @@ const Ep50World: React.FC = () => {
 
       {isRecipient && (
         <>
-          <SeamlessCharacter role="fajar" frame={frame} position={[0.76, 0, -0.22]} rotationY={2.54} expression="shocked" headYaw={-0.12} />
-          <SeamlessCharacter role="harun" frame={frame} position={[0.34, 0, -1.78]} rotationY={0.04} expression="smirk" headPitch={0.04} />
-          <pointLight position={[0.34, 1.88, -1.52]} color="#dbeafe" intensity={1.6} distance={3.2} decay={1.2} />
+          <SeamlessCharacter role="fajar" frame={frame} position={[0.84, 0, -0.18]} rotationY={2.54} expression="shocked" headYaw={-0.12} />
+          <SeamlessCharacter role="harun" frame={frame} position={[0.42, 0, -1.68]} rotationY={0.04} expression="smirk" headPitch={0.04} />
+          <pointLight position={[0.42, 1.88, -1.42]} color="#dbeafe" intensity={1.6} distance={3.2} decay={1.2} />
         </>
       )}
 
@@ -263,7 +263,7 @@ const Ep50World: React.FC = () => {
         />
       )}
 
-      {isParcelMacro && <pointLight position={[-0.08, 1.56, -0.36]} color="#bae6fd" intensity={1.05} distance={2.6} decay={1.2} />}
+      {isParcelMacro && <pointLight position={[-0.22, 1.56, -0.36]} color="#bae6fd" intensity={1.05} distance={2.6} decay={1.2} />}
       {isTwistSign && !isMacroWaybill && !isHookWide && (
         <pointLight position={[-0.06, 2.22, -1.76]} color="#ef4444" intensity={1.25} distance={3.4} decay={1.2} />
       )}

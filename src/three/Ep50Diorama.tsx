@@ -34,9 +34,9 @@ const RailCrossingSignal50Prop: React.FC<{
   isTwistCrossing?: boolean;
 }> = ({ position = [0, 0, 0], rotationY = 0, frame, isTwistCrossing = false }) => {
   const pulseA = Math.sin(frame * 0.55) > 0;
-  const lampColor = isTwistCrossing ? "#ef4444" : "#f59e0b";
-  const intensityA = isTwistCrossing ? (pulseA ? 1.85 : 0.25) : 0.95;
-  const intensityB = isTwistCrossing ? (!pulseA ? 1.85 : 0.25) : 0.45;
+  const lampColor = isTwistCrossing ? "#dc2626" : "#f59e0b";
+  const intensityA = isTwistCrossing ? (pulseA ? 1.18 : 0.16) : 0.85;
+  const intensityB = isTwistCrossing ? (!pulseA ? 1.18 : 0.16) : 0.42;
 
   return (
     <group position={position} rotation={[0, rotationY, 0]}>
@@ -216,18 +216,18 @@ const HeroCourierScooter50Prop: React.FC<{
         <cylinderGeometry args={[0.018, 0.018, 0.48, 12]} />
         <meshStandardMaterial color="#0f172a" roughness={0.48} metalness={0.75} />
       </mesh>
-      {[-0.22, 0.22].map((mz, mi) => (
-        <group key={mi} position={[-0.24, 0.94, mz]}>
+      {[-0.25, 0.25].map((mz, mi) => (
+        <group key={mi} position={[-0.28, 0.94, mz]}>
           <mesh rotation={[Math.PI / 2, 0, 0]}>
             <cylinderGeometry args={[0.024, 0.024, 0.08, 10]} />
             <meshStandardMaterial color="#111317" roughness={0.9} />
           </mesh>
-          <mesh position={[0, 0.085, mz > 0 ? 0.03 : -0.03]} rotation={[mz > 0 ? 0.25 : -0.25, 0, 0]}>
-            <cylinderGeometry args={[0.008, 0.008, 0.16, 8]} />
+          <mesh position={[-0.08, 0.045, mz > 0 ? 0.04 : -0.04]} rotation={[mz > 0 ? 0.35 : -0.35, 0, 0.45]}>
+            <cylinderGeometry args={[0.008, 0.008, 0.14, 8]} />
             <meshStandardMaterial color="#64748b" roughness={0.4} metalness={0.85} />
           </mesh>
-          <mesh position={[0, 0.16, mz > 0 ? 0.055 : -0.055]}>
-            <boxGeometry args={[0.02, 0.055, 0.088]} />
+          <mesh position={[-0.12, 0.095, mz > 0 ? 0.065 : -0.065]}>
+            <boxGeometry args={[0.02, 0.052, 0.082]} />
             <meshStandardMaterial color="#0f172a" roughness={0.38} metalness={0.7} />
           </mesh>
         </group>
@@ -264,19 +264,23 @@ const HeroCourierScooter50Prop: React.FC<{
         decay={1.2}
       />
 
-      {/* Angled Handlebar Courier App Screen (facing camera +Z, roughness 0.78) */}
-      <group position={[-0.22, 1.00, 0.12]} rotation={[-0.22, 0.22, 0]}>
+      {/* Central Riser Bracket + Unobstructed Handlebar Courier App Screen (facing camera +Z, roughness 0.78) */}
+      <mesh position={[-0.22, 1.04, 0.04]}>
+        <cylinderGeometry args={[0.012, 0.014, 0.18, 10]} />
+        <meshStandardMaterial color="#334155" roughness={0.45} metalness={0.8} />
+      </mesh>
+      <group position={[-0.20, 1.13, 0.08]} rotation={[-0.18, 0.14, 0]}>
         <mesh castShadow>
-          <boxGeometry args={[0.21, 0.165, 0.018]} />
+          <boxGeometry args={[0.23, 0.18, 0.018]} />
           <meshStandardMaterial color="#0f172a" roughness={0.45} metalness={0.65} />
         </mesh>
         <mesh position={[0, 0, 0.011]}>
-          <planeGeometry args={[0.19, 0.145]} />
+          <planeGeometry args={[0.21, 0.16]} />
           <meshStandardMaterial
             map={screenTex}
-            emissive={isTwistCrossing ? "#ef4444" : "#38bdf8"}
+            emissive={isTwistCrossing ? "#dc2626" : "#38bdf8"}
             emissiveMap={screenTex}
-            emissiveIntensity={isTwistCrossing ? 0.68 : 0.56}
+            emissiveIntensity={isTwistCrossing ? 0.62 : 0.56}
             roughness={0.78}
           />
         </mesh>
@@ -488,15 +492,15 @@ export const Ep50Diorama: React.FC<Ep50DioramaProps> = ({
         </group>
 
         <RailCrossingSignal50Prop
-          position={[-0.70, 0, -1.46]}
+          position={[-0.82, 0, -1.46]}
           rotationY={0.14}
           frame={frame}
           isTwistCrossing={isTwistCrossing}
         />
 
         <HeroCourierScooter50Prop
-          position={[-0.18, 0, -1.04]}
-          rotationY={0.22}
+          position={[-0.30, 0, -1.04]}
+          rotationY={0.16}
           isTwistCrossing={isTwistCrossing}
           boxOpenProgress={boxOpenProgress}
           parcelOpacity={parcelOpacity}
