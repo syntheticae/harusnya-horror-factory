@@ -7722,3 +7722,222 @@ export function getCodWaybill50Texture(): THREE.CanvasTexture {
   outdoorTextureCache.set(key, tex);
   return tex;
 }
+
+export function getRainKosTile51Texture(repeatX = 3, repeatY = 6): THREE.CanvasTexture {
+  const key = `rain_kos_tile_ep51_${repeatX}_${repeatY}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 512);
+  const rand = mulberry32(5101);
+  ctx.fillStyle = "#18130d";
+  ctx.fillRect(0, 0, 512, 512);
+
+  // Veranda concrete tile grid
+  ctx.strokeStyle = "rgba(8, 6, 4, 0.72)";
+  ctx.lineWidth = 4;
+  for (let i = 0; i <= 512; i += 128) {
+    ctx.beginPath();
+    ctx.moveTo(i, 0);
+    ctx.lineTo(i, 512);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(0, i);
+    ctx.lineTo(512, i);
+    ctx.stroke();
+  }
+
+  // Wet amber-lit puddle sheen
+  for (let i = 0; i < 36; i++) {
+    const x = rand() * 512;
+    const y = rand() * 512;
+    const rx = 24 + rand() * 68;
+    const g = ctx.createRadialGradient(x, y, 2, x, y, rx);
+    g.addColorStop(0, "rgba(180, 120, 48, 0.22)");
+    g.addColorStop(1, "rgba(24, 19, 13, 0)");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(x, y, rx, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  for (let i = 0; i < 4200; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(254,243,199,0.05)" : "rgba(0,0,0,0.18)";
+    ctx.fillRect(rand() * 512, rand() * 512, 2, 2);
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(repeatX, repeatY);
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getKosSign51Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `kos_sign_ep51_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 192);
+  ctx.fillStyle = isTwist ? "#2b090e" : "#1b1207";
+  ctx.fillRect(0, 0, 512, 192);
+
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#f59e0b";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(10, 10, 492, 172);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fecaca" : "#fef3c7";
+  ctx.font = "bold 30px sans-serif";
+  ctx.fillText(isTwist ? "TERIMA KASIH: GALIH" : "KOS GANG MELATI • BLOK B", 256, 82);
+
+  ctx.fillStyle = isTwist ? "#f87171" : "#fbbf24";
+  ctx.font = "bold 22px monospace";
+  ctx.fillText(isTwist ? "DAYA KAMARMU PADAM" : "KAMAR 09 — KOSONG 4 THN", 256, 134);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getMeterLcd51Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `meter_lcd_ep51_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 320);
+  ctx.fillStyle = isTwist ? "#2b080d" : "#181d14";
+  ctx.fillRect(0, 0, 512, 320);
+
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#f59e0b";
+  ctx.lineWidth = 10;
+  ctx.strokeRect(14, 14, 484, 292);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fca5a5" : "#fef08a";
+  ctx.font = "bold 30px monospace";
+  ctx.fillText(isTwist ? "TERIMA KASIH GALIH" : "0.04 kWh • ALARM", 256, 98);
+
+  ctx.fillStyle = isTwist ? "#450a0a" : "#2b200d";
+  ctx.fillRect(42, 130, 428, 108);
+  ctx.strokeStyle = isTwist ? "#ef4444" : "#d97706";
+  ctx.lineWidth = 4;
+  ctx.strokeRect(42, 130, 428, 108);
+
+  ctx.fillStyle = isTwist ? "#f87171" : "#fbbf24";
+  ctx.font = "bold 32px monospace";
+  ctx.fillText(isTwist ? "KAMAR 09: AKTIF 100%" : "KAMAR 09 — HABIS", 256, 198);
+
+  ctx.fillStyle = isTwist ? "#fecaca" : "#e5e7eb";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText(isTwist ? "BEBAN KAMARMU DIALIHKAN" : "MASUKKAN KODE TOKEN", 256, 276);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getDoorPlaque51Texture(): THREE.CanvasTexture {
+  const key = "door_plaque_ep51";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(256, 128);
+  ctx.fillStyle = "#261a12";
+  ctx.fillRect(0, 0, 256, 128);
+  ctx.strokeStyle = "#b45309";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(8, 8, 240, 112);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#fef3c7";
+  ctx.font = "bold 24px monospace";
+  ctx.fillText("KAMAR", 128, 46);
+  ctx.fillStyle = "#f59e0b";
+  ctx.font = "bold 52px sans-serif";
+  ctx.fillText("09", 128, 102);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getTokenReceipt51Texture(): THREE.CanvasTexture {
+  const key = "token_receipt_ep51";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 640);
+  const rand = mulberry32(5119);
+  ctx.fillStyle = "#f3ede2";
+  ctx.fillRect(0, 0, 512, 640);
+
+  for (let i = 0; i < 640; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(180, 83, 9, 0.06)" : "rgba(127, 29, 29, 0.06)";
+    ctx.fillRect(rand() * 512, rand() * 640, 4, 4);
+  }
+
+  ctx.strokeStyle = "#78350f";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(20, 20, 472, 600);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#1c1917";
+  ctx.font = "bold 25px monospace";
+  ctx.fillText("STRUK TOKEN PRABAYAR", 256, 78);
+
+  ctx.fillStyle = "#b45309";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText("ID METER: 09-4410-2022", 256, 116);
+
+  ctx.strokeStyle = "#78350f";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(44, 140);
+  ctx.lineTo(468, 140);
+  ctx.stroke();
+
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText("NOMINAL : RP 20.000", 46, 202);
+  ctx.fillText("STATUS  : KAMAR 09 AKTIF", 46, 244);
+  ctx.fillText("PENGISI : GALIH", 46, 286);
+
+  ctx.fillStyle = "rgba(153, 27, 27, 0.14)";
+  ctx.fillRect(38, 336, 436, 154);
+  ctx.strokeStyle = "#991b1b";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(38, 336, 436, 154);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#991b1b";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText("PERINGATAN DAYA:", 256, 382);
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 24px sans-serif";
+  ctx.fillText("SAKLAR UTAMA DICABUT", 256, 426);
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "bold 17px monospace";
+  ctx.fillText("BEBAN: 1 PENGHUNI DI DALAM", 256, 466);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "italic 18px sans-serif";
+  ctx.fillText("Terima kasih sudah menyalakan...", 256, 560);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}

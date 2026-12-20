@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 56816.9,
+  "totalDurationSec": 56.817,
+  "totalFrames": 1705,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "galih",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 9943.1,
+      "startSec": 0.0,
+      "endSec": 9.943,
+      "startFrame": 0,
+      "endFrame": 298,
+      "durationFrames": 298
+    },
+    {
+      "id": "neighbor_warn",
+      "speaker": "wulan",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 9943.1,
+      "endMs": 17897.4,
+      "startSec": 9.943,
+      "endSec": 17.897,
+      "startFrame": 298,
+      "endFrame": 537,
+      "durationFrames": 239
+    },
+    {
+      "id": "meter_inspect",
+      "speaker": "galih",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 17897.4,
+      "endMs": 28388.0,
+      "startSec": 17.897,
+      "endSec": 28.388,
+      "startFrame": 537,
+      "endFrame": 852,
+      "durationFrames": 315
+    },
+    {
+      "id": "token_reveal",
+      "speaker": "galih",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 28388.0,
+      "endMs": 38827.0,
+      "startSec": 28.388,
+      "endSec": 38.827,
+      "startFrame": 852,
+      "endFrame": 1165,
+      "durationFrames": 313
+    },
+    {
+      "id": "door_voice",
+      "speaker": "darmo",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 38827.0,
+      "endMs": 45146.1,
+      "startSec": 38.827,
+      "endSec": 45.146,
+      "startFrame": 1165,
+      "endFrame": 1354,
+      "durationFrames": 189
+    },
+    {
+      "id": "punchline",
+      "speaker": "galih",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 45146.1,
+      "endMs": 56816.9,
+      "startSec": 45.146,
+      "endSec": 56.817,
+      "startFrame": 1354,
+      "endFrame": 1705,
+      "durationFrames": 351
+    }
+  ]
+}

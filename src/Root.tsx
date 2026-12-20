@@ -50,6 +50,7 @@ import { DarkFinanceEp47 } from "./DarkFinanceEp47";
 import { DarkFinanceEp48 } from "./DarkFinanceEp48";
 import { DarkFinanceEp49 } from "./DarkFinanceEp49";
 import { DarkFinanceEp50 } from "./DarkFinanceEp50";
+import { DarkFinanceEp51 } from "./DarkFinanceEp51";
 import ep03Timeline from "./data/ep03_timeline.json";
 import ep04Timeline from "./data/ep04_timeline.json";
 import ep05Timeline from "./data/ep05_timeline.json";
@@ -98,6 +99,7 @@ import ep47Timeline from "./data/ep47_timeline.json";
 import ep48Timeline from "./data/ep48_timeline.json";
 import ep49Timeline from "./data/ep49_timeline.json";
 import ep50Timeline from "./data/ep50_timeline.json";
+import ep51Timeline from "./data/ep51_timeline.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -700,6 +702,18 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           episodeCode: "EP50",
           title: "Order Paket COD Perlintasan Rel KM 07 — Penerima Wafat 7 Hari Lalu",
+        }}
+      />
+      <Composition
+        id="DarkFinanceEp51"
+        component={DarkFinanceEp51}
+        durationInFrames={ep51Timeline.totalFrames}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          episodeCode: "EP51",
+          title: "Meteran Token Listrik Kamar 09 Pas Hujan Deras — Saklar Dicabut 4 Tahun",
         }}
       />
     </Folder>
