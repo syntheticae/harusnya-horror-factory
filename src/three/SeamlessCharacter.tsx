@@ -56,7 +56,10 @@ export type SeamlessCharacterProps = {
     | "bayu"
     | "reza"
     | "intan"
-    | "surya";
+    | "surya"
+    | "tari"
+    | "budi"
+    | "karto";
   frame: number;
   position?: [number, number, number];
   rotationY?: number;
@@ -201,7 +204,10 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
   const isReza = role === "reza";
   const isIntan = role === "intan";
   const isSurya = role === "surya";
-  const isFemale = isNadia || isSari || isTara || isRatna || isMaya || isWulan || isCitra || isIntan;
+  const isTari = role === "tari";
+  const isBudi = role === "budi";
+  const isKarto = role === "karto";
+  const isFemale = isNadia || isSari || isTara || isRatna || isMaya || isWulan || isCitra || isIntan || isTari;
   const isLongSleeve =
     isBoss ||
     isScammer ||
@@ -229,7 +235,10 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
     isBayu ||
     isReza ||
     isIntan ||
-    isSurya;
+    isSurya ||
+    isTari ||
+    isBudi ||
+    isKarto;
   const clayBump = useMemo(() => getClayBumpTexture(), []);
   const note50kTex = useMemo(() => getBanknoteTexture("50k"), []);
   const note100kTex = useMemo(() => getBanknoteTexture("100k"), []);
@@ -572,6 +581,35 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
         shoes: "#0c0b0a",
       };
     }
+    if (isTari) {
+      return {
+        skin: "#e1b596",
+        hair: "#16111c",
+        shirt: "#5b4269",
+        trim: "#fb923c",
+        pants: "#191524",
+        shoes: "#110e18",
+      };
+    }
+    if (isBudi) {
+      return {
+        skin: "#d6a47e",
+        hair: "#18181b",
+        shirt: "#284240",
+        trim: "#cbd5e1",
+        pants: "#14181f",
+        shoes: "#0e1116",
+      };
+    }
+    if (isKarto) {
+      return {
+        skin: "#c8b1a0",
+        hair: "#475569",
+        shirt: "#272336",
+        pants: "#121119",
+        shoes: "#0b0a0f",
+      };
+    }
     if (isRaka) {
       return {
         skin: "#d8a682",
@@ -596,6 +634,7 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
     isBayu,
     isBoss,
     isBroker,
+    isBudi,
     isChef,
     isCitra,
     isDamar,
@@ -607,6 +646,7 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
     isHarun,
     isHendra,
     isIntan,
+    isKarto,
     isMaya,
     isNadia,
     isRaka,
@@ -617,6 +657,7 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
     isStranger,
     isSurya,
     isTara,
+    isTari,
     isWulan,
     isYusuf,
   ]);
@@ -927,7 +968,13 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
                                                     ? "#6b341c"
                                                     : isSurya
                                                       ? "#241f1c"
-                                                      : "#11141a";
+                                                      : isTari
+                                                        ? "#3f2d4a"
+                                                        : isBudi
+                                                          ? "#1b2e2c"
+                                                          : isKarto
+                                                            ? "#1a1726"
+                                                            : "#11141a";
     const armScale = isFemale ? 0.80 : 1.0;
     const armOffsetX = isFemale ? sign * 0.178 : sign * 0.218;
     const armOffsetY = (isFemale ? 1.045 : 1.055) + breathY;
@@ -1051,16 +1098,16 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
           receiveShadow
         />
 
-        {/* Feminine Cinched Waist Sash, Hem Border & Delicate Pendant (Ratna / Nadia / Maya / Wulan / Citra / Intan) */}
-        {(isRatna || isNadia || isMaya || isWulan || isCitra || isIntan) && (
+        {/* Feminine Cinched Waist Sash, Hem Border & Delicate Pendant (Ratna / Nadia / Maya / Wulan / Citra / Intan / Tari) */}
+        {(isRatna || isNadia || isMaya || isWulan || isCitra || isIntan || isTari) && (
           <>
             <mesh position={[0, 0.78, 0]} castShadow>
               <cylinderGeometry args={[0.146, 0.152, 0.045, 26]} />
-              <meshStandardMaterial color={isRatna ? "#6e1d2a" : isMaya ? "#1e293b" : isWulan ? "#29151c" : isCitra ? "#0f766e" : isIntan ? "#2c1810" : "#2f3e3b"} roughness={0.68} />
+              <meshStandardMaterial color={isRatna ? "#6e1d2a" : isMaya ? "#1e293b" : isWulan ? "#29151c" : isCitra ? "#0f766e" : isIntan ? "#2c1810" : isTari ? "#2e1f38" : "#2f3e3b"} roughness={0.68} />
             </mesh>
             <mesh position={[0, 0.296, 0]}>
               <cylinderGeometry args={[0.287, 0.293, 0.032, 28]} />
-              <meshStandardMaterial color={isRatna ? "#6e1d2a" : isMaya ? "#1e293b" : isWulan ? "#29151c" : isCitra ? "#0f766e" : isIntan ? "#2c1810" : "#2f3e3b"} roughness={0.74} />
+              <meshStandardMaterial color={isRatna ? "#6e1d2a" : isMaya ? "#1e293b" : isWulan ? "#29151c" : isCitra ? "#0f766e" : isIntan ? "#2c1810" : isTari ? "#2e1f38" : "#2f3e3b"} roughness={0.74} />
             </mesh>
             <mesh position={[0, 1.115, 0.168]}>
               <sphereGeometry args={[0.015, 12, 10]} />
@@ -1357,16 +1404,38 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
             <meshStandardMaterial color="#1f1a16" roughness={0.88} />
           </mesh>
         )}
+
+        {/* Budi Utility Jacket Zipper & Chest Pocket */}
+        {isBudi && (
+          <>
+            <mesh position={[0, 1.00, 0.246]} rotation={[0.12, 0, 0]}>
+              <boxGeometry args={[0.020, 0.40, 0.010]} />
+              <meshStandardMaterial color="#1b2e2c" roughness={0.48} metalness={0.55} />
+            </mesh>
+            <mesh position={[0.08, 0.98, 0.244]} rotation={[-0.08, 0.12, 0]}>
+              <boxGeometry args={[0.072, 0.068, 0.012]} />
+              <meshStandardMaterial color="#213735" roughness={0.84} />
+            </mesh>
+          </>
+        )}
+
+        {/* Karto Dark Shirt Inner Placket */}
+        {isKarto && (
+          <mesh position={[0, 1.00, 0.245]} rotation={[0.12, 0, 0]}>
+            <boxGeometry args={[0.048, 0.40, 0.010]} />
+            <meshStandardMaterial color="#15121f" roughness={0.86} />
+          </mesh>
+        )}
       </group>
 
       {/* SEAMLESS NECK & COLLAR */}
       <mesh position={[0, 1.26, 0]} material={materials.skin} castShadow receiveShadow>
         <cylinderGeometry args={isFemale ? [0.082, 0.098, 0.25, 22] : [0.106, 0.132, 0.25, 22]} />
       </mesh>
-      {isRatna || isNadia || isMaya || isWulan || isCitra || isIntan ? (
+      {isRatna || isNadia || isMaya || isWulan || isCitra || isIntan || isTari ? (
         <mesh position={[0, 1.192, 0.01]} rotation={[Math.PI / 2 + 0.08, 0, 0]} scale={[1.04, 0.85, 1]}>
           <torusGeometry args={[0.104, 0.012, 12, 24]} />
-          <meshStandardMaterial color={isRatna ? "#6e1d2a" : isMaya ? "#1e293b" : isWulan ? "#29151c" : isCitra ? "#0f766e" : isIntan ? "#2c1810" : "#2f3e3b"} roughness={0.7} />
+          <meshStandardMaterial color={isRatna ? "#6e1d2a" : isMaya ? "#1e293b" : isWulan ? "#29151c" : isCitra ? "#0f766e" : isIntan ? "#2c1810" : isTari ? "#2e1f38" : "#2f3e3b"} roughness={0.7} />
         </mesh>
       ) : (
         <mesh position={[0, 1.205, 0.01]} rotation={[Math.PI / 2 + 0.08, 0, 0]} scale={[1.08, 0.88, 1]} castShadow>
@@ -1442,7 +1511,7 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
 
         {/* Sculpted Hair Cap + Organic Rounded Locks */}
         <group>
-          {!(isRatna || isNadia || isMaya || isWulan || isCitra || isIntan) && (
+          {!(isRatna || isNadia || isMaya || isWulan || isCitra || isIntan || isTari) && (
             <mesh
               position={[0, 0.165, -0.022]}
               geometry={geometries.hairCapGeo}
@@ -1458,20 +1527,20 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
                 <capsuleGeometry args={[0.032, 0.12, 6, 10]} />
               </mesh>
             ))}
-          {isBoss || isBroker || isDealer || isAldi || isHarun || isDarmo || isBayu || isSurya ? (
+          {isBoss || isBroker || isDealer || isAldi || isHarun || isDarmo || isBayu || isSurya || isKarto ? (
             <>
-              {/* Slicked back front wave + soft silver temple sweeps (Boss / Harun / Darmo / Bayu / Surya) */}
+              {/* Slicked back front wave + soft silver temple sweeps (Boss / Harun / Darmo / Bayu / Surya / Karto) */}
               <mesh position={[0.03, 0.215, 0.175]} rotation={[-0.25, 0.10, Math.PI / 2 - 0.12]} material={materials.hair} castShadow>
                 <capsuleGeometry args={[0.068, 0.30, 8, 14]} />
               </mesh>
-              {(isBoss || isHarun || isDarmo || isBayu || isSurya) && ([-1, 1] as const).map((side) => (
+              {(isBoss || isHarun || isDarmo || isBayu || isSurya || isKarto) && ([-1, 1] as const).map((side) => (
                 <mesh key={side} position={[side * 0.272, 0.095, 0.055]} rotation={[0.25, 0, 0]}>
                   <capsuleGeometry args={[0.022, 0.06, 6, 10]} />
                   <meshStandardMaterial color="#808892" roughness={0.65} />
                 </mesh>
               ))}
             </>
-          ) : isRatna || isNadia || isMaya || isWulan || isCitra || isIntan ? (
+          ) : isRatna || isNadia || isMaya || isWulan || isCitra || isIntan || isTari ? (
             <>
               {/* Smooth high crown dome leaving clean rounded hairline across forehead */}
               <mesh position={[0, 0.132, -0.064]} scale={[1.02, 0.88, 0.96]} material={materials.hair} castShadow receiveShadow>

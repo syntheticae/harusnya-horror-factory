@@ -8444,3 +8444,235 @@ export function getFridgeTag53Texture(): THREE.CanvasTexture {
   outdoorTextureCache.set(key, tex);
   return tex;
 }
+
+export function getDuskRoad54Texture(repeatX = 3, repeatY = 6): THREE.CanvasTexture {
+  const key = `dusk_road_ep54_${repeatX}_${repeatY}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 512);
+  const rand = mulberry32(5401);
+  ctx.fillStyle = "#14101f";
+  ctx.fillRect(0, 0, 512, 512);
+
+  // Subtle asphalt grain
+  for (let i = 0; i < 4500; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(196, 181, 253, 0.045)" : "rgba(0, 0, 0, 0.22)";
+    ctx.fillRect(rand() * 512, rand() * 512, 2, 2);
+  }
+
+  // Faint worn dashed center road line
+  ctx.fillStyle = "rgba(251, 146, 60, 0.28)";
+  for (let y = 16; y < 512; y += 96) {
+    ctx.fillRect(248, y, 16, 48);
+  }
+
+  // Dusk puddle sheen reflecting twilight violet & orange
+  for (let i = 0; i < 24; i++) {
+    const x = rand() * 512;
+    const y = rand() * 512;
+    const rx = 28 + rand() * 72;
+    const g = ctx.createRadialGradient(x, y, 2, x, y, rx);
+    g.addColorStop(0, rand() > 0.5 ? "rgba(165, 180, 252, 0.14)" : "rgba(251, 146, 60, 0.14)");
+    g.addColorStop(1, "rgba(20, 16, 31, 0)");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(x, y, rx, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(repeatX, repeatY);
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getRouteSign54Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `route_sign_ep54_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 160);
+  ctx.fillStyle = isTwist ? "#2b080d" : "#181326";
+  ctx.fillRect(0, 0, 512, 160);
+
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#fb923c";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(10, 10, 492, 140);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fecaca" : "#ffedd5";
+  ctx.font = "bold 25px sans-serif";
+  ctx.fillText(isTwist ? "PENUMPANG TERAKHIR: TARI" : "TRAYEK 06 • PASAR LAMA", 256, 68);
+
+  ctx.fillStyle = isTwist ? "#f87171" : "#fdba74";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText(isTwist ? "TRAYEK 06 DIHAPUS 2021" : "JURUSAN SENJA • 18:12 WIB", 256, 116);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getAngkotBoard54Texture(mode: boolean | "punch" = false): THREE.CanvasTexture {
+  const isPunch = mode === "punch";
+  const isTwist = mode === true || isPunch;
+  const key = `angkot_board_ep54_${isPunch ? "punch" : isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 160);
+  ctx.fillStyle = isTwist ? "#29070c" : "#10213d";
+  ctx.fillRect(0, 0, 512, 160);
+
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#eab308";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(8, 8, 496, 144);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fca5a5" : "#fde047";
+  ctx.font = isPunch ? "bold 28px sans-serif" : "bold 36px monospace";
+  ctx.fillText(
+    isPunch ? "PENUMPANG TERAKHIR: TARI" : isTwist ? "06 • 1 KURSI TERSISA" : "06 • PASAR LAMA",
+    256,
+    80
+  );
+
+  ctx.fillStyle = isTwist ? "#fecaca" : "#e2e8f0";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText(isPunch ? "JURUSAN TIKUNGAN GELAP" : isTwist ? "NONAKTIF SEJAK 2021" : "ANGKOT BIRU • TARIF RP 5 RB", 256, 126);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getAngkotMirror54Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `angkot_mirror_ep54_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 340);
+  ctx.fillStyle = isTwist ? "#21070b" : "#151226";
+  ctx.fillRect(0, 0, 512, 340);
+
+  ctx.strokeStyle = isTwist ? "#ef4444" : "#fb923c";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(12, 12, 488, 316);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fca5a5" : "#fdba74";
+  ctx.font = "bold 22px monospace";
+  ctx.fillText(isTwist ? "REFLEKSI SPION KABIN" : "KACA SPION TRAYEK 06", 256, 56);
+
+  // Empty bench silhouette in twist vs blurred heads in base
+  ctx.fillStyle = isTwist ? "#450a0a" : "#312e4f";
+  ctx.fillRect(68, 178, 376, 68);
+  ctx.strokeStyle = isTwist ? "#ef4444" : "#a5b4fc";
+  ctx.lineWidth = 4;
+  ctx.strokeRect(68, 178, 376, 68);
+
+  if (!isTwist) {
+    ctx.fillStyle = "#94a3b8";
+    for (const cx of [140, 256, 372]) {
+      ctx.beginPath();
+      ctx.arc(cx, 128, 28, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  } else {
+    ctx.fillStyle = "#f87171";
+    ctx.font = "bold 30px sans-serif";
+    ctx.fillText("BANGKU KOSONG", 256, 138);
+  }
+
+  ctx.fillStyle = isTwist ? "rgba(69, 10, 10, 0.90)" : "rgba(30, 27, 46, 0.90)";
+  ctx.fillRect(24, 268, 464, 48);
+  ctx.fillStyle = isTwist ? "#fecaca" : "#fed7aa";
+  ctx.font = "bold 22px monospace";
+  ctx.fillText(isTwist ? "TIDAK ADA BAYANGAN" : "PENUH • TANPA SUARA", 256, 300);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getRouteNotice54Texture(): THREE.CanvasTexture {
+  const key = "route_notice_ep54";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 640);
+  const rand = mulberry32(5406);
+  ctx.fillStyle = "#f5f3ff";
+  ctx.fillRect(0, 0, 512, 640);
+
+  for (let i = 0; i < 620; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(234, 88, 12, 0.05)" : "rgba(76, 29, 149, 0.05)";
+    ctx.fillRect(rand() * 512, rand() * 640, 4, 4);
+  }
+
+  ctx.strokeStyle = "#4c1d95";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(20, 20, 472, 600);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#1e1b2e";
+  ctx.font = "bold 26px monospace";
+  ctx.fillText("PENGUMUMAN TRAYEK 06", 256, 76);
+
+  ctx.fillStyle = "#c2410c";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText("DISHUB • JURUSAN PASAR LAMA", 256, 114);
+
+  ctx.strokeStyle = "#4c1d95";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(44, 138);
+  ctx.lineTo(468, 138);
+  ctx.stroke();
+
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText("STATUS  : DIHAPUS 19 NOV 2021", 46, 198);
+  ctx.fillText("UNIT    : ANGKOT BIRU #06", 46, 240);
+  ctx.fillText("WAKTU   : 18:12 WIB (MAGHRIB)", 46, 282);
+
+  ctx.fillStyle = "rgba(153, 27, 27, 0.14)";
+  ctx.fillRect(38, 332, 436, 160);
+  ctx.strokeStyle = "#991b1b";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(38, 332, 436, 160);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#991b1b";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText("CATATAN INSIDEN:", 256, 378);
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 24px sans-serif";
+  ctx.fillText("JURANG MAGHRIB • 7 KORBAN", 256, 424);
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "bold 17px monospace";
+  ctx.fillText("SOPIR: KARTO — HILANG 2021", 256, 466);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "italic 18px sans-serif";
+  ctx.fillText("Kursi tersisa: 1 penumpang baru...", 256, 560);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}

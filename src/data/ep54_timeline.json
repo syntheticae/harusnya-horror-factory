@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 55578.8,
+  "totalDurationSec": 55.579,
+  "totalFrames": 1667,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "tari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 0.0,
+      "endMs": 10794.2,
+      "startSec": 0.0,
+      "endSec": 10.794,
+      "startFrame": 0,
+      "endFrame": 324,
+      "durationFrames": 324
+    },
+    {
+      "id": "warn",
+      "speaker": "budi",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 10794.2,
+      "endMs": 17999.7,
+      "startSec": 10.794,
+      "endSec": 18.0,
+      "startFrame": 324,
+      "endFrame": 540,
+      "durationFrames": 216
+    },
+    {
+      "id": "angkot_inspect",
+      "speaker": "tari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 17999.7,
+      "endMs": 27803.2,
+      "startSec": 18.0,
+      "endSec": 27.803,
+      "startFrame": 540,
+      "endFrame": 834,
+      "durationFrames": 294
+    },
+    {
+      "id": "notice_reveal",
+      "speaker": "tari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 27803.2,
+      "endMs": 38214.3,
+      "startSec": 27.803,
+      "endSec": 38.214,
+      "startFrame": 834,
+      "endFrame": 1146,
+      "durationFrames": 312
+    },
+    {
+      "id": "driver_voice",
+      "speaker": "karto",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 38214.3,
+      "endMs": 44305.2,
+      "startSec": 38.214,
+      "endSec": 44.305,
+      "startFrame": 1146,
+      "endFrame": 1329,
+      "durationFrames": 183
+    },
+    {
+      "id": "punchline",
+      "speaker": "tari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 44305.2,
+      "endMs": 55578.8,
+      "startSec": 44.305,
+      "endSec": 55.579,
+      "startFrame": 1329,
+      "endFrame": 1667,
+      "durationFrames": 338
+    }
+  ]
+}
