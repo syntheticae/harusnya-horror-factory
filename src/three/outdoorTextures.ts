@@ -7941,3 +7941,265 @@ export function getTokenReceipt51Texture(): THREE.CanvasTexture {
   outdoorTextureCache.set(key, tex);
   return tex;
 }
+
+export function getTealLobbyFloor52Texture(repeatX = 3, repeatY = 6): THREE.CanvasTexture {
+  const key = `teal_lobby_floor_ep52_${repeatX}_${repeatY}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 512);
+  const rand = mulberry32(5201);
+  ctx.fillStyle = "#081718";
+  ctx.fillRect(0, 0, 512, 512);
+
+  // Glossy epoxy concrete tile joints
+  ctx.strokeStyle = "rgba(4, 12, 13, 0.85)";
+  ctx.lineWidth = 4;
+  for (let i = 0; i <= 512; i += 128) {
+    ctx.beginPath();
+    ctx.moveTo(i, 0);
+    ctx.lineTo(i, 512);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(0, i);
+    ctx.lineTo(512, i);
+    ctx.stroke();
+  }
+
+  // Subtle teal fluorescent reflections across damp lobby epoxy
+  for (let i = 0; i < 34; i++) {
+    const x = rand() * 512;
+    const y = rand() * 512;
+    const rx = 28 + rand() * 72;
+    const g = ctx.createRadialGradient(x, y, 2, x, y, rx);
+    g.addColorStop(0, "rgba(20, 184, 166, 0.16)");
+    g.addColorStop(1, "rgba(8, 23, 24, 0)");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(x, y, rx, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  for (let i = 0; i < 3800; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(153, 246, 228, 0.04)" : "rgba(0, 0, 0, 0.18)";
+    ctx.fillRect(rand() * 512, rand() * 512, 2, 2);
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(repeatX, repeatY);
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getLiftHeader52Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `lift_header_ep52_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 160);
+  ctx.fillStyle = isTwist ? "#2b080d" : "#071a1a";
+  ctx.fillRect(0, 0, 512, 160);
+
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#14b8a6";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(10, 10, 492, 140);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fecaca" : "#ccfbf1";
+  ctx.font = "bold 29px sans-serif";
+  ctx.fillText(isTwist ? "SHIFT LEMBUR: CITRA" : "LIFT SERVIS #02 • LOBI", 256, 70);
+
+  ctx.fillStyle = isTwist ? "#f87171" : "#5eead4";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText(isTwist ? "DIMULAI • LANTAI 13" : "LANTAI 13 NONAKTIF 2019", 256, 118);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getFloorLed52Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `floor_led_ep52_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(256, 96);
+  ctx.fillStyle = isTwist ? "#24060a" : "#051414";
+  ctx.fillRect(0, 0, 256, 96);
+
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#14b8a6";
+  ctx.lineWidth = 5;
+  ctx.strokeRect(6, 6, 244, 84);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#f87171" : "#5eead4";
+  ctx.font = "bold 44px monospace";
+  ctx.fillText(isTwist ? "FL 13 ▲" : "LT 13 •", 128, 63);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getCctvFeed52Texture(mode: boolean | "punch" = false): THREE.CanvasTexture {
+  const isPunch = mode === "punch";
+  const isTwist = mode === true || isPunch;
+  const key = `cctv_feed_ep52_${isPunch ? "punch" : isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 360);
+  const rand = mulberry32(isPunch ? 5299 : isTwist ? 5288 : 5244);
+
+  ctx.fillStyle = isTwist ? "#1f080b" : "#061918";
+  ctx.fillRect(0, 0, 512, 360);
+
+  // Subtle scanlines
+  ctx.fillStyle = isTwist ? "rgba(220, 38, 38, 0.08)" : "rgba(45, 212, 191, 0.08)";
+  for (let y = 0; y < 360; y += 6) {
+    ctx.fillRect(0, y, 512, 2);
+  }
+  for (let i = 0; i < 650; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(255,255,255,0.06)" : "rgba(0,0,0,0.22)";
+    ctx.fillRect(rand() * 512, rand() * 360, 3, 2);
+  }
+
+  // Framing brackets
+  ctx.strokeStyle = isTwist ? "#ef4444" : "#2dd4bf";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(14, 14, 484, 332);
+
+  // Top CAM label
+  ctx.textAlign = "left";
+  ctx.fillStyle = isTwist ? "#fca5a5" : "#99f6e4";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText("CAM-02 LIFT SERVIS", 30, 48);
+
+  ctx.textAlign = "right";
+  ctx.fillStyle = "#f87171";
+  ctx.fillText("● REC 02:35", 482, 48);
+
+  // Silhouette 1 (Citra foreground)
+  ctx.fillStyle = isTwist ? "#e2e8f0" : "#99f6e4";
+  ctx.beginPath();
+  ctx.arc(isTwist ? 190 : 256, 146, 28, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.roundRect(isTwist ? 150 : 216, 180, 80, 108, 22);
+  ctx.fill();
+
+  // Silhouette 2 (Unregistered figure behind Citra in twist/punch mode)
+  if (isTwist) {
+    ctx.fillStyle = "rgba(239, 68, 68, 0.85)";
+    ctx.beginPath();
+    ctx.arc(316, 128, 30, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.roundRect(274, 164, 84, 126, 20);
+    ctx.fill();
+    ctx.strokeStyle = "#fca5a5";
+    ctx.lineWidth = 3;
+    ctx.strokeRect(262, 90, 108, 206);
+  }
+
+  // Bottom bar status
+  ctx.fillStyle = isTwist ? "rgba(69, 10, 10, 0.88)" : "rgba(4, 47, 46, 0.88)";
+  ctx.fillRect(22, 294, 468, 44);
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fecaca" : "#5eead4";
+  ctx.font = isPunch ? "bold 19px monospace" : "bold 22px monospace";
+  ctx.fillText(
+    isPunch
+      ? "SHIFT LEMBUR CITRA DIMULAI"
+      : isTwist
+        ? "TERDETEKSI: 2 ORANG"
+        : "TERDETEKSI: 1 ORANG",
+    256,
+    323
+  );
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getAccessLog52Texture(): THREE.CanvasTexture {
+  const key = "access_log_ep52";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 640);
+  const rand = mulberry32(5213);
+  ctx.fillStyle = "#eef2f1";
+  ctx.fillRect(0, 0, 512, 640);
+
+  for (let i = 0; i < 620; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(15, 118, 110, 0.05)" : "rgba(127, 29, 29, 0.05)";
+    ctx.fillRect(rand() * 512, rand() * 640, 4, 4);
+  }
+
+  ctx.strokeStyle = "#0f766e";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(20, 20, 472, 600);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#0f172a";
+  ctx.font = "bold 25px monospace";
+  ctx.fillText("LOG AKSES LIFT SERVIS #02", 256, 76);
+
+  ctx.fillStyle = "#0f766e";
+  ctx.font = "bold 19px monospace";
+  ctx.fillText("GEDUNG ARSIP • 02:35 WIB", 256, 114);
+
+  ctx.strokeStyle = "#0f766e";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(44, 138);
+  ctx.lineTo(468, 138);
+  ctx.stroke();
+
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText("KARTU TAP : 1 (CITRA)", 46, 198);
+  ctx.fillText("TUJUAN    : LANTAI 13", 46, 240);
+  ctx.fillText("BEBAN MAX : +142 KG", 46, 282);
+
+  ctx.fillStyle = "rgba(153, 27, 27, 0.14)";
+  ctx.fillRect(38, 332, 436, 160);
+  ctx.strokeStyle = "#991b1b";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(38, 332, 436, 160);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#991b1b";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText("ANOMALI SENSOR BEBAN:", 256, 378);
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 25px sans-serif";
+  ctx.fillText("2 PENUMPANG DI KABIN", 256, 424);
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "bold 17px monospace";
+  ctx.fillText("ID: BAYU — NONAKTIF SEJAK 2019", 256, 466);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "italic 18px sans-serif";
+  ctx.fillText("Pintu terbuka untuk penumpang kedua...", 256, 560);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}

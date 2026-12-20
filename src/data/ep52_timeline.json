@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 54484.6,
+  "totalDurationSec": 54.485,
+  "totalFrames": 1635,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "citra",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 0.0,
+      "endMs": 10966.0,
+      "startSec": 0.0,
+      "endSec": 10.966,
+      "startFrame": 0,
+      "endFrame": 329,
+      "durationFrames": 329
+    },
+    {
+      "id": "guard_warn",
+      "speaker": "yusuf",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 10966.0,
+      "endMs": 17913.2,
+      "startSec": 10.966,
+      "endSec": 17.913,
+      "startFrame": 329,
+      "endFrame": 537,
+      "durationFrames": 208
+    },
+    {
+      "id": "lift_inspect",
+      "speaker": "citra",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 17913.2,
+      "endMs": 27789.7,
+      "startSec": 17.913,
+      "endSec": 27.79,
+      "startFrame": 537,
+      "endFrame": 834,
+      "durationFrames": 297
+    },
+    {
+      "id": "log_reveal",
+      "speaker": "citra",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 27789.7,
+      "endMs": 37838.3,
+      "startSec": 27.79,
+      "endSec": 37.838,
+      "startFrame": 834,
+      "endFrame": 1135,
+      "durationFrames": 301
+    },
+    {
+      "id": "shadow_voice",
+      "speaker": "bayu",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 37838.3,
+      "endMs": 44450.9,
+      "startSec": 37.838,
+      "endSec": 44.451,
+      "startFrame": 1135,
+      "endFrame": 1334,
+      "durationFrames": 199
+    },
+    {
+      "id": "punchline",
+      "speaker": "citra",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 44450.9,
+      "endMs": 54484.6,
+      "startSec": 44.451,
+      "endSec": 54.485,
+      "startFrame": 1334,
+      "endFrame": 1635,
+      "durationFrames": 301
+    }
+  ]
+}
