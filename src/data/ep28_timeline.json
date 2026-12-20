@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 52007.0,
+  "totalDurationSec": 52.007,
+  "totalFrames": 1560,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "aldi",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 9117.4,
+      "startSec": 0.0,
+      "endSec": 9.117,
+      "startFrame": 0,
+      "endFrame": 274,
+      "durationFrames": 274
+    },
+    {
+      "id": "terminal_warn",
+      "speaker": "ratna",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 9117.4,
+      "endMs": 15368.5,
+      "startSec": 9.117,
+      "endSec": 15.368,
+      "startFrame": 274,
+      "endFrame": 461,
+      "durationFrames": 187
+    },
+    {
+      "id": "locker_inspect",
+      "speaker": "aldi",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 15368.5,
+      "endMs": 25577.0,
+      "startSec": 15.368,
+      "endSec": 25.577,
+      "startFrame": 461,
+      "endFrame": 767,
+      "durationFrames": 306
+    },
+    {
+      "id": "ticket_reveal",
+      "speaker": "aldi",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 25577.0,
+      "endMs": 35192.2,
+      "startSec": 25.577,
+      "endSec": 35.192,
+      "startFrame": 767,
+      "endFrame": 1056,
+      "durationFrames": 289
+    },
+    {
+      "id": "attendant_voice",
+      "speaker": "scammer",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 35192.2,
+      "endMs": 41067.9,
+      "startSec": 35.192,
+      "endSec": 41.068,
+      "startFrame": 1056,
+      "endFrame": 1232,
+      "durationFrames": 176
+    },
+    {
+      "id": "punchline",
+      "speaker": "aldi",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 41067.9,
+      "endMs": 52007.0,
+      "startSec": 41.068,
+      "endSec": 52.007,
+      "startFrame": 1232,
+      "endFrame": 1560,
+      "durationFrames": 328
+    }
+  ]
+}

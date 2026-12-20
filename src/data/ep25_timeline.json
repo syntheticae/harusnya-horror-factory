@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 51408.0,
+  "totalDurationSec": 51.408,
+  "totalFrames": 1542,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "bagas",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 9276.3,
+      "startSec": 0.0,
+      "endSec": 9.276,
+      "startFrame": 0,
+      "endFrame": 278,
+      "durationFrames": 278
+    },
+    {
+      "id": "pier_warn",
+      "speaker": "tara",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 9276.3,
+      "endMs": 15807.9,
+      "startSec": 9.276,
+      "endSec": 15.808,
+      "startFrame": 278,
+      "endFrame": 474,
+      "durationFrames": 196
+    },
+    {
+      "id": "farebox_inspect",
+      "speaker": "bagas",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 15807.9,
+      "endMs": 25391.4,
+      "startSec": 15.808,
+      "endSec": 25.391,
+      "startFrame": 474,
+      "endFrame": 762,
+      "durationFrames": 288
+    },
+    {
+      "id": "ledger_reveal",
+      "speaker": "bagas",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 25391.4,
+      "endMs": 35388.0,
+      "startSec": 25.391,
+      "endSec": 35.388,
+      "startFrame": 762,
+      "endFrame": 1062,
+      "durationFrames": 300
+    },
+    {
+      "id": "ferryman_voice",
+      "speaker": "stranger",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 35388.0,
+      "endMs": 40839.6,
+      "startSec": 35.388,
+      "endSec": 40.84,
+      "startFrame": 1062,
+      "endFrame": 1225,
+      "durationFrames": 163
+    },
+    {
+      "id": "punchline",
+      "speaker": "bagas",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 40839.6,
+      "endMs": 51408.0,
+      "startSec": 40.84,
+      "endSec": 51.408,
+      "startFrame": 1225,
+      "endFrame": 1542,
+      "durationFrames": 317
+    }
+  ]
+}

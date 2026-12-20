@@ -1,0 +1,71 @@
+{
+  "fps": 30,
+  "totalDurationMs": 62386.0,
+  "totalDurationSec": 62.386,
+  "totalFrames": 1872,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "startMs": 0.0,
+      "endMs": 10636.9,
+      "startSec": 0.0,
+      "endSec": 10.637,
+      "startFrame": 0,
+      "endFrame": 319,
+      "durationFrames": 319
+    },
+    {
+      "id": "horror_cutaway",
+      "startMs": 10636.9,
+      "endMs": 20106.4,
+      "startSec": 10.637,
+      "endSec": 20.106,
+      "startFrame": 319,
+      "endFrame": 603,
+      "durationFrames": 284
+    },
+    {
+      "id": "escalation",
+      "startMs": 20106.4,
+      "endMs": 31275.7,
+      "startSec": 20.106,
+      "endSec": 31.276,
+      "startFrame": 603,
+      "endFrame": 938,
+      "durationFrames": 335
+    },
+    {
+      "id": "twist_reveal",
+      "startMs": 31275.7,
+      "endMs": 41377.3,
+      "startSec": 31.276,
+      "endSec": 41.377,
+      "startFrame": 938,
+      "endFrame": 1241,
+      "durationFrames": 303
+    },
+    {
+      "id": "ledger_twist",
+      "startMs": 41377.3,
+      "endMs": 52594.8,
+      "startSec": 41.377,
+      "endSec": 52.595,
+      "startFrame": 1241,
+      "endFrame": 1578,
+      "durationFrames": 337
+    },
+    {
+      "id": "punchline",
+      "startMs": 52594.8,
+      "endMs": 62386.0,
+      "startSec": 52.595,
+      "endSec": 62.386,
+      "startFrame": 1578,
+      "endFrame": 1872,
+      "durationFrames": 294
+    }
+  ]
+}

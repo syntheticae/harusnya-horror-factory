@@ -1,0 +1,1010 @@
+[
+  {
+    "text": "Jam",
+    "clean": "jam",
+    "sceneId": "hook",
+    "startMs": 55.0,
+    "endMs": 328.8,
+    "highlight": "default"
+  },
+  {
+    "text": "sebelas",
+    "clean": "sebelas",
+    "sceneId": "hook",
+    "startMs": 328.8,
+    "endMs": 662.2,
+    "highlight": "crimson"
+  },
+  {
+    "text": "malam...",
+    "clean": "malam",
+    "sceneId": "hook",
+    "startMs": 662.2,
+    "endMs": 1078.8,
+    "highlight": "crimson"
+  },
+  {
+    "text": "puluhan",
+    "clean": "puluhan",
+    "sceneId": "hook",
+    "startMs": 1102.6,
+    "endMs": 1495.5,
+    "highlight": "default"
+  },
+  {
+    "text": "pembeli",
+    "clean": "pembeli",
+    "sceneId": "hook",
+    "startMs": 1495.5,
+    "endMs": 1757.4,
+    "highlight": "gold"
+  },
+  {
+    "text": "pindai",
+    "clean": "pindai",
+    "sceneId": "hook",
+    "startMs": 1757.4,
+    "endMs": 2114.5,
+    "highlight": "default"
+  },
+  {
+    "text": "QRIS",
+    "clean": "qris",
+    "sceneId": "hook",
+    "startMs": 2114.5,
+    "endMs": 2352.6,
+    "highlight": "gold"
+  },
+  {
+    "text": "apotek.",
+    "clean": "apotek",
+    "sceneId": "hook",
+    "startMs": 2352.6,
+    "endMs": 2864.5,
+    "highlight": "gold"
+  },
+  {
+    "text": "Tapi",
+    "clean": "tapi",
+    "sceneId": "hook",
+    "startMs": 3670.5,
+    "endMs": 3896.7,
+    "highlight": "default"
+  },
+  {
+    "text": "setiap",
+    "clean": "setiap",
+    "sceneId": "hook",
+    "startMs": 3896.7,
+    "endMs": 4194.3,
+    "highlight": "default"
+  },
+  {
+    "text": "bunyi",
+    "clean": "bunyi",
+    "sceneId": "hook",
+    "startMs": 4194.3,
+    "endMs": 4408.6,
+    "highlight": "default"
+  },
+  {
+    "text": "notifikasi...",
+    "clean": "notifikasi",
+    "sceneId": "hook",
+    "startMs": 4408.6,
+    "endMs": 5146.7,
+    "highlight": "default"
+  },
+  {
+    "text": "stiker",
+    "clean": "stiker",
+    "sceneId": "hook",
+    "startMs": 5158.6,
+    "endMs": 5491.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "hook",
+    "startMs": 5491.9,
+    "endMs": 5575.2,
+    "highlight": "default"
+  },
+  {
+    "text": "kasir",
+    "clean": "kasir",
+    "sceneId": "hook",
+    "startMs": 5575.2,
+    "endMs": 5908.6,
+    "highlight": "default"
+  },
+  {
+    "text": "seperti",
+    "clean": "seperti",
+    "sceneId": "hook",
+    "startMs": 5908.6,
+    "endMs": 6206.2,
+    "highlight": "default"
+  },
+  {
+    "text": "terkelupas",
+    "clean": "terkelupas",
+    "sceneId": "hook",
+    "startMs": 6206.2,
+    "endMs": 6622.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "sendiri,",
+    "clean": "sendiri",
+    "sceneId": "hook",
+    "startMs": 6622.9,
+    "endMs": 7111.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "dan",
+    "clean": "dan",
+    "sceneId": "hook",
+    "startMs": 7372.9,
+    "endMs": 7575.2,
+    "highlight": "default"
+  },
+  {
+    "text": "saldo",
+    "clean": "saldo",
+    "sceneId": "hook",
+    "startMs": 7575.2,
+    "endMs": 7908.6,
+    "highlight": "gold"
+  },
+  {
+    "text": "toko",
+    "clean": "toko",
+    "sceneId": "hook",
+    "startMs": 7908.6,
+    "endMs": 8158.6,
+    "highlight": "default"
+  },
+  {
+    "text": "nol",
+    "clean": "nol",
+    "sceneId": "hook",
+    "startMs": 8158.6,
+    "endMs": 8337.2,
+    "highlight": "crimson"
+  },
+  {
+    "text": "rupiah.",
+    "clean": "rupiah",
+    "sceneId": "hook",
+    "startMs": 8337.2,
+    "endMs": 8896.7,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Bukan",
+    "clean": "bukan",
+    "sceneId": "horror_cutaway",
+    "startMs": 9346.7,
+    "endMs": 9692.0,
+    "highlight": "default"
+  },
+  {
+    "text": "tuyul",
+    "clean": "tuyul",
+    "sceneId": "horror_cutaway",
+    "startMs": 9692.0,
+    "endMs": 10001.5,
+    "highlight": "crimson"
+  },
+  {
+    "text": "atau",
+    "clean": "atau",
+    "sceneId": "horror_cutaway",
+    "startMs": 10001.5,
+    "endMs": 10239.5,
+    "highlight": "default"
+  },
+  {
+    "text": "uang",
+    "clean": "uang",
+    "sceneId": "horror_cutaway",
+    "startMs": 10239.6,
+    "endMs": 10465.7,
+    "highlight": "default"
+  },
+  {
+    "text": "gaib.",
+    "clean": "gaib",
+    "sceneId": "horror_cutaway",
+    "startMs": 10465.7,
+    "endMs": 10942.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Di",
+    "clean": "di",
+    "sceneId": "horror_cutaway",
+    "startMs": 11736.0,
+    "endMs": 11890.7,
+    "highlight": "default"
+  },
+  {
+    "text": "balik",
+    "clean": "balik",
+    "sceneId": "horror_cutaway",
+    "startMs": 11890.7,
+    "endMs": 12093.1,
+    "highlight": "default"
+  },
+  {
+    "text": "stiker",
+    "clean": "stiker",
+    "sceneId": "horror_cutaway",
+    "startMs": 12093.1,
+    "endMs": 12366.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "QRIS",
+    "clean": "qris",
+    "sceneId": "horror_cutaway",
+    "startMs": 12367.0,
+    "endMs": 12628.8,
+    "highlight": "gold"
+  },
+  {
+    "text": "yang",
+    "clean": "yang",
+    "sceneId": "horror_cutaway",
+    "startMs": 12628.8,
+    "endMs": 12736.0,
+    "highlight": "default"
+  },
+  {
+    "text": "ditempel",
+    "clean": "ditempel",
+    "sceneId": "horror_cutaway",
+    "startMs": 12736.0,
+    "endMs": 13057.4,
+    "highlight": "default"
+  },
+  {
+    "text": "dobel...",
+    "clean": "dobel",
+    "sceneId": "horror_cutaway",
+    "startMs": 13057.4,
+    "endMs": 13486.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "ada",
+    "clean": "ada",
+    "sceneId": "horror_cutaway",
+    "startMs": 13521.7,
+    "endMs": 13747.9,
+    "highlight": "default"
+  },
+  {
+    "text": "saluran",
+    "clean": "saluran",
+    "sceneId": "horror_cutaway",
+    "startMs": 13747.9,
+    "endMs": 14069.3,
+    "highlight": "gold"
+  },
+  {
+    "text": "gelap",
+    "clean": "gelap",
+    "sceneId": "horror_cutaway",
+    "startMs": 14069.3,
+    "endMs": 14307.4,
+    "highlight": "crimson"
+  },
+  {
+    "text": "yang",
+    "clean": "yang",
+    "sceneId": "horror_cutaway",
+    "startMs": 14307.4,
+    "endMs": 14414.5,
+    "highlight": "default"
+  },
+  {
+    "text": "menyedot",
+    "clean": "menyedot",
+    "sceneId": "horror_cutaway",
+    "startMs": 14414.6,
+    "endMs": 14724.1,
+    "highlight": "crimson"
+  },
+  {
+    "text": "tiap",
+    "clean": "tiap",
+    "sceneId": "horror_cutaway",
+    "startMs": 14724.1,
+    "endMs": 14914.5,
+    "highlight": "default"
+  },
+  {
+    "text": "rupiah",
+    "clean": "rupiah",
+    "sceneId": "horror_cutaway",
+    "startMs": 14914.6,
+    "endMs": 15200.3,
+    "highlight": "gold"
+  },
+  {
+    "text": "langsung",
+    "clean": "langsung",
+    "sceneId": "horror_cutaway",
+    "startMs": 15200.3,
+    "endMs": 15545.5,
+    "highlight": "default"
+  },
+  {
+    "text": "ke",
+    "clean": "ke",
+    "sceneId": "horror_cutaway",
+    "startMs": 15545.5,
+    "endMs": 15605.5,
+    "highlight": "default"
+  },
+  {
+    "text": "rekening",
+    "clean": "rekening",
+    "sceneId": "horror_cutaway",
+    "startMs": 15605.0,
+    "endMs": 15867.0,
+    "highlight": "gold"
+  },
+  {
+    "text": "asing.",
+    "clean": "asing",
+    "sceneId": "horror_cutaway",
+    "startMs": 15867.0,
+    "endMs": 16367.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Tara",
+    "clean": "tara",
+    "sceneId": "escalation",
+    "startMs": 16877.0,
+    "endMs": 17127.0,
+    "highlight": "gold"
+  },
+  {
+    "text": "jaga",
+    "clean": "jaga",
+    "sceneId": "escalation",
+    "startMs": 17127.0,
+    "endMs": 17377.0,
+    "highlight": "default"
+  },
+  {
+    "text": "apotek",
+    "clean": "apotek",
+    "sceneId": "escalation",
+    "startMs": 17377.0,
+    "endMs": 17722.2,
+    "highlight": "gold"
+  },
+  {
+    "text": "sendirian.",
+    "clean": "sendirian",
+    "sceneId": "escalation",
+    "startMs": 17722.2,
+    "endMs": 18400.8,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Tadi",
+    "clean": "tadi",
+    "sceneId": "escalation",
+    "startMs": 19206.8,
+    "endMs": 19385.3,
+    "highlight": "default"
+  },
+  {
+    "text": "sore",
+    "clean": "sore",
+    "sceneId": "escalation",
+    "startMs": 19385.3,
+    "endMs": 19587.7,
+    "highlight": "default"
+  },
+  {
+    "text": "pria",
+    "clean": "pria",
+    "sceneId": "escalation",
+    "startMs": 19587.8,
+    "endMs": 19849.6,
+    "highlight": "default"
+  },
+  {
+    "text": "berjaket",
+    "clean": "berjaket",
+    "sceneId": "escalation",
+    "startMs": 19849.6,
+    "endMs": 20290.1,
+    "highlight": "default"
+  },
+  {
+    "text": "gelap",
+    "clean": "gelap",
+    "sceneId": "escalation",
+    "startMs": 20290.1,
+    "endMs": 20480.6,
+    "highlight": "crimson"
+  },
+  {
+    "text": "pura-pura",
+    "clean": "purapura",
+    "sceneId": "escalation",
+    "startMs": 20480.6,
+    "endMs": 20837.7,
+    "highlight": "default"
+  },
+  {
+    "text": "menanyakan",
+    "clean": "menanyakan",
+    "sceneId": "escalation",
+    "startMs": 20837.8,
+    "endMs": 21254.4,
+    "highlight": "default"
+  },
+  {
+    "text": "obat...",
+    "clean": "obat",
+    "sceneId": "escalation",
+    "startMs": 21254.4,
+    "endMs": 21694.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "lalu",
+    "clean": "lalu",
+    "sceneId": "escalation",
+    "startMs": 22159.2,
+    "endMs": 22409.2,
+    "highlight": "default"
+  },
+  {
+    "text": "diam-diam",
+    "clean": "diamdiam",
+    "sceneId": "escalation",
+    "startMs": 22409.2,
+    "endMs": 22813.9,
+    "highlight": "default"
+  },
+  {
+    "text": "menempel",
+    "clean": "menempel",
+    "sceneId": "escalation",
+    "startMs": 22813.9,
+    "endMs": 23123.5,
+    "highlight": "default"
+  },
+  {
+    "text": "stiker",
+    "clean": "stiker",
+    "sceneId": "escalation",
+    "startMs": 23123.5,
+    "endMs": 23409.2,
+    "highlight": "gold"
+  },
+  {
+    "text": "palsu",
+    "clean": "palsu",
+    "sceneId": "escalation",
+    "startMs": 23409.2,
+    "endMs": 23802.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "escalation",
+    "startMs": 23802.0,
+    "endMs": 23897.2,
+    "highlight": "default"
+  },
+  {
+    "text": "papan",
+    "clean": "papan",
+    "sceneId": "escalation",
+    "startMs": 23897.2,
+    "endMs": 24171.0,
+    "highlight": "default"
+  },
+  {
+    "text": "QRIS",
+    "clean": "qris",
+    "sceneId": "escalation",
+    "startMs": 24171.1,
+    "endMs": 24361.5,
+    "highlight": "gold"
+  },
+  {
+    "text": "kasir.",
+    "clean": "kasir",
+    "sceneId": "escalation",
+    "startMs": 24361.5,
+    "endMs": 24873.5,
+    "highlight": "default"
+  },
+  {
+    "text": "Saat",
+    "clean": "saat",
+    "sceneId": "forensic_reveal",
+    "startMs": 25403.4,
+    "endMs": 25701.0,
+    "highlight": "default"
+  },
+  {
+    "text": "tutup",
+    "clean": "tutup",
+    "sceneId": "forensic_reveal",
+    "startMs": 25701.0,
+    "endMs": 25915.3,
+    "highlight": "default"
+  },
+  {
+    "text": "kasir...",
+    "clean": "kasir",
+    "sceneId": "forensic_reveal",
+    "startMs": 25915.3,
+    "endMs": 26332.0,
+    "highlight": "default"
+  },
+  {
+    "text": "omzet",
+    "clean": "omzet",
+    "sceneId": "forensic_reveal",
+    "startMs": 26355.8,
+    "endMs": 26772.5,
+    "highlight": "gold"
+  },
+  {
+    "text": "empat",
+    "clean": "empat",
+    "sceneId": "forensic_reveal",
+    "startMs": 26772.5,
+    "endMs": 26998.7,
+    "highlight": "crimson"
+  },
+  {
+    "text": "belas",
+    "clean": "belas",
+    "sceneId": "forensic_reveal",
+    "startMs": 26998.7,
+    "endMs": 27248.7,
+    "highlight": "crimson"
+  },
+  {
+    "text": "juta",
+    "clean": "juta",
+    "sceneId": "forensic_reveal",
+    "startMs": 27248.7,
+    "endMs": 27486.8,
+    "highlight": "crimson"
+  },
+  {
+    "text": "lenyap.",
+    "clean": "lenyap",
+    "sceneId": "forensic_reveal",
+    "startMs": 27486.8,
+    "endMs": 27939.1,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Begitu",
+    "clean": "begitu",
+    "sceneId": "forensic_reveal",
+    "startMs": 28745.1,
+    "endMs": 29042.7,
+    "highlight": "default"
+  },
+  {
+    "text": "sudut",
+    "clean": "sudut",
+    "sceneId": "forensic_reveal",
+    "startMs": 29042.7,
+    "endMs": 29268.9,
+    "highlight": "default"
+  },
+  {
+    "text": "stiker",
+    "clean": "stiker",
+    "sceneId": "forensic_reveal",
+    "startMs": 29268.9,
+    "endMs": 29542.7,
+    "highlight": "gold"
+  },
+  {
+    "text": "dikelupas...",
+    "clean": "dikelupas",
+    "sceneId": "forensic_reveal",
+    "startMs": 29542.7,
+    "endMs": 30149.8,
+    "highlight": "gold"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "forensic_reveal",
+    "startMs": 30364.2,
+    "endMs": 30495.1,
+    "highlight": "default"
+  },
+  {
+    "text": "bawahnya",
+    "clean": "bawahnya",
+    "sceneId": "forensic_reveal",
+    "startMs": 30495.1,
+    "endMs": 30899.8,
+    "highlight": "default"
+  },
+  {
+    "text": "tersembunyi",
+    "clean": "tersembunyi",
+    "sceneId": "forensic_reveal",
+    "startMs": 30899.9,
+    "endMs": 31423.7,
+    "highlight": "default"
+  },
+  {
+    "text": "QRIS",
+    "clean": "qris",
+    "sceneId": "forensic_reveal",
+    "startMs": 31423.7,
+    "endMs": 31661.8,
+    "highlight": "gold"
+  },
+  {
+    "text": "asli",
+    "clean": "asli",
+    "sceneId": "forensic_reveal",
+    "startMs": 31661.8,
+    "endMs": 31911.8,
+    "highlight": "gold"
+  },
+  {
+    "text": "toko",
+    "clean": "toko",
+    "sceneId": "forensic_reveal",
+    "startMs": 31911.8,
+    "endMs": 32233.2,
+    "highlight": "default"
+  },
+  {
+    "text": "yang",
+    "clean": "yang",
+    "sceneId": "forensic_reveal",
+    "startMs": 32233.2,
+    "endMs": 32376.0,
+    "highlight": "default"
+  },
+  {
+    "text": "ditimpa",
+    "clean": "ditimpa",
+    "sceneId": "forensic_reveal",
+    "startMs": 32376.0,
+    "endMs": 32697.5,
+    "highlight": "crimson"
+  },
+  {
+    "text": "pelaku.",
+    "clean": "pelaku",
+    "sceneId": "forensic_reveal",
+    "startMs": 32697.5,
+    "endMs": 33233.2,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Ini",
+    "clean": "ini",
+    "sceneId": "dark_finance",
+    "startMs": 33803.2,
+    "endMs": 34065.1,
+    "highlight": "default"
+  },
+  {
+    "text": "modus",
+    "clean": "modus",
+    "sceneId": "dark_finance",
+    "startMs": 34065.1,
+    "endMs": 34374.6,
+    "highlight": "crimson"
+  },
+  {
+    "text": "QRIS",
+    "clean": "qris",
+    "sceneId": "dark_finance",
+    "startMs": 34374.6,
+    "endMs": 34588.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "tempel.",
+    "clean": "tempel",
+    "sceneId": "dark_finance",
+    "startMs": 34588.9,
+    "endMs": 35172.3,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Pelaku",
+    "clean": "pelaku",
+    "sceneId": "dark_finance",
+    "startMs": 35977.6,
+    "endMs": 36239.5,
+    "highlight": "default"
+  },
+  {
+    "text": "menimpa",
+    "clean": "menimpa",
+    "sceneId": "dark_finance",
+    "startMs": 36239.5,
+    "endMs": 36525.2,
+    "highlight": "default"
+  },
+  {
+    "text": "kode",
+    "clean": "kode",
+    "sceneId": "dark_finance",
+    "startMs": 36525.2,
+    "endMs": 36691.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "kasir",
+    "clean": "kasir",
+    "sceneId": "dark_finance",
+    "startMs": 36691.9,
+    "endMs": 37013.3,
+    "highlight": "default"
+  },
+  {
+    "text": "dengan",
+    "clean": "dengan",
+    "sceneId": "dark_finance",
+    "startMs": 37013.4,
+    "endMs": 37239.5,
+    "highlight": "default"
+  },
+  {
+    "text": "rekening",
+    "clean": "rekening",
+    "sceneId": "dark_finance",
+    "startMs": 37239.5,
+    "endMs": 37525.2,
+    "highlight": "gold"
+  },
+  {
+    "text": "palsu...",
+    "clean": "palsu",
+    "sceneId": "dark_finance",
+    "startMs": 37525.2,
+    "endMs": 38013.3,
+    "highlight": "crimson"
+  },
+  {
+    "text": "sehingga",
+    "clean": "sehingga",
+    "sceneId": "dark_finance",
+    "startMs": 38251.4,
+    "endMs": 38620.5,
+    "highlight": "default"
+  },
+  {
+    "text": "setiap",
+    "clean": "setiap",
+    "sceneId": "dark_finance",
+    "startMs": 38620.5,
+    "endMs": 38894.3,
+    "highlight": "default"
+  },
+  {
+    "text": "pembayaran",
+    "clean": "pembayaran",
+    "sceneId": "dark_finance",
+    "startMs": 38894.3,
+    "endMs": 39322.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "pembeli",
+    "clean": "pembeli",
+    "sceneId": "dark_finance",
+    "startMs": 39322.9,
+    "endMs": 39572.9,
+    "highlight": "default"
+  },
+  {
+    "text": "mengalir",
+    "clean": "mengalir",
+    "sceneId": "dark_finance",
+    "startMs": 39572.9,
+    "endMs": 39965.7,
+    "highlight": "crimson"
+  },
+  {
+    "text": "tanpa",
+    "clean": "tanpa",
+    "sceneId": "dark_finance",
+    "startMs": 39965.7,
+    "endMs": 40299.1,
+    "highlight": "default"
+  },
+  {
+    "text": "disadari",
+    "clean": "disadari",
+    "sceneId": "dark_finance",
+    "startMs": 40299.1,
+    "endMs": 40680.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "pemilik.",
+    "clean": "pemilik",
+    "sceneId": "dark_finance",
+    "startMs": 40680.0,
+    "endMs": 41180.0,
+    "highlight": "gold"
+  },
+  {
+    "text": "Punya",
+    "clean": "punya",
+    "sceneId": "punchline",
+    "startMs": 41770.0,
+    "endMs": 42055.8,
+    "highlight": "default"
+  },
+  {
+    "text": "usaha",
+    "clean": "usaha",
+    "sceneId": "punchline",
+    "startMs": 42055.8,
+    "endMs": 42353.4,
+    "highlight": "default"
+  },
+  {
+    "text": "pakai",
+    "clean": "pakai",
+    "sceneId": "punchline",
+    "startMs": 42353.4,
+    "endMs": 42627.2,
+    "highlight": "default"
+  },
+  {
+    "text": "QRIS?",
+    "clean": "qris",
+    "sceneId": "punchline",
+    "startMs": 42627.2,
+    "endMs": 43067.6,
+    "highlight": "gold"
+  },
+  {
+    "text": "Raba",
+    "clean": "raba",
+    "sceneId": "punchline",
+    "startMs": 43862.3,
+    "endMs": 44148.0,
+    "highlight": "gold"
+  },
+  {
+    "text": "tepi",
+    "clean": "tepi",
+    "sceneId": "punchline",
+    "startMs": 44148.0,
+    "endMs": 44314.7,
+    "highlight": "gold"
+  },
+  {
+    "text": "stikernya",
+    "clean": "stikernya",
+    "sceneId": "punchline",
+    "startMs": 44314.7,
+    "endMs": 44707.5,
+    "highlight": "default"
+  },
+  {
+    "text": "tiap",
+    "clean": "tiap",
+    "sceneId": "punchline",
+    "startMs": 44707.5,
+    "endMs": 44909.9,
+    "highlight": "default"
+  },
+  {
+    "text": "hari...",
+    "clean": "hari",
+    "sceneId": "punchline",
+    "startMs": 44909.9,
+    "endMs": 45279.0,
+    "highlight": "default"
+  },
+  {
+    "text": "dan",
+    "clean": "dan",
+    "sceneId": "punchline",
+    "startMs": 45409.9,
+    "endMs": 45636.1,
+    "highlight": "default"
+  },
+  {
+    "text": "cek",
+    "clean": "cek",
+    "sceneId": "punchline",
+    "startMs": 45636.1,
+    "endMs": 45814.7,
+    "highlight": "default"
+  },
+  {
+    "text": "nama",
+    "clean": "nama",
+    "sceneId": "punchline",
+    "startMs": 45814.7,
+    "endMs": 45993.3,
+    "highlight": "gold"
+  },
+  {
+    "text": "toko.",
+    "clean": "toko",
+    "sceneId": "punchline",
+    "startMs": 45993.3,
+    "endMs": 46457.5,
+    "highlight": "gold"
+  },
+  {
+    "text": "Karena",
+    "clean": "karena",
+    "sceneId": "punchline",
+    "startMs": 47255.2,
+    "endMs": 47564.7,
+    "highlight": "default"
+  },
+  {
+    "text": "hantu",
+    "clean": "hantu",
+    "sceneId": "punchline",
+    "startMs": 47564.7,
+    "endMs": 47790.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "kasirmu...",
+    "clean": "kasirmu",
+    "sceneId": "punchline",
+    "startMs": 47790.9,
+    "endMs": 48326.6,
+    "highlight": "crimson"
+  },
+  {
+    "text": "cuma",
+    "clean": "cuma",
+    "sceneId": "punchline",
+    "startMs": 48362.3,
+    "endMs": 48624.2,
+    "highlight": "default"
+  },
+  {
+    "text": "selembar",
+    "clean": "selembar",
+    "sceneId": "punchline",
+    "startMs": 48624.2,
+    "endMs": 48969.4,
+    "highlight": "crimson"
+  },
+  {
+    "text": "stiker.",
+    "clean": "stiker",
+    "sceneId": "punchline",
+    "startMs": 48969.4,
+    "endMs": 49529.0,
+    "highlight": "crimson"
+  }
+]

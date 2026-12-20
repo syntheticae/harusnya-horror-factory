@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 51506.6,
+  "totalDurationSec": 51.507,
+  "totalFrames": 1545,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "bima",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 9604.7,
+      "startSec": 0.0,
+      "endSec": 9.605,
+      "startFrame": 0,
+      "endFrame": 288,
+      "durationFrames": 288
+    },
+    {
+      "id": "harbor_warn",
+      "speaker": "tara",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 9604.7,
+      "endMs": 15628.5,
+      "startSec": 9.605,
+      "endSec": 15.629,
+      "startFrame": 288,
+      "endFrame": 469,
+      "durationFrames": 181
+    },
+    {
+      "id": "case_inspect",
+      "speaker": "bima",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 15628.5,
+      "endMs": 25392.0,
+      "startSec": 15.629,
+      "endSec": 25.392,
+      "startFrame": 469,
+      "endFrame": 762,
+      "durationFrames": 293
+    },
+    {
+      "id": "slip_reveal",
+      "speaker": "bima",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 25392.0,
+      "endMs": 34647.1,
+      "startSec": 25.392,
+      "endSec": 34.647,
+      "startFrame": 762,
+      "endFrame": 1039,
+      "durationFrames": 277
+    },
+    {
+      "id": "buyer_voice",
+      "speaker": "boss",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 34647.1,
+      "endMs": 40567.5,
+      "startSec": 34.647,
+      "endSec": 40.568,
+      "startFrame": 1039,
+      "endFrame": 1217,
+      "durationFrames": 178
+    },
+    {
+      "id": "punchline",
+      "speaker": "bima",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 40567.5,
+      "endMs": 51506.6,
+      "startSec": 40.568,
+      "endSec": 51.507,
+      "startFrame": 1217,
+      "endFrame": 1545,
+      "durationFrames": 328
+    }
+  ]
+}

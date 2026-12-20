@@ -1,0 +1,1253 @@
+[
+  {
+    "text": "Tengah",
+    "clean": "tengah",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 50.0,
+    "endMs": 336.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "malam",
+    "clean": "malam",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 346.6,
+    "endMs": 653.8,
+    "highlight": "crimson"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 664.4,
+    "endMs": 728.0,
+    "highlight": "default"
+  },
+  {
+    "text": "lapangan",
+    "clean": "lapangan",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 738.5,
+    "endMs": 1077.5,
+    "highlight": "default"
+  },
+  {
+    "text": "parkir",
+    "clean": "parkir",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 1088.1,
+    "endMs": 1405.9,
+    "highlight": "default"
+  },
+  {
+    "text": "kosong",
+    "clean": "kosong",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 1416.5,
+    "endMs": 1808.5,
+    "highlight": "crimson"
+  },
+  {
+    "text": "bermandikan",
+    "clean": "bermandikan",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 1819.1,
+    "endMs": 2317.0,
+    "highlight": "default"
+  },
+  {
+    "text": "bulan,",
+    "clean": "bulan",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 2327.5,
+    "endMs": 2666.5,
+    "highlight": "default"
+  },
+  {
+    "text": "ada",
+    "clean": "ada",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 2677.1,
+    "endMs": 2931.4,
+    "highlight": "default"
+  },
+  {
+    "text": "lelang",
+    "clean": "lelang",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 2942.0,
+    "endMs": 3217.4,
+    "highlight": "default"
+  },
+  {
+    "text": "motor",
+    "clean": "motor",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 3228.0,
+    "endMs": 3471.6,
+    "highlight": "default"
+  },
+  {
+    "text": "tarikan",
+    "clean": "tarikan",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 3482.2,
+    "endMs": 3927.1,
+    "highlight": "default"
+  },
+  {
+    "text": "seharga",
+    "clean": "seharga",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 3937.7,
+    "endMs": 4308.5,
+    "highlight": "default"
+  },
+  {
+    "text": "satu",
+    "clean": "satu",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 4319.1,
+    "endMs": 4679.2,
+    "highlight": "gold"
+  },
+  {
+    "text": "setengah",
+    "clean": "setengah",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 4689.8,
+    "endMs": 5050.0,
+    "highlight": "gold"
+  },
+  {
+    "text": "juta.",
+    "clean": "juta",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 5060.6,
+    "endMs": 5505.5,
+    "highlight": "gold"
+  },
+  {
+    "text": "Padahal",
+    "clean": "padahal",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 5812.7,
+    "endMs": 6204.7,
+    "highlight": "default"
+  },
+  {
+    "text": "harga",
+    "clean": "harga",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 6215.2,
+    "endMs": 6490.7,
+    "highlight": "default"
+  },
+  {
+    "text": "normal",
+    "clean": "normal",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 6501.2,
+    "endMs": 6840.2,
+    "highlight": "default"
+  },
+  {
+    "text": "dua",
+    "clean": "dua",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 6850.8,
+    "endMs": 7030.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "puluh",
+    "clean": "puluh",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 7041.5,
+    "endMs": 7221.6,
+    "highlight": "gold"
+  },
+  {
+    "text": "dua",
+    "clean": "dua",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 7232.2,
+    "endMs": 7401.7,
+    "highlight": "gold"
+  },
+  {
+    "text": "juta,",
+    "clean": "juta",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 7412.3,
+    "endMs": 7772.5,
+    "highlight": "gold"
+  },
+  {
+    "text": "jadi",
+    "clean": "jadi",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 7783.0,
+    "endMs": 8016.1,
+    "highlight": "default"
+  },
+  {
+    "text": "aku",
+    "clean": "aku",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 8026.7,
+    "endMs": 8270.3,
+    "highlight": "default"
+  },
+  {
+    "text": "langsung",
+    "clean": "langsung",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 8280.9,
+    "endMs": 8651.7,
+    "highlight": "default"
+  },
+  {
+    "text": "menawar.",
+    "clean": "menawar",
+    "sceneId": "hook",
+    "speaker": "hendra",
+    "startMs": 8662.3,
+    "endMs": 9192.0,
+    "highlight": "default"
+  },
+  {
+    "text": "Jangan",
+    "clean": "jangan",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 9522.0,
+    "endMs": 9862.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "pernah",
+    "clean": "pernah",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 9862.9,
+    "endMs": 10172.8,
+    "highlight": "default"
+  },
+  {
+    "text": "ambil",
+    "clean": "ambil",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 10172.8,
+    "endMs": 10472.4,
+    "highlight": "default"
+  },
+  {
+    "text": "kunci",
+    "clean": "kunci",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 10472.4,
+    "endMs": 10813.3,
+    "highlight": "gold"
+  },
+  {
+    "text": "motor",
+    "clean": "motor",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 10813.3,
+    "endMs": 11112.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "lot",
+    "clean": "lot",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 11112.9,
+    "endMs": 11298.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "tujuh",
+    "clean": "tujuh",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 11298.9,
+    "endMs": 11608.8,
+    "highlight": "gold"
+  },
+  {
+    "text": "itu,",
+    "clean": "itu",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 11608.8,
+    "endMs": 11856.7,
+    "highlight": "default"
+  },
+  {
+    "text": "Mas.",
+    "clean": "mas",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 11856.7,
+    "endMs": 12311.2,
+    "highlight": "default"
+  },
+  {
+    "text": "Pemilik",
+    "clean": "pemilik",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 12988.2,
+    "endMs": 13453.1,
+    "highlight": "default"
+  },
+  {
+    "text": "aslinya",
+    "clean": "aslinya",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 13453.1,
+    "endMs": 13990.3,
+    "highlight": "default"
+  },
+  {
+    "text": "belum",
+    "clean": "belum",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 13990.3,
+    "endMs": 14258.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "turun",
+    "clean": "turun",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 14258.9,
+    "endMs": 14599.8,
+    "highlight": "crimson"
+  },
+  {
+    "text": "dari",
+    "clean": "dari",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 14599.8,
+    "endMs": 14837.4,
+    "highlight": "default"
+  },
+  {
+    "text": "joknya.",
+    "clean": "joknya",
+    "sceneId": "yard_warn",
+    "speaker": "sari",
+    "startMs": 14837.4,
+    "endMs": 15395.2,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Demi",
+    "clean": "demi",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 15720.2,
+    "endMs": 16038.0,
+    "highlight": "default"
+  },
+  {
+    "text": "hemat",
+    "clean": "hemat",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 16048.6,
+    "endMs": 16302.8,
+    "highlight": "default"
+  },
+  {
+    "text": "dua",
+    "clean": "dua",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 16313.4,
+    "endMs": 16482.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "puluh",
+    "clean": "puluh",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 16493.5,
+    "endMs": 16684.2,
+    "highlight": "gold"
+  },
+  {
+    "text": "juta",
+    "clean": "juta",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 16694.8,
+    "endMs": 17012.6,
+    "highlight": "gold"
+  },
+  {
+    "text": "untuk",
+    "clean": "untuk",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 17023.2,
+    "endMs": 17298.6,
+    "highlight": "default"
+  },
+  {
+    "text": "kerja",
+    "clean": "kerja",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 17309.2,
+    "endMs": 17563.5,
+    "highlight": "default"
+  },
+  {
+    "text": "harian,",
+    "clean": "harian",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 17574.0,
+    "endMs": 17881.2,
+    "highlight": "default"
+  },
+  {
+    "text": "aku",
+    "clean": "aku",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 17891.8,
+    "endMs": 18230.8,
+    "highlight": "default"
+  },
+  {
+    "text": "tetap",
+    "clean": "tetap",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 18241.4,
+    "endMs": 18516.8,
+    "highlight": "default"
+  },
+  {
+    "text": "membayar",
+    "clean": "membayar",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 18527.4,
+    "endMs": 18855.8,
+    "highlight": "default"
+  },
+  {
+    "text": "tunai",
+    "clean": "tunai",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 18866.4,
+    "endMs": 19247.7,
+    "highlight": "gold"
+  },
+  {
+    "text": "dan",
+    "clean": "dan",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 19258.3,
+    "endMs": 19417.2,
+    "highlight": "default"
+  },
+  {
+    "text": "mengambil",
+    "clean": "mengambil",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 19427.8,
+    "endMs": 19798.6,
+    "highlight": "default"
+  },
+  {
+    "text": "kuncinya.",
+    "clean": "kuncinya",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 19809.2,
+    "endMs": 20413.0,
+    "highlight": "default"
+  },
+  {
+    "text": "Seketika",
+    "clean": "seketika",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 20720.2,
+    "endMs": 21271.0,
+    "highlight": "default"
+  },
+  {
+    "text": "lampu",
+    "clean": "lampu",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 21281.7,
+    "endMs": 21588.9,
+    "highlight": "default"
+  },
+  {
+    "text": "depan",
+    "clean": "depan",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 21599.5,
+    "endMs": 21821.9,
+    "highlight": "default"
+  },
+  {
+    "text": "motor",
+    "clean": "motor",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 21832.5,
+    "endMs": 22182.1,
+    "highlight": "default"
+  },
+  {
+    "text": "menyala",
+    "clean": "menyala",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 22192.7,
+    "endMs": 22510.5,
+    "highlight": "default"
+  },
+  {
+    "text": "biru",
+    "clean": "biru",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 22521.0,
+    "endMs": 22785.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "dingin",
+    "clean": "dingin",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 22796.5,
+    "endMs": 23071.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "lalu",
+    "clean": "lalu",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 23082.5,
+    "endMs": 23326.1,
+    "highlight": "default"
+  },
+  {
+    "text": "mesinnya",
+    "clean": "mesinnya",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 23336.7,
+    "endMs": 23802.8,
+    "highlight": "default"
+  },
+  {
+    "text": "meraung",
+    "clean": "meraung",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 23813.4,
+    "endMs": 24110.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "sendiri",
+    "clean": "sendiri",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 24120.6,
+    "endMs": 24533.7,
+    "highlight": "crimson"
+  },
+  {
+    "text": "tanpa",
+    "clean": "tanpa",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 24544.4,
+    "endMs": 24946.9,
+    "highlight": "default"
+  },
+  {
+    "text": "pengemudi.",
+    "clean": "pengemudi",
+    "sceneId": "lot_inspect",
+    "speaker": "hendra",
+    "startMs": 24957.5,
+    "endMs": 25582.5,
+    "highlight": "default"
+  },
+  {
+    "text": "Begitu",
+    "clean": "begitu",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 25907.5,
+    "endMs": 26310.0,
+    "highlight": "default"
+  },
+  {
+    "text": "kubaca",
+    "clean": "kubaca",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 26320.6,
+    "endMs": 26680.8,
+    "highlight": "default"
+  },
+  {
+    "text": "surat",
+    "clean": "surat",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 26691.4,
+    "endMs": 26977.4,
+    "highlight": "gold"
+  },
+  {
+    "text": "lelang",
+    "clean": "lelang",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 26988.0,
+    "endMs": 27231.6,
+    "highlight": "default"
+  },
+  {
+    "text": "lusuh",
+    "clean": "lusuh",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 27242.2,
+    "endMs": 27591.8,
+    "highlight": "default"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 27602.4,
+    "endMs": 27676.6,
+    "highlight": "default"
+  },
+  {
+    "text": "bawah",
+    "clean": "bawah",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 27687.2,
+    "endMs": 27941.4,
+    "highlight": "default"
+  },
+  {
+    "text": "jok,",
+    "clean": "jok",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 27952.0,
+    "endMs": 28238.0,
+    "highlight": "default"
+  },
+  {
+    "text": "darahku",
+    "clean": "darahku",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 28248.6,
+    "endMs": 28608.7,
+    "highlight": "default"
+  },
+  {
+    "text": "langsung",
+    "clean": "langsung",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 28619.4,
+    "endMs": 29011.3,
+    "highlight": "default"
+  },
+  {
+    "text": "membeku.",
+    "clean": "membeku",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 29021.9,
+    "endMs": 29551.6,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Motor",
+    "clean": "motor",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 29858.8,
+    "endMs": 30219.0,
+    "highlight": "default"
+  },
+  {
+    "text": "ini",
+    "clean": "ini",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 30229.5,
+    "endMs": 30483.8,
+    "highlight": "default"
+  },
+  {
+    "text": "barang",
+    "clean": "barang",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 30494.4,
+    "endMs": 30769.8,
+    "highlight": "default"
+  },
+  {
+    "text": "bukti",
+    "clean": "bukti",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 30780.4,
+    "endMs": 31055.8,
+    "highlight": "default"
+  },
+  {
+    "text": "tabrakan",
+    "clean": "tabrakan",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 31066.4,
+    "endMs": 31543.1,
+    "highlight": "crimson"
+  },
+  {
+    "text": "maut",
+    "clean": "maut",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 31553.7,
+    "endMs": 31797.3,
+    "highlight": "crimson"
+  },
+  {
+    "text": "kilometer",
+    "clean": "kilometer",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 31807.9,
+    "endMs": 32305.8,
+    "highlight": "default"
+  },
+  {
+    "text": "empat",
+    "clean": "empat",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 32316.4,
+    "endMs": 32591.8,
+    "highlight": "gold"
+  },
+  {
+    "text": "puluh",
+    "clean": "puluh",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 32602.4,
+    "endMs": 32771.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "dua,",
+    "clean": "dua",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 32782.5,
+    "endMs": 32983.8,
+    "highlight": "gold"
+  },
+  {
+    "text": "selisih",
+    "clean": "selisih",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 32994.4,
+    "endMs": 33333.4,
+    "highlight": "default"
+  },
+  {
+    "text": "harganya",
+    "clean": "harganya",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 33344.0,
+    "endMs": 33873.6,
+    "highlight": "default"
+  },
+  {
+    "text": "dibayar",
+    "clean": "dibayar",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 33884.2,
+    "endMs": 34329.1,
+    "highlight": "default"
+  },
+  {
+    "text": "nyawa",
+    "clean": "nyawa",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 34339.7,
+    "endMs": 34646.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "pengendara.",
+    "clean": "pengendara",
+    "sceneId": "stnk_reveal",
+    "speaker": "hendra",
+    "startMs": 34657.5,
+    "endMs": 35293.1,
+    "highlight": "default"
+  },
+  {
+    "text": "Motor",
+    "clean": "motor",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 35623.1,
+    "endMs": 35969.1,
+    "highlight": "default"
+  },
+  {
+    "text": "satu",
+    "clean": "satu",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 35969.1,
+    "endMs": 36326.2,
+    "highlight": "gold"
+  },
+  {
+    "text": "setengah",
+    "clean": "setengah",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 36326.2,
+    "endMs": 36683.4,
+    "highlight": "gold"
+  },
+  {
+    "text": "jutamu",
+    "clean": "jutamu",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 36683.4,
+    "endMs": 37152.1,
+    "highlight": "gold"
+  },
+  {
+    "text": "sudah",
+    "clean": "sudah",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 37152.1,
+    "endMs": 37420.0,
+    "highlight": "default"
+  },
+  {
+    "text": "sah",
+    "clean": "sah",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 37420.0,
+    "endMs": 37699.0,
+    "highlight": "gold"
+  },
+  {
+    "text": "jadi",
+    "clean": "jadi",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 37699.0,
+    "endMs": 37933.4,
+    "highlight": "default"
+  },
+  {
+    "text": "milikmu,",
+    "clean": "milikmu",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 37933.4,
+    "endMs": 38312.8,
+    "highlight": "default"
+  },
+  {
+    "text": "Nak.",
+    "clean": "nak",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 38312.9,
+    "endMs": 38625.4,
+    "highlight": "default"
+  },
+  {
+    "text": "Sekarang",
+    "clean": "sekarang",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 38949.0,
+    "endMs": 39384.2,
+    "highlight": "default"
+  },
+  {
+    "text": "gantian",
+    "clean": "gantian",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 39384.3,
+    "endMs": 39841.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "kamu",
+    "clean": "kamu",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 39841.9,
+    "endMs": 40165.5,
+    "highlight": "default"
+  },
+  {
+    "text": "yang",
+    "clean": "yang",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 40165.5,
+    "endMs": 40321.8,
+    "highlight": "default"
+  },
+  {
+    "text": "memboncengnya.",
+    "clean": "memboncengnya",
+    "sceneId": "auctioneer_voice",
+    "speaker": "stranger",
+    "startMs": 40321.8,
+    "endMs": 41114.2,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Saat",
+    "clean": "saat",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 41449.2,
+    "endMs": 41830.6,
+    "highlight": "default"
+  },
+  {
+    "text": "menoleh",
+    "clean": "menoleh",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 41841.2,
+    "endMs": 42127.2,
+    "highlight": "default"
+  },
+  {
+    "text": "balik",
+    "clean": "balik",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 42137.7,
+    "endMs": 42445.0,
+    "highlight": "default"
+  },
+  {
+    "text": "ke",
+    "clean": "ke",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 42455.6,
+    "endMs": 42519.1,
+    "highlight": "default"
+  },
+  {
+    "text": "lapangan",
+    "clean": "lapangan",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 42529.7,
+    "endMs": 42911.1,
+    "highlight": "default"
+  },
+  {
+    "text": "kerikil,",
+    "clean": "kerikil",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 42921.7,
+    "endMs": 43260.7,
+    "highlight": "default"
+  },
+  {
+    "text": "petugas",
+    "clean": "petugas",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 43271.2,
+    "endMs": 43673.8,
+    "highlight": "default"
+  },
+  {
+    "text": "lelang",
+    "clean": "lelang",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 43684.4,
+    "endMs": 44044.5,
+    "highlight": "default"
+  },
+  {
+    "text": "dan",
+    "clean": "dan",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 44055.1,
+    "endMs": 44203.4,
+    "highlight": "default"
+  },
+  {
+    "text": "motor",
+    "clean": "motor",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 44214.0,
+    "endMs": 44468.3,
+    "highlight": "default"
+  },
+  {
+    "text": "itu",
+    "clean": "itu",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 44478.9,
+    "endMs": 44839.0,
+    "highlight": "default"
+  },
+  {
+    "text": "lenyap",
+    "clean": "lenyap",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 44849.6,
+    "endMs": 45231.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "ditelan",
+    "clean": "ditelan",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 45241.6,
+    "endMs": 45612.3,
+    "highlight": "default"
+  },
+  {
+    "text": "kabut",
+    "clean": "kabut",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 45622.9,
+    "endMs": 45898.3,
+    "highlight": "default"
+  },
+  {
+    "text": "bulan.",
+    "clean": "bulan",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 45909.0,
+    "endMs": 46396.2,
+    "highlight": "default"
+  },
+  {
+    "text": "Kunci",
+    "clean": "kunci",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 46703.5,
+    "endMs": 47095.4,
+    "highlight": "gold"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 47106.0,
+    "endMs": 47190.7,
+    "highlight": "default"
+  },
+  {
+    "text": "tanganku",
+    "clean": "tanganku",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 47201.3,
+    "endMs": 47709.8,
+    "highlight": "default"
+  },
+  {
+    "text": "berlumur",
+    "clean": "berlumur",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 47720.4,
+    "endMs": 48091.1,
+    "highlight": "default"
+  },
+  {
+    "text": "tanah",
+    "clean": "tanah",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 48101.7,
+    "endMs": 48366.6,
+    "highlight": "crimson"
+  },
+  {
+    "text": "basah,",
+    "clean": "basah",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 48377.2,
+    "endMs": 48758.5,
+    "highlight": "default"
+  },
+  {
+    "text": "sementara",
+    "clean": "sementara",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 48769.1,
+    "endMs": 49214.0,
+    "highlight": "default"
+  },
+  {
+    "text": "papan",
+    "clean": "papan",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 49224.6,
+    "endMs": 49531.8,
+    "highlight": "default"
+  },
+  {
+    "text": "gerbang",
+    "clean": "gerbang",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 49542.4,
+    "endMs": 49913.2,
+    "highlight": "default"
+  },
+  {
+    "text": "menyala",
+    "clean": "menyala",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 49923.8,
+    "endMs": 50209.8,
+    "highlight": "default"
+  },
+  {
+    "text": "merah",
+    "clean": "merah",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 50220.4,
+    "endMs": 50538.2,
+    "highlight": "crimson"
+  },
+  {
+    "text": "pemenang",
+    "clean": "pemenang",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 50548.8,
+    "endMs": 50940.7,
+    "highlight": "gold"
+  },
+  {
+    "text": "lot",
+    "clean": "lot",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 50951.3,
+    "endMs": 51163.2,
+    "highlight": "gold"
+  },
+  {
+    "text": "Hendra.",
+    "clean": "hendra",
+    "sceneId": "punchline",
+    "speaker": "hendra",
+    "startMs": 51173.8,
+    "endMs": 51682.2,
+    "highlight": "crimson"
+  }
+]

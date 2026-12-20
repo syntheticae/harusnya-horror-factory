@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 55960.4,
+  "totalDurationSec": 55.96,
+  "totalFrames": 1679,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "nadia",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 0.0,
+      "endMs": 10978.5,
+      "startSec": 0.0,
+      "endSec": 10.979,
+      "startFrame": 0,
+      "endFrame": 329,
+      "durationFrames": 329
+    },
+    {
+      "id": "prev_guard_warn",
+      "speaker": "bagas",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 10978.5,
+      "endMs": 16514.0,
+      "startSec": 10.979,
+      "endSec": 16.514,
+      "startFrame": 329,
+      "endFrame": 495,
+      "durationFrames": 166
+    },
+    {
+      "id": "dock_inspect",
+      "speaker": "nadia",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 16514.0,
+      "endMs": 27583.4,
+      "startSec": 16.514,
+      "endSec": 27.583,
+      "startFrame": 495,
+      "endFrame": 828,
+      "durationFrames": 333
+    },
+    {
+      "id": "manifest_reveal",
+      "speaker": "nadia",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 27583.4,
+      "endMs": 37016.2,
+      "startSec": 27.583,
+      "endSec": 37.016,
+      "startFrame": 828,
+      "endFrame": 1110,
+      "durationFrames": 282
+    },
+    {
+      "id": "boss_voice",
+      "speaker": "boss",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 37016.2,
+      "endMs": 43263.6,
+      "startSec": 37.016,
+      "endSec": 43.264,
+      "startFrame": 1110,
+      "endFrame": 1298,
+      "durationFrames": 188
+    },
+    {
+      "id": "punchline",
+      "speaker": "nadia",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 43263.6,
+      "endMs": 55960.4,
+      "startSec": 43.264,
+      "endSec": 55.96,
+      "startFrame": 1298,
+      "endFrame": 1679,
+      "durationFrames": 381
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 52497.2,
+  "totalDurationSec": 52.497,
+  "totalFrames": 1575,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "hendra",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 9467.0,
+      "startSec": 0.0,
+      "endSec": 9.467,
+      "startFrame": 0,
+      "endFrame": 284,
+      "durationFrames": 284
+    },
+    {
+      "id": "yard_warn",
+      "speaker": "sari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 9467.0,
+      "endMs": 15670.2,
+      "startSec": 9.467,
+      "endSec": 15.67,
+      "startFrame": 284,
+      "endFrame": 470,
+      "durationFrames": 186
+    },
+    {
+      "id": "lot_inspect",
+      "speaker": "hendra",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 15670.2,
+      "endMs": 25857.5,
+      "startSec": 15.67,
+      "endSec": 25.858,
+      "startFrame": 470,
+      "endFrame": 776,
+      "durationFrames": 306
+    },
+    {
+      "id": "stnk_reveal",
+      "speaker": "hendra",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 25857.5,
+      "endMs": 35568.1,
+      "startSec": 25.858,
+      "endSec": 35.568,
+      "startFrame": 776,
+      "endFrame": 1067,
+      "durationFrames": 291
+    },
+    {
+      "id": "auctioneer_voice",
+      "speaker": "stranger",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 35568.1,
+      "endMs": 41399.2,
+      "startSec": 35.568,
+      "endSec": 41.399,
+      "startFrame": 1067,
+      "endFrame": 1242,
+      "durationFrames": 175
+    },
+    {
+      "id": "punchline",
+      "speaker": "hendra",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 41399.2,
+      "endMs": 52497.2,
+      "startSec": 41.399,
+      "endSec": 52.497,
+      "startFrame": 1242,
+      "endFrame": 1575,
+      "durationFrames": 333
+    }
+  ]
+}

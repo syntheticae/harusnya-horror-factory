@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 55475.4,
+  "totalDurationSec": 55.475,
+  "totalFrames": 1664,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 10923.0,
+      "startSec": 0.0,
+      "endSec": 10.923,
+      "startFrame": 0,
+      "endFrame": 328,
+      "durationFrames": 328
+    },
+    {
+      "id": "villager_warn",
+      "speaker": "sari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 10923.0,
+      "endMs": 17961.1,
+      "startSec": 10.923,
+      "endSec": 17.961,
+      "startFrame": 328,
+      "endFrame": 539,
+      "durationFrames": 211
+    },
+    {
+      "id": "bowl_serve",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 17961.1,
+      "endMs": 28245.6,
+      "startSec": 17.961,
+      "endSec": 28.246,
+      "startFrame": 539,
+      "endFrame": 847,
+      "durationFrames": 308
+    },
+    {
+      "id": "receipt_reveal",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 28245.6,
+      "endMs": 38416.6,
+      "startSec": 28.246,
+      "endSec": 38.417,
+      "startFrame": 847,
+      "endFrame": 1152,
+      "durationFrames": 305
+    },
+    {
+      "id": "vendor_voice",
+      "speaker": "chef",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 38416.6,
+      "endMs": 43972.2,
+      "startSec": 38.417,
+      "endSec": 43.972,
+      "startFrame": 1152,
+      "endFrame": 1319,
+      "durationFrames": 167
+    },
+    {
+      "id": "punchline",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 43972.2,
+      "endMs": 55475.4,
+      "startSec": 43.972,
+      "endSec": 55.475,
+      "startFrame": 1319,
+      "endFrame": 1664,
+      "durationFrames": 345
+    }
+  ]
+}

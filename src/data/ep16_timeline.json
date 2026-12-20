@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 53229.0,
+  "totalDurationSec": 53.229,
+  "totalFrames": 1597,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "sari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 0.0,
+      "endMs": 9823.6,
+      "startSec": 0.0,
+      "endSec": 9.824,
+      "startFrame": 0,
+      "endFrame": 295,
+      "durationFrames": 295
+    },
+    {
+      "id": "broker_pitch",
+      "speaker": "broker",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 9823.6,
+      "endMs": 14612.8,
+      "startSec": 9.824,
+      "endSec": 14.613,
+      "startFrame": 295,
+      "endFrame": 438,
+      "durationFrames": 143
+    },
+    {
+      "id": "marker_inspect",
+      "speaker": "sari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 14612.8,
+      "endMs": 24193.9,
+      "startSec": 14.613,
+      "endSec": 24.194,
+      "startFrame": 438,
+      "endFrame": 726,
+      "durationFrames": 288
+    },
+    {
+      "id": "deed_reveal",
+      "speaker": "sari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 24193.9,
+      "endMs": 35624.8,
+      "startSec": 24.194,
+      "endSec": 35.625,
+      "startFrame": 726,
+      "endFrame": 1069,
+      "durationFrames": 343
+    },
+    {
+      "id": "elder_warning",
+      "speaker": "hendra",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 35624.8,
+      "endMs": 42248.1,
+      "startSec": 35.625,
+      "endSec": 42.248,
+      "startFrame": 1069,
+      "endFrame": 1267,
+      "durationFrames": 198
+    },
+    {
+      "id": "punchline",
+      "speaker": "sari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 42248.1,
+      "endMs": 53229.0,
+      "startSec": 42.248,
+      "endSec": 53.229,
+      "startFrame": 1267,
+      "endFrame": 1597,
+      "durationFrames": 330
+    }
+  ]
+}

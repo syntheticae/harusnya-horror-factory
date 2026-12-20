@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 52634.4,
+  "totalDurationSec": 52.634,
+  "totalFrames": 1579,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "narrator",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 9862.8,
+      "startSec": 0.0,
+      "endSec": 9.863,
+      "startFrame": 0,
+      "endFrame": 296,
+      "durationFrames": 296
+    },
+    {
+      "id": "announcement",
+      "speaker": "attendant",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 9862.8,
+      "endMs": 16796.8,
+      "startSec": 9.863,
+      "endSec": 16.797,
+      "startFrame": 296,
+      "endFrame": 504,
+      "durationFrames": 208
+    },
+    {
+      "id": "boarding_clue",
+      "speaker": "narrator",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 16796.8,
+      "endMs": 25463.1,
+      "startSec": 16.797,
+      "endSec": 25.463,
+      "startFrame": 504,
+      "endFrame": 764,
+      "durationFrames": 260
+    },
+    {
+      "id": "ticket_reveal",
+      "speaker": "narrator",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 25463.1,
+      "endMs": 35645.4,
+      "startSec": 25.463,
+      "endSec": 35.645,
+      "startFrame": 764,
+      "endFrame": 1069,
+      "durationFrames": 305
+    },
+    {
+      "id": "officer_warn",
+      "speaker": "officer",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 35645.4,
+      "endMs": 40984.3,
+      "startSec": 35.645,
+      "endSec": 40.984,
+      "startFrame": 1069,
+      "endFrame": 1230,
+      "durationFrames": 161
+    },
+    {
+      "id": "punchline",
+      "speaker": "narrator",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 40984.3,
+      "endMs": 52634.4,
+      "startSec": 40.984,
+      "endSec": 52.634,
+      "startFrame": 1230,
+      "endFrame": 1579,
+      "durationFrames": 349
+    }
+  ]
+}

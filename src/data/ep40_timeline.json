@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 57012.6,
+  "totalDurationSec": 57.013,
+  "totalFrames": 1710,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 11469.1,
+      "startSec": 0.0,
+      "endSec": 11.469,
+      "startFrame": 0,
+      "endFrame": 344,
+      "durationFrames": 344
+    },
+    {
+      "id": "booth_warn",
+      "speaker": "ratna",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 11469.1,
+      "endMs": 18598.3,
+      "startSec": 11.469,
+      "endSec": 18.598,
+      "startFrame": 344,
+      "endFrame": 558,
+      "durationFrames": 214
+    },
+    {
+      "id": "reel_inspect",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 18598.3,
+      "endMs": 29569.5,
+      "startSec": 18.598,
+      "endSec": 29.57,
+      "startFrame": 558,
+      "endFrame": 887,
+      "durationFrames": 329
+    },
+    {
+      "id": "ticket_reveal",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 29569.5,
+      "endMs": 39597.9,
+      "startSec": 29.57,
+      "endSec": 39.598,
+      "startFrame": 887,
+      "endFrame": 1188,
+      "durationFrames": 301
+    },
+    {
+      "id": "keeper_voice",
+      "speaker": "stranger",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 39597.9,
+      "endMs": 46020.5,
+      "startSec": 39.598,
+      "endSec": 46.021,
+      "startFrame": 1188,
+      "endFrame": 1381,
+      "durationFrames": 193
+    },
+    {
+      "id": "punchline",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 46020.5,
+      "endMs": 57012.6,
+      "startSec": 46.021,
+      "endSec": 57.013,
+      "startFrame": 1381,
+      "endFrame": 1710,
+      "durationFrames": 329
+    }
+  ]
+}

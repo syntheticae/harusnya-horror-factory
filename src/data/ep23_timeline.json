@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 47649.8,
+  "totalDurationSec": 47.65,
+  "totalFrames": 1429,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "dimas",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 8789.0,
+      "startSec": 0.0,
+      "endSec": 8.789,
+      "startFrame": 0,
+      "endFrame": 264,
+      "durationFrames": 264
+    },
+    {
+      "id": "commuter_warn",
+      "speaker": "nadia",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 8789.0,
+      "endMs": 14641.9,
+      "startSec": 8.789,
+      "endSec": 14.642,
+      "startFrame": 264,
+      "endFrame": 439,
+      "durationFrames": 175
+    },
+    {
+      "id": "dispenser_inspect",
+      "speaker": "dimas",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 14641.9,
+      "endMs": 23695.7,
+      "startSec": 14.642,
+      "endSec": 23.696,
+      "startFrame": 439,
+      "endFrame": 711,
+      "durationFrames": 272
+    },
+    {
+      "id": "ticket_reveal",
+      "speaker": "dimas",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 23695.7,
+      "endMs": 32357.6,
+      "startSec": 23.696,
+      "endSec": 32.358,
+      "startFrame": 711,
+      "endFrame": 971,
+      "durationFrames": 260
+    },
+    {
+      "id": "guard_voice",
+      "speaker": "boss",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 32357.6,
+      "endMs": 37664.1,
+      "startSec": 32.358,
+      "endSec": 37.664,
+      "startFrame": 971,
+      "endFrame": 1130,
+      "durationFrames": 159
+    },
+    {
+      "id": "punchline",
+      "speaker": "dimas",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 37664.1,
+      "endMs": 47649.8,
+      "startSec": 37.664,
+      "endSec": 47.65,
+      "startFrame": 1130,
+      "endFrame": 1429,
+      "durationFrames": 299
+    }
+  ]
+}

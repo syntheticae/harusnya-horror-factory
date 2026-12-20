@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 49016.8,
+  "totalDurationSec": 49.017,
+  "totalFrames": 1471,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 8640.7,
+      "startSec": 0.0,
+      "endSec": 8.641,
+      "startFrame": 0,
+      "endFrame": 259,
+      "durationFrames": 259
+    },
+    {
+      "id": "market_warn",
+      "speaker": "nadia",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 8640.7,
+      "endMs": 14778.1,
+      "startSec": 8.641,
+      "endSec": 14.778,
+      "startFrame": 259,
+      "endFrame": 443,
+      "durationFrames": 184
+    },
+    {
+      "id": "scale_inspect",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 14778.1,
+      "endMs": 24064.9,
+      "startSec": 14.778,
+      "endSec": 24.065,
+      "startFrame": 443,
+      "endFrame": 722,
+      "durationFrames": 279
+    },
+    {
+      "id": "receipt_reveal",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 24064.9,
+      "endMs": 32885.6,
+      "startSec": 24.065,
+      "endSec": 32.886,
+      "startFrame": 722,
+      "endFrame": 987,
+      "durationFrames": 265
+    },
+    {
+      "id": "merchant_voice",
+      "speaker": "broker",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 32885.6,
+      "endMs": 38024.7,
+      "startSec": 32.886,
+      "endSec": 38.025,
+      "startFrame": 987,
+      "endFrame": 1141,
+      "durationFrames": 154
+    },
+    {
+      "id": "punchline",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 38024.7,
+      "endMs": 49016.8,
+      "startSec": 38.025,
+      "endSec": 49.017,
+      "startFrame": 1141,
+      "endFrame": 1471,
+      "durationFrames": 330
+    }
+  ]
+}

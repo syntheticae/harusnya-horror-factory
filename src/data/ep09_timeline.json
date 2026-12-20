@@ -1,0 +1,71 @@
+{
+  "fps": 30,
+  "totalDurationMs": 56857.9,
+  "totalDurationSec": 56.858,
+  "totalFrames": 1706,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "startMs": 0.0,
+      "endMs": 10208.3,
+      "startSec": 0.0,
+      "endSec": 10.208,
+      "startFrame": 0,
+      "endFrame": 306,
+      "durationFrames": 306
+    },
+    {
+      "id": "metaphor_cutaway",
+      "startMs": 10208.3,
+      "endMs": 18573.0,
+      "startSec": 10.208,
+      "endSec": 18.573,
+      "startFrame": 306,
+      "endFrame": 557,
+      "durationFrames": 251
+    },
+    {
+      "id": "escalation",
+      "startMs": 18573.0,
+      "endMs": 28029.2,
+      "startSec": 18.573,
+      "endSec": 28.029,
+      "startFrame": 557,
+      "endFrame": 841,
+      "durationFrames": 284
+    },
+    {
+      "id": "twist_reveal",
+      "startMs": 28029.2,
+      "endMs": 37049.2,
+      "startSec": 28.029,
+      "endSec": 37.049,
+      "startFrame": 841,
+      "endFrame": 1111,
+      "durationFrames": 270
+    },
+    {
+      "id": "ledger_twist",
+      "startMs": 37049.2,
+      "endMs": 46851.1,
+      "startSec": 37.049,
+      "endSec": 46.851,
+      "startFrame": 1111,
+      "endFrame": 1406,
+      "durationFrames": 295
+    },
+    {
+      "id": "punchline",
+      "startMs": 46851.1,
+      "endMs": 56857.9,
+      "startSec": 46.851,
+      "endSec": 56.858,
+      "startFrame": 1406,
+      "endFrame": 1706,
+      "durationFrames": 300
+    }
+  ]
+}

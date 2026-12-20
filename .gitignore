@@ -1,7 +1,69 @@
-node_modules
-dist
-.DS_Store
-.env
+# Allowlist-first public repo boundary for syntheticae/harusnya-horror-factory
+# Ignore everything by default so .env, Final/*.mp4, brain/, tools/, and large WAVs can NEVER leak.
+*
 
-# Ignore the output video from Git but not videos you import into src/.
-out
+# Core repository metadata & CI workflows
+!.gitignore
+!.prettierrc
+!eslint.config.mjs
+!package.json
+!package-lock.json
+!remotion.config.ts
+!tsconfig.json
+!README.md
+!.github/
+!.github/**
+
+# Remotion & Three.js source code + episode timelines/captions
+!src/
+!src/**
+
+# Pipeline scripts (Python + CommonJS/ESM Node)
+!scripts/
+!scripts/*.py
+!scripts/*.js
+!scripts/*.mjs
+
+# Automated unit tests
+!tests/
+!tests/*.mjs
+
+# Brand logo, shared SFX WAVs, and active episode lossless FLAC narration only
+!public/
+!public/logo-harusnyahorror.jpeg
+!public/audio/
+!public/audio/sfx_*.wav
+!public/audio/active/
+!public/audio/active/*.flac
+
+# Explicit hard-deny safety net (even if someone edits allowlist above)
+*.env
+*.env.*
+.env*
+Final/
+out/
+brain/
+tools/
+.agents/
+AGENTS.md
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.enc
+*.zip
+*.csv
+*.tsv
+*.bat
+*.pem
+*.key
+*.p12
+*credentials*.json
+*service-account*.json
+public/audio/ep*.wav
+public/audio/narration.wav
+public/audio/bgm_dark_thriller.wav
+node_modules/
+__pycache__/
+*.pyc
+Logo-harusnyahorror.jpeg

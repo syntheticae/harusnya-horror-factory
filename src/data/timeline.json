@@ -1,0 +1,71 @@
+{
+  "fps": 30,
+  "totalDurationMs": 44399.3,
+  "totalDurationSec": 44.399,
+  "totalFrames": 1332,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "startMs": 0.0,
+      "endMs": 4209.9,
+      "startSec": 0.0,
+      "endSec": 4.21,
+      "startFrame": 0,
+      "endFrame": 126,
+      "durationFrames": 126
+    },
+    {
+      "id": "escalation",
+      "startMs": 4209.9,
+      "endMs": 12034.6,
+      "startSec": 4.21,
+      "endSec": 12.035,
+      "startFrame": 126,
+      "endFrame": 361,
+      "durationFrames": 235
+    },
+    {
+      "id": "trap",
+      "startMs": 12034.6,
+      "endMs": 19958.4,
+      "startSec": 12.035,
+      "endSec": 19.958,
+      "startFrame": 361,
+      "endFrame": 599,
+      "durationFrames": 238
+    },
+    {
+      "id": "reveal",
+      "startMs": 19958.4,
+      "endMs": 27764.9,
+      "startSec": 19.958,
+      "endSec": 27.765,
+      "startFrame": 599,
+      "endFrame": 833,
+      "durationFrames": 234
+    },
+    {
+      "id": "twist",
+      "startMs": 27764.9,
+      "endMs": 38515.1,
+      "startSec": 27.765,
+      "endSec": 38.515,
+      "startFrame": 833,
+      "endFrame": 1155,
+      "durationFrames": 322
+    },
+    {
+      "id": "punchline",
+      "startMs": 38515.1,
+      "endMs": 44399.3,
+      "startSec": 38.515,
+      "endSec": 44.399,
+      "startFrame": 1155,
+      "endFrame": 1332,
+      "durationFrames": 177
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 51547.4,
+  "totalDurationSec": 51.547,
+  "totalFrames": 1546,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 9700.0,
+      "startSec": 0.0,
+      "endSec": 9.7,
+      "startFrame": 0,
+      "endFrame": 291,
+      "durationFrames": 291
+    },
+    {
+      "id": "road_warn",
+      "speaker": "sari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 9700.0,
+      "endMs": 17159.7,
+      "startSec": 9.7,
+      "endSec": 17.16,
+      "startFrame": 291,
+      "endFrame": 515,
+      "durationFrames": 224
+    },
+    {
+      "id": "press_inspect",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 17159.7,
+      "endMs": 26785.5,
+      "startSec": 17.16,
+      "endSec": 26.785,
+      "startFrame": 515,
+      "endFrame": 804,
+      "durationFrames": 289
+    },
+    {
+      "id": "receipt_reveal",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 26785.5,
+      "endMs": 35955.8,
+      "startSec": 26.785,
+      "endSec": 35.956,
+      "startFrame": 804,
+      "endFrame": 1079,
+      "durationFrames": 275
+    },
+    {
+      "id": "keeper_voice",
+      "speaker": "broker",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 35955.8,
+      "endMs": 42356.1,
+      "startSec": 35.956,
+      "endSec": 42.356,
+      "startFrame": 1079,
+      "endFrame": 1271,
+      "durationFrames": 192
+    },
+    {
+      "id": "punchline",
+      "speaker": "damar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 42356.1,
+      "endMs": 51547.4,
+      "startSec": 42.356,
+      "endSec": 51.547,
+      "startFrame": 1271,
+      "endFrame": 1546,
+      "durationFrames": 275
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "fps": 30,
+  "totalDurationMs": 44562.6,
+  "totalDurationSec": 44.563,
+  "totalFrames": 1337,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "startMs": 0.0,
+      "endMs": 4783.4,
+      "startSec": 0.0,
+      "endSec": 4.783,
+      "startFrame": 0,
+      "endFrame": 144,
+      "durationFrames": 144
+    },
+    {
+      "id": "tuyul_cutaway",
+      "startMs": 4783.4,
+      "endMs": 10055.3,
+      "startSec": 4.783,
+      "endSec": 10.055,
+      "startFrame": 144,
+      "endFrame": 302,
+      "durationFrames": 158
+    },
+    {
+      "id": "escalation",
+      "startMs": 10055.3,
+      "endMs": 17735.9,
+      "startSec": 10.055,
+      "endSec": 17.736,
+      "startFrame": 302,
+      "endFrame": 532,
+      "durationFrames": 230
+    },
+    {
+      "id": "uv_reveal",
+      "startMs": 17735.9,
+      "endMs": 27924.9,
+      "startSec": 17.736,
+      "endSec": 27.925,
+      "startFrame": 532,
+      "endFrame": 838,
+      "durationFrames": 306
+    },
+    {
+      "id": "dark_finance",
+      "startMs": 27924.9,
+      "endMs": 38214.3,
+      "startSec": 27.925,
+      "endSec": 38.214,
+      "startFrame": 838,
+      "endFrame": 1146,
+      "durationFrames": 308
+    },
+    {
+      "id": "punchline",
+      "startMs": 38214.3,
+      "endMs": 44562.6,
+      "startSec": 38.214,
+      "endSec": 44.563,
+      "startFrame": 1146,
+      "endFrame": 1337,
+      "durationFrames": 191
+    }
+  ]
+}

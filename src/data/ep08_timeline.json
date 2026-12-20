@@ -1,0 +1,71 @@
+{
+  "fps": 30,
+  "totalDurationMs": 48938.9,
+  "totalDurationSec": 48.939,
+  "totalFrames": 1468,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "startMs": 0.0,
+      "endMs": 7935.7,
+      "startSec": 0.0,
+      "endSec": 7.936,
+      "startFrame": 0,
+      "endFrame": 238,
+      "durationFrames": 238
+    },
+    {
+      "id": "horror_cutaway",
+      "startMs": 7935.7,
+      "endMs": 15465.9,
+      "startSec": 7.936,
+      "endSec": 15.466,
+      "startFrame": 238,
+      "endFrame": 464,
+      "durationFrames": 226
+    },
+    {
+      "id": "escalation",
+      "startMs": 15465.9,
+      "endMs": 24195.9,
+      "startSec": 15.466,
+      "endSec": 24.196,
+      "startFrame": 464,
+      "endFrame": 726,
+      "durationFrames": 262
+    },
+    {
+      "id": "forensic_reveal",
+      "startMs": 24195.9,
+      "endMs": 32299.3,
+      "startSec": 24.196,
+      "endSec": 32.299,
+      "startFrame": 726,
+      "endFrame": 969,
+      "durationFrames": 243
+    },
+    {
+      "id": "dark_finance",
+      "startMs": 32299.3,
+      "endMs": 39826.2,
+      "startSec": 32.299,
+      "endSec": 39.826,
+      "startFrame": 969,
+      "endFrame": 1195,
+      "durationFrames": 226
+    },
+    {
+      "id": "punchline",
+      "startMs": 39826.2,
+      "endMs": 48938.9,
+      "startSec": 39.826,
+      "endSec": 48.939,
+      "startFrame": 1195,
+      "endFrame": 1468,
+      "durationFrames": 273
+    }
+  ]
+}

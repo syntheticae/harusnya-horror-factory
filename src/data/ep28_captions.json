@@ -1,0 +1,1199 @@
+[
+  {
+    "text": "Jam",
+    "clean": "jam",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 50.0,
+    "endMs": 378.4,
+    "highlight": "default"
+  },
+  {
+    "text": "satu",
+    "clean": "satu",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 389.0,
+    "endMs": 632.6,
+    "highlight": "default"
+  },
+  {
+    "text": "malam",
+    "clean": "malam",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 643.2,
+    "endMs": 950.4,
+    "highlight": "default"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 961.0,
+    "endMs": 1024.5,
+    "highlight": "default"
+  },
+  {
+    "text": "terminal",
+    "clean": "terminal",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 1035.2,
+    "endMs": 1405.9,
+    "highlight": "default"
+  },
+  {
+    "text": "bus",
+    "clean": "bus",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 1416.5,
+    "endMs": 1617.8,
+    "highlight": "default"
+  },
+  {
+    "text": "kosong,",
+    "clean": "kosong",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 1628.4,
+    "endMs": 1999.1,
+    "highlight": "crimson"
+  },
+  {
+    "text": "ada",
+    "clean": "ada",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 2009.8,
+    "endMs": 2211.0,
+    "highlight": "default"
+  },
+  {
+    "text": "loker",
+    "clean": "loker",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 2221.6,
+    "endMs": 2507.6,
+    "highlight": "default"
+  },
+  {
+    "text": "koin",
+    "clean": "koin",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 2518.2,
+    "endMs": 2793.6,
+    "highlight": "default"
+  },
+  {
+    "text": "seribu",
+    "clean": "seribu",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 2804.2,
+    "endMs": 3090.2,
+    "highlight": "gold"
+  },
+  {
+    "text": "rupiah",
+    "clean": "rupiah",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 3100.8,
+    "endMs": 3556.3,
+    "highlight": "default"
+  },
+  {
+    "text": "yang",
+    "clean": "yang",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 3567.0,
+    "endMs": 3736.5,
+    "highlight": "default"
+  },
+  {
+    "text": "terkenal",
+    "clean": "terkenal",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 3747.0,
+    "endMs": 4139.0,
+    "highlight": "default"
+  },
+  {
+    "text": "menggandakan",
+    "clean": "menggandakan",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 4149.6,
+    "endMs": 4668.7,
+    "highlight": "crimson"
+  },
+  {
+    "text": "uang.",
+    "clean": "uang",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 4679.2,
+    "endMs": 5145.3,
+    "highlight": "default"
+  },
+  {
+    "text": "Masukkan",
+    "clean": "masukkan",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 5452.5,
+    "endMs": 5950.4,
+    "highlight": "default"
+  },
+  {
+    "text": "lima",
+    "clean": "lima",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 5961.0,
+    "endMs": 6194.0,
+    "highlight": "gold"
+  },
+  {
+    "text": "juta,",
+    "clean": "juta",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 6204.7,
+    "endMs": 6458.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "besok",
+    "clean": "besok",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 6469.5,
+    "endMs": 6787.3,
+    "highlight": "default"
+  },
+  {
+    "text": "pagi",
+    "clean": "pagi",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 6797.9,
+    "endMs": 7062.7,
+    "highlight": "default"
+  },
+  {
+    "text": "keluar",
+    "clean": "keluar",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 7073.3,
+    "endMs": 7391.1,
+    "highlight": "default"
+  },
+  {
+    "text": "sepuluh",
+    "clean": "sepuluh",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 7401.7,
+    "endMs": 7730.1,
+    "highlight": "gold"
+  },
+  {
+    "text": "juta",
+    "clean": "juta",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 7740.7,
+    "endMs": 8058.5,
+    "highlight": "gold"
+  },
+  {
+    "text": "tanpa",
+    "clean": "tanpa",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 8069.1,
+    "endMs": 8386.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "syarat.",
+    "clean": "syarat",
+    "sceneId": "hook",
+    "speaker": "aldi",
+    "startMs": 8397.5,
+    "endMs": 8842.4,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Jangan",
+    "clean": "jangan",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 9172.4,
+    "endMs": 9534.0,
+    "highlight": "crimson"
+  },
+  {
+    "text": "pernah",
+    "clean": "pernah",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 9534.0,
+    "endMs": 9802.6,
+    "highlight": "default"
+  },
+  {
+    "text": "simpan",
+    "clean": "simpan",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 9802.6,
+    "endMs": 10102.1,
+    "highlight": "default"
+  },
+  {
+    "text": "uangmu",
+    "clean": "uangmu",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 10102.1,
+    "endMs": 10598.0,
+    "highlight": "default"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 10598.0,
+    "endMs": 10722.0,
+    "highlight": "default"
+  },
+  {
+    "text": "loker",
+    "clean": "loker",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 10722.0,
+    "endMs": 11052.6,
+    "highlight": "default"
+  },
+  {
+    "text": "tiga",
+    "clean": "tiga",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 11052.6,
+    "endMs": 11403.8,
+    "highlight": "crimson"
+  },
+  {
+    "text": "belas,",
+    "clean": "belas",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 11403.8,
+    "endMs": 11662.1,
+    "highlight": "crimson"
+  },
+  {
+    "text": "Mas.",
+    "clean": "mas",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 11662.1,
+    "endMs": 12137.3,
+    "highlight": "default"
+  },
+  {
+    "text": "Tidak",
+    "clean": "tidak",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 12820.7,
+    "endMs": 13099.6,
+    "highlight": "default"
+  },
+  {
+    "text": "ada",
+    "clean": "ada",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 13099.7,
+    "endMs": 13337.3,
+    "highlight": "default"
+  },
+  {
+    "text": "uang",
+    "clean": "uang",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 13337.3,
+    "endMs": 13657.5,
+    "highlight": "gold"
+  },
+  {
+    "text": "beranak",
+    "clean": "beranak",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 13657.5,
+    "endMs": 14029.4,
+    "highlight": "gold"
+  },
+  {
+    "text": "secara",
+    "clean": "secara",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 14029.4,
+    "endMs": 14432.3,
+    "highlight": "default"
+  },
+  {
+    "text": "gratis.",
+    "clean": "gratis",
+    "sceneId": "terminal_warn",
+    "speaker": "ratna",
+    "startMs": 14432.3,
+    "endMs": 15093.5,
+    "highlight": "gold"
+  },
+  {
+    "text": "Karena",
+    "clean": "karena",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 15418.5,
+    "endMs": 15757.5,
+    "highlight": "default"
+  },
+  {
+    "text": "terdesak",
+    "clean": "terdesak",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 15768.1,
+    "endMs": 16191.8,
+    "highlight": "default"
+  },
+  {
+    "text": "cicilan",
+    "clean": "cicilan",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 16202.4,
+    "endMs": 16605.0,
+    "highlight": "default"
+  },
+  {
+    "text": "jatuh",
+    "clean": "jatuh",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 16615.5,
+    "endMs": 16848.6,
+    "highlight": "default"
+  },
+  {
+    "text": "tempo,",
+    "clean": "tempo",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 16859.2,
+    "endMs": 17219.3,
+    "highlight": "default"
+  },
+  {
+    "text": "aku",
+    "clean": "aku",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 17230.0,
+    "endMs": 17505.4,
+    "highlight": "default"
+  },
+  {
+    "text": "memasukkan",
+    "clean": "memasukkan",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 17516.0,
+    "endMs": 18035.0,
+    "highlight": "default"
+  },
+  {
+    "text": "amplop",
+    "clean": "amplop",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 18045.6,
+    "endMs": 18427.0,
+    "highlight": "default"
+  },
+  {
+    "text": "lima",
+    "clean": "lima",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 18437.6,
+    "endMs": 18628.2,
+    "highlight": "gold"
+  },
+  {
+    "text": "juta",
+    "clean": "juta",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 18638.8,
+    "endMs": 19030.8,
+    "highlight": "gold"
+  },
+  {
+    "text": "dan",
+    "clean": "dan",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 19041.4,
+    "endMs": 19253.2,
+    "highlight": "default"
+  },
+  {
+    "text": "koin",
+    "clean": "koin",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 19263.8,
+    "endMs": 19496.9,
+    "highlight": "default"
+  },
+  {
+    "text": "seribu",
+    "clean": "seribu",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 19507.5,
+    "endMs": 19867.7,
+    "highlight": "gold"
+  },
+  {
+    "text": "ke",
+    "clean": "ke",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 19878.2,
+    "endMs": 19963.0,
+    "highlight": "default"
+  },
+  {
+    "text": "loker",
+    "clean": "loker",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 19973.6,
+    "endMs": 20217.2,
+    "highlight": "default"
+  },
+  {
+    "text": "besi.",
+    "clean": "besi",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 20227.8,
+    "endMs": 20651.5,
+    "highlight": "default"
+  },
+  {
+    "text": "Seketika",
+    "clean": "seketika",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 20958.8,
+    "endMs": 21477.8,
+    "highlight": "default"
+  },
+  {
+    "text": "pintunya",
+    "clean": "pintunya",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 21488.4,
+    "endMs": 21943.9,
+    "highlight": "default"
+  },
+  {
+    "text": "mengunci",
+    "clean": "mengunci",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 21954.5,
+    "endMs": 22367.6,
+    "highlight": "crimson"
+  },
+  {
+    "text": "sendiri",
+    "clean": "sendiri",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 22378.2,
+    "endMs": 22812.6,
+    "highlight": "crimson"
+  },
+  {
+    "text": "lalu",
+    "clean": "lalu",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 22823.2,
+    "endMs": 23119.8,
+    "highlight": "default"
+  },
+  {
+    "text": "terbuka",
+    "clean": "terbuka",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 23130.4,
+    "endMs": 23585.9,
+    "highlight": "crimson"
+  },
+  {
+    "text": "membawa",
+    "clean": "membawa",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 23596.5,
+    "endMs": 23967.2,
+    "highlight": "default"
+  },
+  {
+    "text": "tumpukan",
+    "clean": "tumpukan",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 23977.8,
+    "endMs": 24475.7,
+    "highlight": "default"
+  },
+  {
+    "text": "sepuluh",
+    "clean": "sepuluh",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 24486.3,
+    "endMs": 24835.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "juta.",
+    "clean": "juta",
+    "sceneId": "locker_inspect",
+    "speaker": "aldi",
+    "startMs": 24846.5,
+    "endMs": 25302.0,
+    "highlight": "gold"
+  },
+  {
+    "text": "Saat",
+    "clean": "saat",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 25627.0,
+    "endMs": 25997.8,
+    "highlight": "default"
+  },
+  {
+    "text": "kuambil",
+    "clean": "kuambil",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 26008.4,
+    "endMs": 26347.4,
+    "highlight": "default"
+  },
+  {
+    "text": "karcis",
+    "clean": "karcis",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 26357.9,
+    "endMs": 26749.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "loker",
+    "clean": "loker",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 26760.5,
+    "endMs": 26982.9,
+    "highlight": "default"
+  },
+  {
+    "text": "basah",
+    "clean": "basah",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 26993.5,
+    "endMs": 27417.2,
+    "highlight": "default"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 27427.8,
+    "endMs": 27512.6,
+    "highlight": "default"
+  },
+  {
+    "text": "atas",
+    "clean": "atas",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 27523.2,
+    "endMs": 27756.2,
+    "highlight": "default"
+  },
+  {
+    "text": "uang",
+    "clean": "uang",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 27766.8,
+    "endMs": 27946.9,
+    "highlight": "default"
+  },
+  {
+    "text": "itu,",
+    "clean": "itu",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 27957.5,
+    "endMs": 28211.8,
+    "highlight": "default"
+  },
+  {
+    "text": "tanganku",
+    "clean": "tanganku",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 28222.3,
+    "endMs": 28709.6,
+    "highlight": "default"
+  },
+  {
+    "text": "gemetar",
+    "clean": "gemetar",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 28720.2,
+    "endMs": 29069.8,
+    "highlight": "default"
+  },
+  {
+    "text": "hebat.",
+    "clean": "hebat",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 29080.4,
+    "endMs": 29546.5,
+    "highlight": "default"
+  },
+  {
+    "text": "Tertera",
+    "clean": "tertera",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 29853.7,
+    "endMs": 30245.7,
+    "highlight": "default"
+  },
+  {
+    "text": "stempel",
+    "clean": "stempel",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 30256.2,
+    "endMs": 30616.4,
+    "highlight": "default"
+  },
+  {
+    "text": "merah",
+    "clean": "merah",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 30627.0,
+    "endMs": 30944.8,
+    "highlight": "crimson"
+  },
+  {
+    "text": "penggandaan",
+    "clean": "penggandaan",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 30955.4,
+    "endMs": 31516.8,
+    "highlight": "default"
+  },
+  {
+    "text": "seratus",
+    "clean": "seratus",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 31527.4,
+    "endMs": 31887.6,
+    "highlight": "gold"
+  },
+  {
+    "text": "persen",
+    "clean": "persen",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 31898.2,
+    "endMs": 32216.0,
+    "highlight": "gold"
+  },
+  {
+    "text": "dibayar",
+    "clean": "dibayar",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 32226.6,
+    "endMs": 32713.9,
+    "highlight": "default"
+  },
+  {
+    "text": "dengan",
+    "clean": "dengan",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 32724.5,
+    "endMs": 32989.3,
+    "highlight": "default"
+  },
+  {
+    "text": "menggantikan",
+    "clean": "menggantikan",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 32999.9,
+    "endMs": 33540.1,
+    "highlight": "crimson"
+  },
+  {
+    "text": "penghuni",
+    "clean": "penghuni",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 33550.7,
+    "endMs": 34048.6,
+    "highlight": "crimson"
+  },
+  {
+    "text": "di",
+    "clean": "di",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 34059.2,
+    "endMs": 34186.3,
+    "highlight": "default"
+  },
+  {
+    "text": "dalam",
+    "clean": "dalam",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 34196.9,
+    "endMs": 34461.7,
+    "highlight": "default"
+  },
+  {
+    "text": "loker.",
+    "clean": "loker",
+    "sceneId": "ticket_reveal",
+    "speaker": "aldi",
+    "startMs": 34472.3,
+    "endMs": 34917.2,
+    "highlight": "default"
+  },
+  {
+    "text": "Uang",
+    "clean": "uang",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 35247.2,
+    "endMs": 35481.6,
+    "highlight": "default"
+  },
+  {
+    "text": "sepuluh",
+    "clean": "sepuluh",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 35481.6,
+    "endMs": 35849.9,
+    "highlight": "gold"
+  },
+  {
+    "text": "jutamu",
+    "clean": "jutamu",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 35849.9,
+    "endMs": 36329.8,
+    "highlight": "gold"
+  },
+  {
+    "text": "sudah",
+    "clean": "sudah",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 36329.8,
+    "endMs": 36608.8,
+    "highlight": "default"
+  },
+  {
+    "text": "lunas",
+    "clean": "lunas",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 36608.8,
+    "endMs": 36988.3,
+    "highlight": "gold"
+  },
+  {
+    "text": "berlipat,",
+    "clean": "berlipat",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 36988.3,
+    "endMs": 37423.5,
+    "highlight": "default"
+  },
+  {
+    "text": "Nak.",
+    "clean": "nak",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 37423.5,
+    "endMs": 37747.2,
+    "highlight": "default"
+  },
+  {
+    "text": "Sekarang",
+    "clean": "sekarang",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 38070.9,
+    "endMs": 38495.0,
+    "highlight": "default"
+  },
+  {
+    "text": "giliranmu",
+    "clean": "giliranmu",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 38495.0,
+    "endMs": 39008.3,
+    "highlight": "crimson"
+  },
+  {
+    "text": "menjaga",
+    "clean": "menjaga",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 39008.4,
+    "endMs": 39432.5,
+    "highlight": "crimson"
+  },
+  {
+    "text": "loker",
+    "clean": "loker",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 39432.5,
+    "endMs": 39834.2,
+    "highlight": "default"
+  },
+  {
+    "text": "dari",
+    "clean": "dari",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 39834.2,
+    "endMs": 40091.0,
+    "highlight": "default"
+  },
+  {
+    "text": "dalam",
+    "clean": "dalam",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 40091.0,
+    "endMs": 40336.5,
+    "highlight": "crimson"
+  },
+  {
+    "text": "sana.",
+    "clean": "sana",
+    "sceneId": "attendant_voice",
+    "speaker": "scammer",
+    "startMs": 40336.5,
+    "endMs": 40782.9,
+    "highlight": "default"
+  },
+  {
+    "text": "Begitu",
+    "clean": "begitu",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 41117.9,
+    "endMs": 41531.0,
+    "highlight": "default"
+  },
+  {
+    "text": "aku",
+    "clean": "aku",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 41541.6,
+    "endMs": 41806.4,
+    "highlight": "default"
+  },
+  {
+    "text": "menoleh",
+    "clean": "menoleh",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 41817.1,
+    "endMs": 42103.1,
+    "highlight": "default"
+  },
+  {
+    "text": "mundur,",
+    "clean": "mundur",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 42113.6,
+    "endMs": 42431.4,
+    "highlight": "default"
+  },
+  {
+    "text": "petugas",
+    "clean": "petugas",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 42442.1,
+    "endMs": 42823.4,
+    "highlight": "default"
+  },
+  {
+    "text": "terminal",
+    "clean": "terminal",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 42834.0,
+    "endMs": 43225.9,
+    "highlight": "default"
+  },
+  {
+    "text": "lenyap",
+    "clean": "lenyap",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 43236.5,
+    "endMs": 43575.5,
+    "highlight": "crimson"
+  },
+  {
+    "text": "begitu",
+    "clean": "begitu",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 43586.1,
+    "endMs": 43861.5,
+    "highlight": "default"
+  },
+  {
+    "text": "saja",
+    "clean": "saja",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 43872.1,
+    "endMs": 44348.9,
+    "highlight": "default"
+  },
+  {
+    "text": "dan",
+    "clean": "dan",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 44359.4,
+    "endMs": 44603.1,
+    "highlight": "default"
+  },
+  {
+    "text": "lampu",
+    "clean": "lampu",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 44613.6,
+    "endMs": 44910.3,
+    "highlight": "default"
+  },
+  {
+    "text": "neon",
+    "clean": "neon",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 44920.9,
+    "endMs": 45206.9,
+    "highlight": "default"
+  },
+  {
+    "text": "memerah",
+    "clean": "memerah",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 45217.5,
+    "endMs": 45577.6,
+    "highlight": "crimson"
+  },
+  {
+    "text": "dingin.",
+    "clean": "dingin",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 45588.2,
+    "endMs": 46043.7,
+    "highlight": "default"
+  },
+  {
+    "text": "Di",
+    "clean": "di",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 46350.9,
+    "endMs": 46573.4,
+    "highlight": "default"
+  },
+  {
+    "text": "gerbang",
+    "clean": "gerbang",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 46584.0,
+    "endMs": 46923.0,
+    "highlight": "default"
+  },
+  {
+    "text": "peron",
+    "clean": "peron",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 46933.6,
+    "endMs": 47272.6,
+    "highlight": "default"
+  },
+  {
+    "text": "menyala",
+    "clean": "menyala",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 47283.1,
+    "endMs": 47590.4,
+    "highlight": "default"
+  },
+  {
+    "text": "papan",
+    "clean": "papan",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 47600.9,
+    "endMs": 47939.9,
+    "highlight": "default"
+  },
+  {
+    "text": "penjaga",
+    "clean": "penjaga",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 47950.5,
+    "endMs": 48321.3,
+    "highlight": "gold"
+  },
+  {
+    "text": "loker",
+    "clean": "loker",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 48331.9,
+    "endMs": 48607.3,
+    "highlight": "gold"
+  },
+  {
+    "text": "Aldi,",
+    "clean": "aldi",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 48617.9,
+    "endMs": 49052.2,
+    "highlight": "crimson"
+  },
+  {
+    "text": "sementara",
+    "clean": "sementara",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 49062.8,
+    "endMs": 49518.3,
+    "highlight": "default"
+  },
+  {
+    "text": "pintu",
+    "clean": "pintu",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 49528.9,
+    "endMs": 49846.7,
+    "highlight": "gold"
+  },
+  {
+    "text": "besi",
+    "clean": "besi",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 49857.3,
+    "endMs": 50185.7,
+    "highlight": "default"
+  },
+  {
+    "text": "menutup",
+    "clean": "menutup",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 50196.3,
+    "endMs": 50588.2,
+    "highlight": "crimson"
+  },
+  {
+    "text": "perlahan.",
+    "clean": "perlahan",
+    "sceneId": "punchline",
+    "speaker": "aldi",
+    "startMs": 50598.8,
+    "endMs": 51192.0,
+    "highlight": "default"
+  }
+]

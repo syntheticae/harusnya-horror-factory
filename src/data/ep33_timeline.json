@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 50011.9,
+  "totalDurationSec": 50.012,
+  "totalFrames": 1500,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "raka",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 8439.4,
+      "startSec": 0.0,
+      "endSec": 8.439,
+      "startFrame": 0,
+      "endFrame": 253,
+      "durationFrames": 253
+    },
+    {
+      "id": "forest_warn",
+      "speaker": "sari",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 8439.4,
+      "endMs": 15167.3,
+      "startSec": 8.439,
+      "endSec": 15.167,
+      "startFrame": 253,
+      "endFrame": 455,
+      "durationFrames": 202
+    },
+    {
+      "id": "timber_inspect",
+      "speaker": "raka",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 15167.3,
+      "endMs": 25227.5,
+      "startSec": 15.167,
+      "endSec": 25.227,
+      "startFrame": 455,
+      "endFrame": 757,
+      "durationFrames": 302
+    },
+    {
+      "id": "permit_reveal",
+      "speaker": "raka",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 25227.5,
+      "endMs": 34069.5,
+      "startSec": 25.227,
+      "endSec": 34.069,
+      "startFrame": 757,
+      "endFrame": 1022,
+      "durationFrames": 265
+    },
+    {
+      "id": "broker_voice",
+      "speaker": "broker",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 34069.5,
+      "endMs": 40079.1,
+      "startSec": 34.069,
+      "endSec": 40.079,
+      "startFrame": 1022,
+      "endFrame": 1202,
+      "durationFrames": 180
+    },
+    {
+      "id": "punchline",
+      "speaker": "raka",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 40079.1,
+      "endMs": 50011.9,
+      "startSec": 40.079,
+      "endSec": 50.012,
+      "startFrame": 1202,
+      "endFrame": 1500,
+      "durationFrames": 298
+    }
+  ]
+}

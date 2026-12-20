@@ -1,0 +1,333 @@
+name: Render Harusnya Horror Episode (Sharded Clay-Noir 9:16)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode ID (e.g. ep50, ep49)"
+        required: true
+        type: string
+      composition_id:
+        description: "Remotion composition ID (e.g. DarkFinanceEp50)"
+        required: true
+        type: string
+      konten_number:
+        description: "Output Konten number (e.g. 50)"
+        required: true
+        type: string
+      shards:
+        description: "Number of parallel render runners"
+        required: false
+        default: "8"
+        type: choice
+        options:
+          - "6"
+          - "7"
+          - "8"
+      mode:
+        description: "full (shards + FFmpeg master + QA) or stills (6 diagnostic PNGs)"
+        required: false
+        default: "full"
+        type: choice
+        options:
+          - full
+          - stills
+      gl_mode:
+        description: "Headless WebGL backend on Ubuntu runners"
+        required: false
+        default: "swangle"
+        type: choice
+        options:
+          - swangle
+          - angle
+          - angle-egl
+      smoke_test:
+        description: "Emit SmokeTest_Ep<N>.mp4 instead of Konten-<N>.mp4"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: horror-render-farm
+  cancel-in-progress: false
+
+jobs:
+  plan-and-bundle:
+    runs-on: ubuntu-latest
+    outputs:
+      episode: ${{ steps.plan.outputs.episode }}
+      composition_id: ${{ steps.plan.outputs.composition_id }}
+      output_filename: ${{ steps.plan.outputs.output_filename }}
+      total_frames: ${{ steps.plan.outputs.total_frames }}
+      shards_json: ${{ steps.plan.outputs.shards_json }}
+      stills_json: ${{ steps.plan.outputs.stills_json }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Public Repo Zero-Leak Preflight
+        run: node scripts/preflight-public-repo.js
+      - name: Install Dependencies
+        run: |
+          npm ci
+          python3 -m pip install --quiet numpy
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2
+          sudo apt-get -qq install -y libasound2t64 || sudo apt-get -qq install -y libasound2
+      - name: Cache Remotion Headless Chromium
+        uses: actions/cache@v4
+        with:
+          path: |
+            node_modules/.remotion
+            ~/.cache/remotion
+          key: remotion-chromium-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          restore-keys: |
+            remotion-chromium-${{ runner.os }}-
+      - name: Restore Active Narration FLAC & Rebuild Deterministic BGM/SFX
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: python3 scripts/prepare_episode_audio.py --episode "$EPISODE"
+      - name: Typecheck
+        run: npx tsc --noEmit
+      - name: Single Remotion Bundle
+        run: npx remotion bundle src/index.ts --out-dir out/shared_bundle
+      - name: Render Full Mixed Audio Track Once (Zero Seam Clicks)
+        if: inputs.mode == 'full'
+        env:
+          COMP_ID: ${{ inputs.composition_id }}
+        run: |
+          mkdir -p out/audio
+          npx remotion render out/shared_bundle "$COMP_ID" out/audio/full_audio.wav --codec=wav --overwrite
+      - id: plan
+        name: Compute Render Shards & Still Frames
+        env:
+          EPISODE: ${{ inputs.episode }}
+          COMP_ID: ${{ inputs.composition_id }}
+          KONTEN_NUM: ${{ inputs.konten_number }}
+          SHARDS: ${{ inputs.shards }}
+          MODE: ${{ inputs.mode }}
+          SMOKE: ${{ inputs.smoke_test }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, sys
+          cmd = [
+              sys.executable, "scripts/plan_render_shards.py",
+              "--episode", os.environ["EPISODE"],
+              "--composition", os.environ["COMP_ID"],
+              "--konten", os.environ["KONTEN_NUM"],
+              "--shards", os.environ["SHARDS"],
+              "--mode", os.environ["MODE"],
+          ]
+          if os.environ.get("SMOKE", "false").lower() == "true":
+              cmd.append("--smoke-test")
+          plan = json.loads(subprocess.check_output(cmd, text=True))
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"episode={plan['episode']}\n")
+              fh.write(f"composition_id={plan['compositionId']}\n")
+              fh.write(f"output_filename={plan['outputFilename']}\n")
+              fh.write(f"total_frames={plan['totalFrames']}\n")
+              fh.write(f"shards_json={json.dumps(plan['shards'])}\n")
+              fh.write(f"stills_json={json.dumps(plan['stills'])}\n")
+          print(f"Planned {plan['episode']} -> {plan['outputFilename']} ({plan['totalFrames']}f, mode={os.environ['MODE']}, shards={len(plan['shards'])})")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shared-bundle-${{ github.run_id }}
+          path: out/shared_bundle
+          retention-days: 1
+      - uses: actions/upload-artifact@v4
+        if: inputs.mode == 'full'
+        with:
+          name: full-audio-${{ github.run_id }}
+          path: out/audio/full_audio.wav
+          retention-days: 1
+
+  render-stills:
+    needs: [plan-and-bundle]
+    if: inputs.mode == 'stills'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        still: ${{ fromJson(needs.plan-and-bundle.outputs.stills_json) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - name: Cache Remotion Headless Chromium & Shared Libs
+        uses: actions/cache@v4
+        with:
+          path: |
+            node_modules/.remotion
+            ~/.cache/remotion
+          key: remotion-chromium-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          restore-keys: |
+            remotion-chromium-${{ runner.os }}-
+      - run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2
+          sudo apt-get -qq install -y libasound2t64 || sudo apt-get -qq install -y libasound2
+      - uses: actions/download-artifact@v4
+        with:
+          name: shared-bundle-${{ github.run_id }}
+          path: out/shared_bundle
+      - name: Render & Encrypt Still ${{ matrix.still.id }} (frame ${{ matrix.still.frame }})
+        env:
+          EPISODE: ${{ needs.plan-and-bundle.outputs.episode }}
+          COMP_ID: ${{ needs.plan-and-bundle.outputs.composition_id }}
+          STILL_ID: ${{ matrix.still.id }}
+          STILL_FRAME: ${{ matrix.still.frame }}
+          GL_MODE: ${{ inputs.gl_mode }}
+          ARTIFACT_PASSPHRASE: ${{ secrets.ARTIFACT_PASSPHRASE }}
+        run: |
+          mkdir -p out/stills enc_stills
+          npx remotion still out/shared_bundle "$COMP_ID" "out/stills/${STILL_ID}.png" \
+            --frame="$STILL_FRAME" --gl="$GL_MODE" --timeout=120000
+          node scripts/artifact-crypto.js --encrypt --dir --in out/stills --out "enc_stills/episode-${EPISODE}-stills-${STILL_ID}.tar.enc"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode-${{ needs.plan-and-bundle.outputs.episode }}-stills-${{ matrix.still.id }}
+          path: enc_stills/
+          retention-days: 1
+
+  render-shards:
+    needs: [plan-and-bundle]
+    if: inputs.mode == 'full'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJson(needs.plan-and-bundle.outputs.shards_json) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - name: Cache Remotion Headless Chromium
+        uses: actions/cache@v4
+        with:
+          path: |
+            node_modules/.remotion
+            ~/.cache/remotion
+          key: remotion-chromium-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          restore-keys: |
+            remotion-chromium-${{ runner.os }}-
+      - name: Install Headless Chromium Shared Libs
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2
+          sudo apt-get -qq install -y libasound2t64 || sudo apt-get -qq install -y libasound2
+      - uses: actions/download-artifact@v4
+        with:
+          name: shared-bundle-${{ github.run_id }}
+          path: out/shared_bundle
+      - name: Render & Encrypt Shard #${{ matrix.shard.index }} (${{ matrix.shard.startFrame }}-${{ matrix.shard.endFrame }})
+        env:
+          EPISODE: ${{ needs.plan-and-bundle.outputs.episode }}
+          COMP_ID: ${{ needs.plan-and-bundle.outputs.composition_id }}
+          SHARD_IDX: ${{ matrix.shard.index }}
+          START_FRAME: ${{ matrix.shard.startFrame }}
+          END_FRAME: ${{ matrix.shard.endFrame }}
+          GL_MODE: ${{ inputs.gl_mode }}
+          ARTIFACT_PASSPHRASE: ${{ secrets.ARTIFACT_PASSPHRASE }}
+        run: |
+          PAD=$(printf "%02d" "$SHARD_IDX")
+          mkdir -p out/shard_out enc_shard
+          npx remotion render out/shared_bundle "$COMP_ID" "out/shard_out/shard_${PAD}.mp4" \
+            --frames="${START_FRAME}-${END_FRAME}" --muted \
+            --codec=h264 --crf=14 --color-space=bt709 --pixel-format=yuv420p \
+            --gl="$GL_MODE" --concurrency=2 --timeout=120000 --overwrite
+          node scripts/artifact-crypto.js --encrypt --dir --in out/shard_out --out "enc_shard/raw-shard-${EPISODE}-${SHARD_IDX}.tar.enc"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: raw-shard-${{ needs.plan-and-bundle.outputs.episode }}-${{ matrix.shard.index }}
+          path: enc_shard/
+          retention-days: 1
+
+  master-and-qa:
+    needs: [plan-and-bundle, render-shards]
+    if: always() && inputs.mode == 'full' && needs.render-shards.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg, DejaVu Fonts & ffmpeg-skill (MIT)
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y ffmpeg fonts-dejavu-core
+          if git ls-remote --tags https://github.com/kajisho5/ffmpeg-skill.git v4.37.2 | grep -q "v4.37.2"; then
+            git clone --depth 1 --branch v4.37.2 https://github.com/kajisho5/ffmpeg-skill.git /tmp/ffmpeg-skill
+          else
+            git clone --depth 1 https://github.com/kajisho5/ffmpeg-skill.git /tmp/ffmpeg-skill
+          fi
+          ffmpeg -version | head -n 1
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: raw-shard-${{ needs.plan-and-bundle.outputs.episode }}-*
+          path: downloaded_shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-audio-${{ github.run_id }}
+          path: downloaded_audio
+      - name: Decrypt Shards, Master (-14 LUFS BT.709), Dual QA & Encrypt Final/Proof
+        env:
+          EPISODE: ${{ needs.plan-and-bundle.outputs.episode }}
+          OUTPUT_FILENAME: ${{ needs.plan-and-bundle.outputs.output_filename }}
+          ARTIFACT_PASSPHRASE: ${{ secrets.ARTIFACT_PASSPHRASE }}
+        run: |
+          mkdir -p dec_shards out/final out/proof enc_mp4 enc_proof
+          for enc_file in downloaded_shards/raw-shard-${EPISODE}-*/*.tar.enc; do
+            node scripts/artifact-crypto.js --decrypt --dir --in "$enc_file" --out dec_shards
+          done
+          python3 scripts/cloud_master_and_qa.py \
+            --shards-dir dec_shards \
+            --audio downloaded_audio/full_audio.wav \
+            --timeline "src/data/${EPISODE}_timeline.json" \
+            --out-mp4 "out/final/${OUTPUT_FILENAME}" \
+            --proof-dir out/proof \
+            --ffmpeg-skill-dir /tmp/ffmpeg-skill
+          node scripts/artifact-crypto.js --encrypt --dir --in out/final --out "enc_mp4/episode-${EPISODE}-mp4.tar.enc"
+          node scripts/artifact-crypto.js --encrypt --dir --in out/proof --out "enc_proof/episode-${EPISODE}-proof.tar.enc"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode-${{ needs.plan-and-bundle.outputs.episode }}-mp4
+          path: enc_mp4/
+          retention-days: 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode-${{ needs.plan-and-bundle.outputs.episode }}-proof
+          path: enc_proof/
+          retention-days: 1
+
+  cleanup-intermediates:
+    needs: [plan-and-bundle, render-stills, render-shards, master-and-qa]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete Intermediate Bundle, Audio & Raw Shards (Even on Failure)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?per_page=100" \
+            --jq '.artifacts[] | select((.name | startswith("shared-bundle-")) or (.name | startswith("full-audio-")) or (.name | startswith("raw-shard-"))) | .id' | while read -r aid; do
+              [ -n "$aid" ] && gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$aid" || true
+          done

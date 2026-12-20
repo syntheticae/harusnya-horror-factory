@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 47559.5,
+  "totalDurationSec": 47.56,
+  "totalFrames": 1427,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "narrator",
+      "voice": "id-ID-ArdiNeural",
+      "startMs": 0.0,
+      "endMs": 7228.2,
+      "startSec": 0.0,
+      "endSec": 7.228,
+      "startFrame": 0,
+      "endFrame": 217,
+      "durationFrames": 217
+    },
+    {
+      "id": "warning_rt",
+      "speaker": "pak_rt",
+      "voice": "id-ID-ArdiNeural",
+      "startMs": 7228.2,
+      "endMs": 15220.7,
+      "startSec": 7.228,
+      "endSec": 15.221,
+      "startFrame": 217,
+      "endFrame": 457,
+      "durationFrames": 240
+    },
+    {
+      "id": "forest_search",
+      "speaker": "narrator",
+      "voice": "id-ID-ArdiNeural",
+      "startMs": 15220.7,
+      "endMs": 24657.6,
+      "startSec": 15.221,
+      "endSec": 24.658,
+      "startFrame": 457,
+      "endFrame": 740,
+      "durationFrames": 283
+    },
+    {
+      "id": "vault_reveal",
+      "speaker": "narrator",
+      "voice": "id-ID-ArdiNeural",
+      "startMs": 24657.6,
+      "endMs": 33348.9,
+      "startSec": 24.658,
+      "endSec": 33.349,
+      "startFrame": 740,
+      "endFrame": 1000,
+      "durationFrames": 260
+    },
+    {
+      "id": "whisper_twist",
+      "speaker": "whisper",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 33348.9,
+      "endMs": 38862.7,
+      "startSec": 33.349,
+      "endSec": 38.863,
+      "startFrame": 1000,
+      "endFrame": 1166,
+      "durationFrames": 166
+    },
+    {
+      "id": "punchline",
+      "speaker": "narrator",
+      "voice": "id-ID-ArdiNeural",
+      "startMs": 38862.7,
+      "endMs": 47559.5,
+      "startSec": 38.863,
+      "endSec": 47.56,
+      "startFrame": 1166,
+      "endFrame": 1427,
+      "durationFrames": 261
+    }
+  ]
+}

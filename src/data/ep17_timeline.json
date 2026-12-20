@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 51315.6,
+  "totalDurationSec": 51.316,
+  "totalFrames": 1539,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "raka",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 9940.9,
+      "startSec": 0.0,
+      "endSec": 9.941,
+      "startFrame": 0,
+      "endFrame": 298,
+      "durationFrames": 298
+    },
+    {
+      "id": "passerby_warn",
+      "speaker": "tara",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 9940.9,
+      "endMs": 16173.8,
+      "startSec": 9.941,
+      "endSec": 16.174,
+      "startFrame": 298,
+      "endFrame": 485,
+      "durationFrames": 187
+    },
+    {
+      "id": "watch_pawn",
+      "speaker": "raka",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 16173.8,
+      "endMs": 25654.8,
+      "startSec": 16.174,
+      "endSec": 25.655,
+      "startFrame": 485,
+      "endFrame": 770,
+      "durationFrames": 285
+    },
+    {
+      "id": "deed_reveal",
+      "speaker": "raka",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 25654.8,
+      "endMs": 35476.8,
+      "startSec": 25.655,
+      "endSec": 35.477,
+      "startFrame": 770,
+      "endFrame": 1064,
+      "durationFrames": 294
+    },
+    {
+      "id": "keeper_voice",
+      "speaker": "scammer",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 35476.8,
+      "endMs": 40789.7,
+      "startSec": 35.477,
+      "endSec": 40.79,
+      "startFrame": 1064,
+      "endFrame": 1224,
+      "durationFrames": 160
+    },
+    {
+      "id": "punchline",
+      "speaker": "raka",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 40789.7,
+      "endMs": 51315.6,
+      "startSec": 40.79,
+      "endSec": 51.316,
+      "startFrame": 1224,
+      "endFrame": 1539,
+      "durationFrames": 315
+    }
+  ]
+}

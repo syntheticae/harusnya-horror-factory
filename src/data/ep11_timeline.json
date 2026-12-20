@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 49313.9,
+  "totalDurationSec": 49.314,
+  "totalFrames": 1479,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "narrator",
+      "voice": "id-ID-ArdiNeural",
+      "startMs": 0.0,
+      "endMs": 7875.9,
+      "startSec": 0.0,
+      "endSec": 7.876,
+      "startFrame": 0,
+      "endFrame": 236,
+      "durationFrames": 236
+    },
+    {
+      "id": "dialogue_meet",
+      "speaker": "woman",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 7875.9,
+      "endMs": 15263.5,
+      "startSec": 7.876,
+      "endSec": 15.264,
+      "startFrame": 236,
+      "endFrame": 458,
+      "durationFrames": 222
+    },
+    {
+      "id": "walk_clue",
+      "speaker": "narrator",
+      "voice": "id-ID-ArdiNeural",
+      "startMs": 15263.5,
+      "endMs": 24914.0,
+      "startSec": 15.264,
+      "endSec": 24.914,
+      "startFrame": 458,
+      "endFrame": 747,
+      "durationFrames": 289
+    },
+    {
+      "id": "dialogue_leave",
+      "speaker": "woman",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 24914.0,
+      "endMs": 30254.7,
+      "startSec": 24.914,
+      "endSec": 30.255,
+      "startFrame": 747,
+      "endFrame": 908,
+      "durationFrames": 161
+    },
+    {
+      "id": "evidence_reveal",
+      "speaker": "narrator",
+      "voice": "id-ID-ArdiNeural",
+      "startMs": 30254.7,
+      "endMs": 40457.7,
+      "startSec": 30.255,
+      "endSec": 40.458,
+      "startFrame": 908,
+      "endFrame": 1214,
+      "durationFrames": 306
+    },
+    {
+      "id": "punchline",
+      "speaker": "narrator",
+      "voice": "id-ID-ArdiNeural",
+      "startMs": 40457.7,
+      "endMs": 49313.9,
+      "startSec": 40.458,
+      "endSec": 49.314,
+      "startFrame": 1214,
+      "endFrame": 1479,
+      "durationFrames": 265
+    }
+  ]
+}
