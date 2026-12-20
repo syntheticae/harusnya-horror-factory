@@ -306,7 +306,11 @@ async function pullEpisode(opts) {
     throw new Error("pullEpisode requires --episode <epN> and --run-id <runId>");
   }
 
-  const passphrase = readPassphraseFromEnvOrDotEnv();
+  let cachedPassphrase = null;
+  const getPassphrase = () => {
+    if (cachedPassphrase === null) cachedPassphrase = readPassphraseFromEnvOrDotEnv();
+    return cachedPassphrase;
+  };
   const outDir = opts.outDir ? path.resolve(opts.outDir) : path.join(REPO_ROOT, "out", `${episode}_mp4`);
   const proofDir = opts.proofDir ? path.resolve(opts.proofDir) : path.join(REPO_ROOT, "out", `${episode}_proof`);
   const targetPrefix = `episode-${episode}-`;
@@ -337,16 +341,28 @@ async function pullEpisode(opts) {
       extractZipFile(zipPath, dlDir);
       fs.rmSync(zipPath, { force: true });
 
-      const encFiles = fs.readdirSync(dlDir).filter((f) => f.endsWith(".enc"));
-      if (encFiles.length === 0) {
-        throw new Error(`Artifact "${art.name}" has 0 encrypted .enc files — refusing to delete cloud artifact`);
-      }
+      const entries = fs.readdirSync(dlDir);
+      const encFiles = entries.filter((f) => f.endsWith(".enc"));
       const isMp4Bundle = dest === outDir;
       fs.mkdirSync(dest, { recursive: true });
-      for (const ef of encFiles) {
-        const unpacked = await decryptAndUnpackDir(path.join(dlDir, ef), dest, passphrase);
-        if (isMp4Bundle) pulledMp4s.push(...unpacked.map((f) => path.join(dest, f)));
-        else pulledProofs.push(...unpacked.map((f) => path.join(dest, f)));
+      if (encFiles.length > 0) {
+        const passphrase = getPassphrase();
+        for (const ef of encFiles) {
+          const unpacked = await decryptAndUnpackDir(path.join(dlDir, ef), dest, passphrase);
+          if (isMp4Bundle) pulledMp4s.push(...unpacked.map((f) => path.join(dest, f)));
+          else pulledProofs.push(...unpacked.map((f) => path.join(dest, f)));
+        }
+      } else if (!isMp4Bundle) {
+        // Proof/stills artifacts are intentionally unencrypted so Remote Agent can audit without secrets.
+        for (const fn of entries) {
+          const srcFile = path.join(dlDir, fn);
+          if (!fs.statSync(srcFile).isFile()) continue;
+          const dstFile = path.join(dest, fn);
+          fs.copyFileSync(srcFile, dstFile);
+          pulledProofs.push(dstFile);
+        }
+      } else {
+        throw new Error(`Artifact "${art.name}" has 0 encrypted .enc files — refusing to delete cloud artifact`);
       }
       processedIds.add(art.id);
 

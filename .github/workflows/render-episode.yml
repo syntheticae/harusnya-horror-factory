@@ -183,23 +183,21 @@ jobs:
         with:
           name: shared-bundle-${{ github.run_id }}
           path: out/shared_bundle
-      - name: Render & Encrypt Still ${{ matrix.still.id }} (frame ${{ matrix.still.frame }})
+      - name: Render Still ${{ matrix.still.id }} (frame ${{ matrix.still.frame }})
         env:
           EPISODE: ${{ needs.plan-and-bundle.outputs.episode }}
           COMP_ID: ${{ needs.plan-and-bundle.outputs.composition_id }}
           STILL_ID: ${{ matrix.still.id }}
           STILL_FRAME: ${{ matrix.still.frame }}
           GL_MODE: ${{ inputs.gl_mode }}
-          ARTIFACT_PASSPHRASE: ${{ secrets.ARTIFACT_PASSPHRASE }}
         run: |
-          mkdir -p out/stills enc_stills
+          mkdir -p out/stills
           npx remotion still out/shared_bundle "$COMP_ID" "out/stills/${STILL_ID}.png" \
             --frame="$STILL_FRAME" --gl="$GL_MODE" --timeout=120000
-          node scripts/artifact-crypto.js --encrypt --dir --in out/stills --out "enc_stills/episode-${EPISODE}-stills-${STILL_ID}.tar.enc"
       - uses: actions/upload-artifact@v4
         with:
           name: episode-${{ needs.plan-and-bundle.outputs.episode }}-stills-${{ matrix.still.id }}
-          path: enc_stills/
+          path: out/stills/
           retention-days: 1
 
   render-shards:
@@ -288,13 +286,13 @@ jobs:
         with:
           name: full-audio-${{ github.run_id }}
           path: downloaded_audio
-      - name: Decrypt Shards, Master (-14 LUFS BT.709), Dual QA & Encrypt Final/Proof
+      - name: Decrypt Shards, Master (-14 LUFS BT.709), Dual QA & Encrypt Final MP4
         env:
           EPISODE: ${{ needs.plan-and-bundle.outputs.episode }}
           OUTPUT_FILENAME: ${{ needs.plan-and-bundle.outputs.output_filename }}
           ARTIFACT_PASSPHRASE: ${{ secrets.ARTIFACT_PASSPHRASE }}
         run: |
-          mkdir -p dec_shards out/final out/proof enc_mp4 enc_proof
+          mkdir -p dec_shards out/final out/proof enc_mp4
           for enc_file in downloaded_shards/raw-shard-${EPISODE}-*/*.tar.enc; do
             node scripts/artifact-crypto.js --decrypt --dir --in "$enc_file" --out dec_shards
           done
@@ -306,7 +304,6 @@ jobs:
             --proof-dir out/proof \
             --ffmpeg-skill-dir /tmp/ffmpeg-skill
           node scripts/artifact-crypto.js --encrypt --dir --in out/final --out "enc_mp4/episode-${EPISODE}-mp4.tar.enc"
-          node scripts/artifact-crypto.js --encrypt --dir --in out/proof --out "enc_proof/episode-${EPISODE}-proof.tar.enc"
       - uses: actions/upload-artifact@v4
         with:
           name: episode-${{ needs.plan-and-bundle.outputs.episode }}-mp4
@@ -315,7 +312,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: episode-${{ needs.plan-and-bundle.outputs.episode }}-proof
-          path: enc_proof/
+          path: out/proof/
           retention-days: 1
 
   cleanup-intermediates:
