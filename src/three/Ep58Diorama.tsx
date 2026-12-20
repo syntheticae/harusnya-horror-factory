@@ -56,7 +56,6 @@ const HeroVintageRadio58Prop: React.FC<{
   }, []);
 
   const clampedFlap = Math.max(0, Math.min(1, flapOpenProgress));
-  const flapRotX = -clampedFlap * 1.45;
   const isRed = isTwistRadio || isTwistSign;
   const accentColor = isRed ? "#dc2626" : "#d97706";
   const dialTex = isTwistSign ? punchDialTex : isTwistRadio ? twistDialTex : baseDialTex;
@@ -145,9 +144,9 @@ const HeroVintageRadio58Prop: React.FC<{
             roughness={0.78}
           />
         </mesh>
-        {/* Moving Tuning Needle */}
-        <mesh position={[needleX, 0.19, 0.163]}>
-          <boxGeometry args={[0.010, 0.16, 0.006]} />
+        {/* Moving Tuning Needle (kept strictly in top tick band so dial text stays 100% clear) */}
+        <mesh position={[needleX, 0.258, 0.163]}>
+          <boxGeometry args={[0.010, 0.044, 0.006]} />
           <meshStandardMaterial color="#ef4444" emissive="#dc2626" emissiveIntensity={0.85} roughness={0.4} />
         </mesh>
 
@@ -181,36 +180,43 @@ const HeroVintageRadio58Prop: React.FC<{
         <group position={[0, -0.24, 0.146]}>
           <mesh position={[0, 0, -0.012]}>
             <boxGeometry args={[0.32, 0.16, 0.05]} />
-            <meshStandardMaterial color="#0c0806" roughness={0.9} />
+            <meshStandardMaterial color="#120c08" roughness={0.9} />
           </mesh>
           {/* Brass frame border around empty bay */}
           <mesh position={[0, 0.082, 0.008]}>
             <boxGeometry args={[0.34, 0.016, 0.022]} />
-            <meshStandardMaterial color="#78350f" roughness={0.48} metalness={0.72} />
+            <meshStandardMaterial color="#92400e" roughness={0.46} metalness={0.72} />
           </mesh>
           <mesh position={[0, -0.082, 0.008]}>
             <boxGeometry args={[0.34, 0.016, 0.022]} />
-            <meshStandardMaterial color="#78350f" roughness={0.48} metalness={0.72} />
+            <meshStandardMaterial color="#92400e" roughness={0.46} metalness={0.72} />
           </mesh>
-          {/* 4 Empty Rusted Battery Contact Springs */}
+          {/* 4 Empty Rusted Battery Contact Springs (proud and warmly lit when flap opens) */}
           {[-0.105, -0.035, 0.035, 0.105].map((bx, bi) => (
-            <group key={bi} position={[bx, -0.01, 0.005]}>
-              <mesh rotation={[0, 0, 0]}>
-                <torusGeometry args={[0.018, 0.0045, 6, 12]} />
-                <meshStandardMaterial color="#9a3412" roughness={0.58} metalness={0.65} />
+            <group key={bi} position={[bx, -0.005, 0.018]}>
+              <mesh>
+                <torusGeometry args={[0.020, 0.0055, 8, 14]} />
+                <meshStandardMaterial color="#c2410c" emissive="#9a3412" emissiveIntensity={0.22 * clampedFlap} roughness={0.45} metalness={0.78} />
               </mesh>
-              <mesh position={[0, 0.028, -0.006]}>
-                <boxGeometry args={[0.026, 0.010, 0.010]} />
-                <meshStandardMaterial color="#b45309" roughness={0.46} metalness={0.74} />
+              <mesh position={[0, 0.036, -0.006]}>
+                <boxGeometry args={[0.030, 0.014, 0.012]} />
+                <meshStandardMaterial color="#d97706" emissive="#b45309" emissiveIntensity={0.18 * clampedFlap} roughness={0.38} metalness={0.82} />
+              </mesh>
+              <mesh position={[0, -0.038, -0.006]}>
+                <boxGeometry args={[0.028, 0.010, 0.010]} />
+                <meshStandardMaterial color="#a16207" roughness={0.42} metalness={0.78} />
               </mesh>
             </group>
           ))}
-          {/* Top-Hinged Battery Cover Door swinging UP to reveal empty bay */}
-          <group position={[0, 0.075, 0.022]} rotation={[flapRotX, 0, 0]}>
-            <mesh geometry={geos.flap} position={[0, -0.075, 0]} castShadow>
+          {clampedFlap > 0.25 && (
+            <pointLight position={[0, 0.02, 0.12]} color={isRed ? "#f87171" : "#fbbf24"} intensity={0.62 * clampedFlap} distance={0.9} decay={1.2} />
+          )}
+          {/* Bottom-Hinged Battery Cover Door swinging DOWN to expose empty bay cleanly to camera */}
+          <group position={[0, -0.075, 0.026]} rotation={[clampedFlap * 1.72, 0, 0]}>
+            <mesh geometry={geos.flap} position={[0, 0.075, 0]} castShadow>
               <meshStandardMaterial color="#4c2c1b" roughness={0.66} metalness={0.28} />
             </mesh>
-            <mesh position={[0, -0.115, 0.014]}>
+            <mesh position={[0, 0.035, 0.014]}>
               <boxGeometry args={[0.09, 0.016, 0.012]} />
               <meshStandardMaterial color="#d97706" roughness={0.35} metalness={0.82} />
             </mesh>
