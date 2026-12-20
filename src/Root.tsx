@@ -55,6 +55,7 @@ import { DarkFinanceEp52 } from "./DarkFinanceEp52";
 import { DarkFinanceEp53 } from "./DarkFinanceEp53";
 import { DarkFinanceEp54 } from "./DarkFinanceEp54";
 import { DarkFinanceEp55 } from "./DarkFinanceEp55";
+import { DarkFinanceEp56 } from "./DarkFinanceEp56";
 import ep03Timeline from "./data/ep03_timeline.json";
 import ep04Timeline from "./data/ep04_timeline.json";
 import ep05Timeline from "./data/ep05_timeline.json";
@@ -108,6 +109,7 @@ import ep52Timeline from "./data/ep52_timeline.json";
 import ep53Timeline from "./data/ep53_timeline.json";
 import ep54Timeline from "./data/ep54_timeline.json";
 import ep55Timeline from "./data/ep55_timeline.json";
+import ep56Timeline from "./data/ep56_timeline.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -770,6 +772,18 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           episodeCode: "EP55",
           title: "Tiang Toa Desa Mengumumkan Berita Duka Jam 01:45 — Padahal Kabelnya Sudah Putus Berkarat",
+        }}
+      />
+      <Composition
+        id="DarkFinanceEp56"
+        component={DarkFinanceEp56}
+        durationInFrames={ep56Timeline.totalFrames}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          episodeCode: "EP56",
+          title: "Shift Malam Jalur Pesan Mobil Hujan Deras Jam 02:40 — Bel Interkom Berbunyi Tanpa Mobil",
         }}
       />
     </Folder>
