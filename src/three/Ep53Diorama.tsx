@@ -131,18 +131,50 @@ const HeroVintageFridge53Prop: React.FC<{
         <boxGeometry args={[0.50, 0.018, 0.30]} />
         <meshStandardMaterial color="#cbd5e1" roughness={0.40} metalness={0.72} />
       </mesh>
-      {/* Icy frost crystal lumps clinging inside cavity */}
-      {[-0.14, 0.02, 0.16].map((fx, fi) => (
-        <mesh key={fi} position={[fx, 1.25 + (fi % 2) * 0.05, -0.06]}>
-          <sphereGeometry args={[0.045, 10, 8]} />
-          <meshStandardMaterial
-            color={isRed ? "#fca5a5" : "#e0f2fe"}
-            emissive={isRed ? "#dc2626" : "#93c5fd"}
-            emissiveIntensity={isRed ? 0.45 : 0.18}
-            roughness={0.62}
-          />
-        </mesh>
-      ))}
+      {/* Hanging jagged freezer ceiling icicles (flush from roof y=1.53 downward) */}
+      {[-0.20, -0.11, -0.02, 0.08, 0.17].map((ix, ii) => {
+        const len = 0.10 + (ii % 3) * 0.05;
+        return (
+          <mesh key={`ic_${ii}`} position={[ix, 1.53 - len / 2, -0.05 + (ii % 2) * 0.04]} rotation={[Math.PI, 0, 0]}>
+            <coneGeometry args={[0.022 + (ii % 2) * 0.008, len, 6]} />
+            <meshStandardMaterial
+              color={isRed ? "#fecaca" : "#e0f2fe"}
+              emissive={isRed ? "#dc2626" : "#93c5fd"}
+              emissiveIntensity={isRed ? 0.42 : 0.16}
+              roughness={0.38}
+            />
+          </mesh>
+        );
+      })}
+      {/* Frosted ice crust blocks seated directly on shelf (top of shelf y = 1.219) */}
+      <mesh position={[-0.12, 1.254, -0.06]}>
+        <boxGeometry args={[0.16, 0.07, 0.14]} />
+        <meshStandardMaterial
+          color={isRed ? "#fca5a5" : "#e0f2fe"}
+          emissive={isRed ? "#dc2626" : "#93c5fd"}
+          emissiveIntensity={isRed ? 0.35 : 0.12}
+          roughness={0.55}
+        />
+      </mesh>
+      <mesh position={[0.11, 1.244, -0.09]} rotation={[0, 0.18, 0]}>
+        <boxGeometry args={[0.14, 0.05, 0.12]} />
+        <meshStandardMaterial
+          color={isRed ? "#f87171" : "#cbd5e1"}
+          emissive={isRed ? "#dc2626" : "#64748b"}
+          emissiveIntensity={isRed ? 0.32 : 0.10}
+          roughness={0.62}
+        />
+      </mesh>
+      {/* Back-wall frost buildup band */}
+      <mesh position={[0, 1.33, -0.172]}>
+        <boxGeometry args={[0.46, 0.14, 0.016]} />
+        <meshStandardMaterial
+          color={isRed ? "#991b1b" : "#94a3b8"}
+          emissive={isRed ? "#dc2626" : "#64748b"}
+          emissiveIntensity={isRed ? 0.28 : 0.08}
+          roughness={0.78}
+        />
+      </mesh>
       <pointLight
         position={[0, 1.38, 0.06]}
         color={isRed ? "#ef4444" : "#fef3c7"}

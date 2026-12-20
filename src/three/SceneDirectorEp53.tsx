@@ -73,9 +73,9 @@ function computeEp53Camera(frame: number): CameraTarget {
   if (frame < sRev.startFrame) {
     const p = clampInterp(frame, [inspectMid, sRev.startFrame], [0, 1]);
     return {
-      pos: [-0.22 + swayX * 0.3, 1.42 + swayY * 0.3, interpolate(p, [0, 1], [0.58, 0.34])],
-      look: [-0.46, 1.42, -1.10],
-      fov: 55,
+      pos: [-0.30 + swayX * 0.3, 1.38 + swayY * 0.3, interpolate(p, [0, 1], [0.46, 0.24])],
+      look: [-0.46, 1.40, -1.10],
+      fov: 54,
     };
   }
   if (frame < revMid) {
