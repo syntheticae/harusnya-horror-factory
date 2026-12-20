@@ -107,8 +107,8 @@ function computeEp55Camera(frame: number): CameraTarget {
   const blackoutStart = timeline.totalFrames - 28;
   const p = clampInterp(frame, [sPunch.startFrame, blackoutStart], [0, 1]);
   return {
-    pos: [interpolate(p, [0, 1], [0.16, 0.0]) + swayX * 0.3, interpolate(p, [0, 1], [1.48, 1.54]) + swayY * 0.3, interpolate(p, [0, 1], [2.12, 1.62])],
-    look: [-0.08, interpolate(p, [0, 1], [1.38, 1.64]), -1.58],
+    pos: [interpolate(p, [0, 1], [0.16, 0.02]) + swayX * 0.3, interpolate(p, [0, 1], [1.50, 1.56]) + swayY * 0.3, interpolate(p, [0, 1], [2.26, 1.76])],
+    look: [-0.04, interpolate(p, [0, 1], [1.46, 1.72]), -1.58],
     fov: 55,
   };
 }

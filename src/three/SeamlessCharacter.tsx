@@ -1598,10 +1598,12 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
             ))}
           {isBoss || isBroker || isDealer || isAldi || isHarun || isDarmo || isBayu || isSurya || isKarto || isManto ? (
             <>
-              {/* Slicked back front wave + soft silver temple sweeps */}
-              <mesh position={[0.03, 0.215, 0.175]} rotation={[-0.25, 0.10, Math.PI / 2 - 0.12]} material={materials.hair} castShadow>
-                <capsuleGeometry args={[0.068, 0.30, 8, 14]} />
-              </mesh>
+              {/* Slicked back front wave (omitted under Manto peci) + soft silver temple sweeps */}
+              {!isManto && (
+                <mesh position={[0.03, 0.215, 0.175]} rotation={[-0.25, 0.10, Math.PI / 2 - 0.12]} material={materials.hair} castShadow>
+                  <capsuleGeometry args={[0.068, 0.30, 8, 14]} />
+                </mesh>
+              )}
               {(isBoss || isHarun || isDarmo || isBayu || isSurya || isKarto || isManto) && ([-1, 1] as const).map((side) => (
                 <mesh key={side} position={[side * 0.272, 0.095, 0.055]} rotation={[0.25, 0, 0]}>
                   <capsuleGeometry args={[0.022, 0.06, 6, 10]} />
@@ -1751,13 +1753,13 @@ export const SeamlessCharacter: React.FC<SeamlessCharacterProps> = ({
 
           {/* Manto Dark Velvet Peci Cap (village announcer silhouette) */}
           {isManto && (
-            <group position={[0, 0.275, -0.025]} rotation={[-0.08, 0, 0]}>
+            <group position={[0, 0.258, -0.015]} rotation={[-0.08, 0, 0]}>
               <mesh castShadow receiveShadow>
-                <cylinderGeometry args={[0.258, 0.278, 0.145, 22]} />
+                <cylinderGeometry args={[0.268, 0.292, 0.165, 22]} />
                 <meshStandardMaterial color="#0b0c0f" roughness={0.92} metalness={0.04} />
               </mesh>
-              <mesh position={[0, -0.068, 0]}>
-                <cylinderGeometry args={[0.281, 0.281, 0.016, 22]} />
+              <mesh position={[0, -0.076, 0]}>
+                <cylinderGeometry args={[0.295, 0.295, 0.018, 22]} />
                 <meshStandardMaterial color="#1f2937" roughness={0.62} metalness={0.28} />
               </mesh>
             </group>

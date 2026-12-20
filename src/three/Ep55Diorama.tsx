@@ -74,22 +74,22 @@ const HeroSpeakerTower55Prop: React.FC<{
         <meshStandardMaterial color="#1e293b" roughness={0.55} metalness={0.68} />
       </mesh>
 
-      {/* Main Galvanized Pole */}
-      <mesh position={[0, 1.38, -0.06]} castShadow receiveShadow>
-        <cylinderGeometry args={[0.048, 0.062, 2.26, 12]} />
+      {/* Main Galvanized Pole placed cleanly BEHIND the hollow amp cabinet backplate */}
+      <mesh position={[0, 1.18, -0.23]} castShadow receiveShadow>
+        <cylinderGeometry args={[0.046, 0.058, 1.88, 12]} />
         <meshStandardMaterial color="#475569" roughness={0.52} metalness={0.72} />
       </mesh>
 
-      {/* Top Crossbar + Dual Flared Megaphone Toa Horns */}
-      <mesh position={[0, 2.08, -0.02]} castShadow>
-        <boxGeometry args={[0.78, 0.055, 0.065]} />
+      {/* Top Crossbar + Dual Flared Megaphone Toa Horns (clear below overhead sign) */}
+      <mesh position={[0, 1.94, -0.18]} castShadow>
+        <boxGeometry args={[0.76, 0.055, 0.065]} />
         <meshStandardMaterial color="#334155" roughness={0.5} metalness={0.74} />
       </mesh>
       {([-1, 1] as const).map((side) => (
         <group
           key={`horn_${side}`}
-          position={[side * 0.28, 2.12, 0.04]}
-          rotation={[0.16, side * 0.26, 0]}
+          position={[side * 0.27, 1.98, -0.10]}
+          rotation={[0.16, side * 0.24, 0]}
         >
           {/* Bracket clamp */}
           <mesh position={[0, -0.08, -0.04]} castShadow>
@@ -326,7 +326,7 @@ export const Ep55Diorama: React.FC<Ep55DioramaProps> = ({
         </group>
 
         {/* Overhead Village Nameplate Sign (hidden during tight ampMacro so BrandLogo stays unobstructed) */}
-        <group visible={!hideOverheadSign} position={[-0.02, 2.40, -1.78]}>
+        <group visible={!hideOverheadSign} position={[0.06, 2.58, -1.78]}>
           <mesh geometry={signFrameGeo} castShadow>
             <meshStandardMaterial color="#0f172a" roughness={0.76} />
           </mesh>
@@ -343,14 +343,14 @@ export const Ep55Diorama: React.FC<Ep55DioramaProps> = ({
         </group>
 
         {/* Steel sign pole behind tower */}
-        <mesh visible={!hideOverheadSign} position={[-0.60, 1.20, -1.84]}>
-          <cylinderGeometry args={[0.032, 0.038, 2.40, 10]} />
+        <mesh visible={!hideOverheadSign} position={[-0.52, 1.29, -1.84]}>
+          <cylinderGeometry args={[0.032, 0.038, 2.58, 10]} />
           <meshStandardMaterial color="#1e293b" roughness={0.72} metalness={0.55} />
         </mesh>
 
-        {/* Hero Village Speaker Tower (shifted slightly left so Manto stands clear at right-center) */}
+        {/* Hero Village Speaker Tower (shifted left so sign & Manto stay crystal clear) */}
         <HeroSpeakerTower55Prop
-          position={[-0.58, 0, -1.22]}
+          position={[-0.62, 0, -1.22]}
           rotationY={0.14}
           frame={frame}
           doorOpenProgress={doorOpenProgress}
@@ -358,12 +358,12 @@ export const Ep55Diorama: React.FC<Ep55DioramaProps> = ({
           isTwistSign={isTwistSign}
         />
 
-        {/* Scene 6 Relic: Vintage Crimson Microphone + Tag suspended flush from bottom edge of sign (y=2.22) */}
+        {/* Scene 6 Relic: Vintage Crimson Microphone + Tag suspended flush from bottom edge of sign (y=2.40) */}
         {relicOpacity > 0.02 && (
-          <group position={[-0.02, 1.18, -1.78]}>
-            {/* Vertical cord: top y = 1.18 + 0.52 + 0.52 = 2.22 == sign bottom (2.40 - 0.18) */}
-            <mesh position={[0, 0.52, 0]}>
-              <cylinderGeometry args={[0.009, 0.009, 1.04, 6]} />
+          <group position={[0.06, 1.18, -1.78]}>
+            {/* Vertical cord: top y = 1.18 + 0.61 + 0.61 = 2.40 == sign bottom (2.58 - 0.18) */}
+            <mesh position={[0, 0.61, 0]}>
+              <cylinderGeometry args={[0.009, 0.009, 1.22, 6]} />
               <meshStandardMaterial color="#94a3b8" roughness={0.5} transparent opacity={relicOpacity} />
             </mesh>
             {/* Swinging vintage microphone head & crimson tag */}
@@ -412,7 +412,7 @@ export const Ep55Diorama: React.FC<Ep55DioramaProps> = ({
           </group>
         )}
 
-        <VolumetricLightCone position={[-0.12, 1.5, -1.1]} color="#7dd3fc" height={3.0} topRadius={0.22} bottomRadius={1.36} opacity={0.055} />
+        <VolumetricLightCone position={[-0.10, 1.85, -1.1]} color="#7dd3fc" height={3.8} topRadius={0.14} bottomRadius={1.42} opacity={0.052} />
         <DriftingFogLayers frame={frame} color="#93c5fd" opacity={0.10 + clampedRelic * 0.06} />
       </group>
 
