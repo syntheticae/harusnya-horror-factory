@@ -314,11 +314,11 @@ export const Ep54Diorama: React.FC<Ep54DioramaProps> = ({
           />
         )}
 
-        {/* Scene 6 Relic: Hanging/Fallen Crimson Ticket Card "PENUMPANG TERAKHIR: TARI" */}
+        {/* Scene 6 Relic: Hanging Crimson Ticket Card attached cleanly to overhead sign bottom */}
         {relicOpacity > 0.02 && (
-          <group position={[-0.22, 1.06, -1.48]}>
-            <mesh position={[0, 0.36, 0]}>
-              <cylinderGeometry args={[0.008, 0.008, 0.72, 6]} />
+          <group position={[-0.22, 1.06, -1.78]}>
+            <mesh position={[0, 0.58, 0]}>
+              <cylinderGeometry args={[0.008, 0.008, 1.16, 6]} />
               <meshStandardMaterial color="#94a3b8" roughness={0.6} transparent opacity={relicOpacity} />
             </mesh>
             <mesh position={[0, 0, 0.01]} rotation={[0, 0.08, Math.sin(frame * 0.09) * 0.08]}>
