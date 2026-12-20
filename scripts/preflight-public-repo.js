@@ -35,6 +35,7 @@ const SECRET_REGEXES = [
   { name: "Inline Apps Script webhook token", re: /APPS_SCRIPT_WEBHOOK_TOKEN\s*=\s*['"][^'"\s]{8,}['"]/ },
   { name: "Private Spreadsheet ID", re: /1zgii9g_FbAjKuZ3YFUzyYcdDjo9pfhhw9L9PTxLfrGM/ },
   { name: "Private Drive Folder ID", re: /14-9jjJZuANNirYyX8XUDULnJSaoF56sf/ },
+  { name: "Private Horror Subfolder ID", re: /1S36Fl6tMtwAsNA9QcspZY6e5XIqnJxar/ },
   { name: "Private VPS IP prefix", re: /\b43\.156\.\d{1,3}\.\d{1,3}\b/ },
   { name: "Private VPS alias", re: /\bblueprint-vps\b/i },
   { name: "Private staging path", re: /\bhorror-staging\b/i },
