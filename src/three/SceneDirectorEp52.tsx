@@ -49,17 +49,17 @@ function computeEp52Camera(frame: number): CameraTarget {
   if (frame < sWarn.startFrame) {
     const p = clampInterp(frame, [hookMid, sWarn.startFrame], [0, 1]);
     return {
-      pos: [interpolate(p, [0, 1], [0.54, 0.36]) + swayX, 1.46 + swayY, interpolate(p, [0, 1], [2.34, 1.98])],
-      look: [-0.04, 1.24, -0.88],
-      fov: 55,
+      pos: [interpolate(p, [0, 1], [-0.14, -0.04]) + swayX, 1.48 + swayY, interpolate(p, [0, 1], [2.72, 2.38])],
+      look: [0.04, 1.34, -1.28],
+      fov: 56,
     };
   }
   if (frame < sInsp.startFrame) {
     const p = clampInterp(frame, [sWarn.startFrame, sInsp.startFrame], [0, 1]);
     return {
-      pos: [swayX * 0.7, 1.44 + swayY * 0.7, interpolate(p, [0, 1], [2.48, 2.22])],
+      pos: [swayX * 0.7, 1.44 + swayY * 0.7, interpolate(p, [0, 1], [2.64, 2.38])],
       look: [0.0, 1.26, -0.15],
-      fov: 54,
+      fov: 55,
     };
   }
   if (frame < inspectMid) {
@@ -186,8 +186,8 @@ const Ep52World: React.FC = () => {
         <SeamlessCharacter
           role="citra"
           frame={frame}
-          position={[0.28, 0, citraHookZ]}
-          rotationY={Math.PI - 0.34}
+          position={[0.56, 0, citraHookZ]}
+          rotationY={Math.PI - 0.56}
           expression="tense"
           walkPhase={frame * 0.16}
           holdingProp="phone"
