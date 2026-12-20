@@ -7460,3 +7460,265 @@ export function getTypewriterReceipt49Texture(): THREE.CanvasTexture {
   outdoorTextureCache.set(key, tex);
   return tex;
 }
+
+export function getMoonRailGround50Texture(repeatX = 3, repeatY = 6): THREE.CanvasTexture {
+  const key = `moon_rail_ground_ep50_${repeatX}_${repeatY}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 512);
+  const rand = mulberry32(5001);
+
+  ctx.fillStyle = "#0e1522";
+  ctx.fillRect(0, 0, 512, 512);
+
+  // Subtle moonlight damp asphalt patches & gravel ballast streaks
+  for (let i = 0; i < 42; i++) {
+    const x = rand() * 512;
+    const y = rand() * 512;
+    const rx = 24 + rand() * 70;
+    const ry = 18 + rand() * 54;
+    const g = ctx.createRadialGradient(x, y, 2, x, y, rx);
+    g.addColorStop(0, "rgba(72, 108, 152, 0.24)");
+    g.addColorStop(1, "rgba(14, 21, 34, 0)");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  for (let i = 0; i < 5200; i++) {
+    const x = rand() * 512;
+    const y = rand() * 512;
+    ctx.fillStyle = rand() > 0.45 ? "rgba(186,230,253,0.06)" : "rgba(0,0,0,0.20)";
+    ctx.fillRect(x, y, 2, 2);
+  }
+
+  // Faded white road crossing stop-bars
+  ctx.fillStyle = "rgba(226, 232, 240, 0.28)";
+  for (let sx = 34; sx < 480; sx += 92) {
+    ctx.fillRect(sx, 22, 54, 18);
+    ctx.fillRect(sx, 472, 54, 18);
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(repeatX, repeatY);
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getRailSign50Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `rail_sign_ep50_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 192);
+  ctx.fillStyle = isTwist ? "#2b090e" : "#0b1628";
+  ctx.fillRect(0, 0, 512, 192);
+
+  // Hazard stripe bars top & bottom
+  ctx.fillStyle = isTwist ? "#dc2626" : "#38bdf8";
+  for (let x = -20; x < 532; x += 44) {
+    ctx.fillRect(x, 0, 22, 14);
+    ctx.fillRect(x, 178, 22, 14);
+  }
+
+  ctx.strokeStyle = isTwist ? "#f87171" : "#7dd3fc";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(10, 18, 492, 156);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fecaca" : "#e0f2fe";
+  ctx.font = "bold 33px sans-serif";
+  ctx.fillText(isTwist ? "ORDER SELESAI: FAJAR" : "PERLINTASAN KM 07", 256, 86);
+
+  ctx.fillStyle = isTwist ? "#f87171" : "#bae6fd";
+  ctx.font = "bold 24px monospace";
+  ctx.fillText(isTwist ? "BUKTI FOTO DITERIMA" : "AWAS KERETA MALAM", 256, 138);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getCourierScreen50Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `courier_screen_ep50_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 384);
+  ctx.fillStyle = isTwist ? "#24070b" : "#081422";
+  ctx.fillRect(0, 0, 512, 384);
+
+  ctx.strokeStyle = isTwist ? "#ef4444" : "#38bdf8";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(12, 12, 488, 360);
+
+  ctx.fillStyle = isTwist ? "#7f1d1d" : "#0c2b44";
+  ctx.fillRect(28, 28, 456, 62);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#fecaca" : "#e0f2fe";
+  ctx.font = "bold 28px monospace";
+  ctx.fillText(isTwist ? "STATUS: SELESAI 01:59" : "ORDER COD #0140", 256, 69);
+
+  ctx.fillStyle = isTwist ? "#450a0a" : "#0f2238";
+  ctx.fillRect(34, 114, 444, 182);
+  ctx.strokeStyle = isTwist ? "#dc2626" : "#0284c7";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(34, 114, 444, 182);
+
+  ctx.textAlign = "left";
+  if (isTwist) {
+    ctx.fillStyle = "#fca5a5";
+    ctx.font = "bold 26px monospace";
+    ctx.fillText("BUKTI FOTO TERUNGGAH", 58, 174);
+    ctx.fillStyle = "#f87171";
+    ctx.font = "bold 28px monospace";
+    ctx.fillText("POSISI: TENGAH REL", 58, 224);
+    ctx.fillStyle = "#fecaca";
+    ctx.font = "bold 20px monospace";
+    ctx.fillText("Diambil dari belakang...", 58, 270);
+  } else {
+    ctx.fillStyle = "#bae6fd";
+    ctx.font = "bold 24px monospace";
+    ctx.fillText("TAGIHAN : RP 1.850.000", 54, 166);
+    ctx.fillStyle = "#fbbf24";
+    ctx.font = "bold 28px monospace";
+    ctx.fillText("BONUS   : +400 RIBU", 54, 218);
+    ctx.fillStyle = "#7dd3fc";
+    ctx.font = "bold 22px monospace";
+    ctx.fillText("TUJUAN  : KM 07 (<02:00)", 54, 268);
+  }
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#f87171" : "#93c5fd";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText(isTwist ? "PENERIMA: ALM. HARUN" : "PENERIMA: PAK HARUN", 256, 342);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getParcelLabel50Texture(isTwist = false): THREE.CanvasTexture {
+  const key = `parcel_label_ep50_${isTwist ? "twist" : "base"}`;
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(256, 256);
+  ctx.fillStyle = isTwist ? "#fee2e2" : "#e2e8f0";
+  ctx.fillRect(0, 0, 256, 256);
+
+  ctx.strokeStyle = isTwist ? "#991b1b" : "#0f172a";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(10, 10, 236, 236);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = isTwist ? "#991b1b" : "#0f172a";
+  ctx.font = "bold 24px monospace";
+  ctx.fillText(isTwist ? "DITERIMA 01:59" : "COD #0140", 128, 52);
+
+  ctx.font = "bold 20px sans-serif";
+  ctx.fillText(isTwist ? "ALM. HARUN" : "PAK HARUN", 128, 88);
+
+  // Crisp thermal barcode
+  const rand = mulberry32(5007);
+  ctx.fillStyle = isTwist ? "#7f1d1d" : "#111827";
+  let bx = 28;
+  while (bx < 224) {
+    const bw = 2 + Math.floor(rand() * 5);
+    if (rand() > 0.34) ctx.fillRect(bx, 114, bw, 82);
+    bx += bw + 3;
+  }
+
+  ctx.font = "bold 16px monospace";
+  ctx.fillText("PERLINTASAN KM 07", 128, 224);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}
+
+export function getCodWaybill50Texture(): THREE.CanvasTexture {
+  const key = "cod_waybill_ep50";
+  const cached = outdoorTextureCache.get(key);
+  if (cached) return cached;
+
+  const [canvas, ctx] = makeCanvas(512, 640);
+  const rand = mulberry32(5019);
+  ctx.fillStyle = "#e6eef6";
+  ctx.fillRect(0, 0, 512, 640);
+
+  // Damp rain-mist stains & ink bleed
+  for (let i = 0; i < 640; i++) {
+    ctx.fillStyle = rand() > 0.5 ? "rgba(30, 58, 138, 0.06)" : "rgba(127, 29, 29, 0.06)";
+    ctx.fillRect(rand() * 512, rand() * 640, 4, 4);
+  }
+
+  ctx.strokeStyle = "#1e3a5f";
+  ctx.lineWidth = 6;
+  ctx.strokeRect(20, 20, 472, 600);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#0f172a";
+  ctx.font = "bold 26px monospace";
+  ctx.fillText("RESI PAKET COD KILAT", 256, 78);
+
+  ctx.fillStyle = "#0369a1";
+  ctx.font = "bold 18px monospace";
+  ctx.fillText("NO. #COD-0140 • 01:40 WIB", 256, 114);
+
+  ctx.strokeStyle = "#1e3a5f";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(44, 138);
+  ctx.lineTo(468, 138);
+  ctx.stroke();
+
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 20px monospace";
+  ctx.fillText("TAGIHAN COD : RP 1.850.000", 44, 198);
+  ctx.fillText("BONUS ANTAR : RP 400.000", 44, 240);
+  ctx.fillText("PENERIMA    : PAK HARUN", 44, 282);
+
+  ctx.fillStyle = "rgba(153, 27, 27, 0.14)";
+  ctx.fillRect(38, 330, 436, 152);
+  ctx.strokeStyle = "#991b1b";
+  ctx.lineWidth = 3;
+  ctx.strokeRect(38, 330, 436, 152);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#991b1b";
+  ctx.font = "bold 21px monospace";
+  ctx.fillText("STATUS SERAH TERIMA:", 256, 376);
+  ctx.fillStyle = "#111827";
+  ctx.font = "bold 25px sans-serif";
+  ctx.fillText("WAFAT 7 HARI LALU", 256, 420);
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "bold 17px monospace";
+  ctx.fillText("BUKTI: MOTOR DI TENGAH REL", 256, 460);
+
+  // Keep bottom-right clear for 3D crimson wax seal
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#7f1d1d";
+  ctx.font = "italic 18px sans-serif";
+  ctx.fillText("Foto diambil dari belakang...", 44, 560);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  outdoorTextureCache.set(key, tex);
+  return tex;
+}

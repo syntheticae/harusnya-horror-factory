@@ -49,6 +49,7 @@ import { DarkFinanceEp46 } from "./DarkFinanceEp46";
 import { DarkFinanceEp47 } from "./DarkFinanceEp47";
 import { DarkFinanceEp48 } from "./DarkFinanceEp48";
 import { DarkFinanceEp49 } from "./DarkFinanceEp49";
+import { DarkFinanceEp50 } from "./DarkFinanceEp50";
 import ep03Timeline from "./data/ep03_timeline.json";
 import ep04Timeline from "./data/ep04_timeline.json";
 import ep05Timeline from "./data/ep05_timeline.json";
@@ -96,6 +97,7 @@ import ep46Timeline from "./data/ep46_timeline.json";
 import ep47Timeline from "./data/ep47_timeline.json";
 import ep48Timeline from "./data/ep48_timeline.json";
 import ep49Timeline from "./data/ep49_timeline.json";
+import ep50Timeline from "./data/ep50_timeline.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -686,6 +688,18 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           episodeCode: "EP49",
           title: "Kios Jasa Ketik Pinggir Pengadilan Senja — Ketik Rp 3 Ribu Pesangon Rp 75 Juta",
+        }}
+      />
+      <Composition
+        id="DarkFinanceEp50"
+        component={DarkFinanceEp50}
+        durationInFrames={ep50Timeline.totalFrames}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          episodeCode: "EP50",
+          title: "Order Paket COD Perlintasan Rel KM 07 — Penerima Wafat 7 Hari Lalu",
         }}
       />
     </Folder>

@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "totalDurationMs": 55033.6,
+  "totalDurationSec": 55.034,
+  "totalFrames": 1651,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+5%",
+  "pitch": "-3Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "speaker": "fajar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 0.0,
+      "endMs": 10335.7,
+      "startSec": 0.0,
+      "endSec": 10.336,
+      "startFrame": 0,
+      "endFrame": 310,
+      "durationFrames": 310
+    },
+    {
+      "id": "crossing_warn",
+      "speaker": "maya",
+      "voice": "id-ID-GadisNeural",
+      "startMs": 10335.7,
+      "endMs": 18219.4,
+      "startSec": 10.336,
+      "endSec": 18.219,
+      "startFrame": 310,
+      "endFrame": 547,
+      "durationFrames": 237
+    },
+    {
+      "id": "parcel_inspect",
+      "speaker": "fajar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 18219.4,
+      "endMs": 28317.4,
+      "startSec": 18.219,
+      "endSec": 28.317,
+      "startFrame": 547,
+      "endFrame": 850,
+      "durationFrames": 303
+    },
+    {
+      "id": "waybill_reveal",
+      "speaker": "fajar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 28317.4,
+      "endMs": 37816.3,
+      "startSec": 28.317,
+      "endSec": 37.816,
+      "startFrame": 850,
+      "endFrame": 1134,
+      "durationFrames": 284
+    },
+    {
+      "id": "recipient_voice",
+      "speaker": "harun",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "startMs": 37816.3,
+      "endMs": 44178.9,
+      "startSec": 37.816,
+      "endSec": 44.179,
+      "startFrame": 1134,
+      "endFrame": 1325,
+      "durationFrames": 191
+    },
+    {
+      "id": "punchline",
+      "speaker": "fajar",
+      "voice": "en-US-BrianMultilingualNeural",
+      "startMs": 44178.9,
+      "endMs": 55033.6,
+      "startSec": 44.179,
+      "endSec": 55.034,
+      "startFrame": 1325,
+      "endFrame": 1651,
+      "durationFrames": 326
+    }
+  ]
+}
